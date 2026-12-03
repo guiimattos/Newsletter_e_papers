@@ -1,0 +1,1855 @@
+{
+  "title": "OpenClaw Tech Brief",
+  "generatedAt": "2026-12-03T13:07:38.829Z",
+  "date": "2026-12-03",
+  "dateLabel": "03/12/2026 10:07",
+  "summary": "As principais notícias de tecnologia, startups e pesquisa das últimas 48 horas, escolhidas entre dezenas de fontes.",
+  "highlights": [],
+  "tags": [
+    {
+      "tag": "IA",
+      "count": 21
+    },
+    {
+      "tag": "Big Tech",
+      "count": 11
+    },
+    {
+      "tag": "Rodada",
+      "count": 10
+    },
+    {
+      "tag": "Segurança",
+      "count": 5
+    },
+    {
+      "tag": "Chips",
+      "count": 2
+    },
+    {
+      "tag": "Espaço",
+      "count": 2
+    },
+    {
+      "tag": "Dev",
+      "count": 1
+    },
+    {
+      "tag": "Cripto",
+      "count": 1
+    }
+  ],
+  "stats": {
+    "news": 11,
+    "startups": 8,
+    "brasil": 6,
+    "reads": 5,
+    "papers": 6,
+    "repos": 6,
+    "rounds": 7,
+    "sources": 35
+  },
+  "lead": {
+    "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+    "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+    "source": "Wired",
+    "publisher": "",
+    "section": "news",
+    "publishedAt": "2026-12-03T12:00:00.000Z",
+    "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
+    "image": "https://media.wired.com/photos/6b1154bb28b0476d76c8ca70/master/pass/Untitled-1.jpg",
+    "points": 0,
+    "readingMinutes": 0,
+    "author": "Isabella Ward",
+    "id": "e93bdeeff3",
+    "feed": "Wired",
+    "tags": [
+      "IA",
+      "Segurança",
+      "Big Tech"
+    ],
+    "score": 57.7,
+    "insight": ""
+  },
+  "sections": {
+    "news": [
+      {
+        "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+        "source": "The Verge",
+        "publisher": "",
+        "section": "news",
+        "publishedAt": "2026-12-03T10:28:30.000Z",
+        "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple,…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Jess Weatherbed",
+        "id": "73df32e1d0",
+        "feed": "The Verge",
+        "tags": [
+          "IA",
+          "Big Tech"
+        ],
+        "score": 56.3,
+        "insight": ""
+      },
+      {
+        "title": "The EU Commission issues a preliminary DSA ruling warning Meta to overhaul its safeguards for deceptive AI scam ads on Facebook and Instagram or face penalties",
+        "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html?unlocked_article_code=1.VFE.3V4W.HiQCABFz6HpW&smid=url-share",
+        "source": "New York Times",
+        "publisher": "New York Times",
+        "section": "news",
+        "publishedAt": "2026-12-03T11:45:03.000Z",
+        "summary": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used \"for financial scams.\"",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "b88e615f0d",
+        "feed": "Techmeme",
+        "tags": [
+          "IA",
+          "Big Tech"
+        ],
+        "score": 47.7,
+        "insight": ""
+      },
+      {
+        "title": "China's MIIT releases draft rules to prevent emotional dependence on humanoid robots, including mandating limits on \"excessive emotional companionship\"",
+        "url": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b",
+        "source": "Financial Times",
+        "publisher": "Financial Times",
+        "section": "news",
+        "publishedAt": "2026-12-03T11:05:59.000Z",
+        "summary": "Beijing wants to limit 'excessive emotional companionship' and require consent for 'intimate' physical interaction",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "67d3f66677",
+        "feed": "Techmeme",
+        "tags": [],
+        "score": 44.3,
+        "insight": ""
+      },
+      {
+        "title": "GPTZero analysis of 10M+ LinkedIn posts: ~40% from May to October were entirely AI-generated, higher than Facebook and X, despite LinkedIn's \"slop\" crackdown",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown",
+        "source": "Bloomberg",
+        "publisher": "Bloomberg",
+        "section": "news",
+        "publishedAt": "2026-12-03T11:40:02.000Z",
+        "summary": "For James Noll, scrolling through LinkedIn with an AI-detection tool installed is like wearing \"magic glasses.\"",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "860f4cafc9",
+        "feed": "Techmeme",
+        "tags": [
+          "IA",
+          "Big Tech"
+        ],
+        "score": 42.7,
+        "insight": ""
+      },
+      {
+        "title": "Sources: Rene Haas' new Arm CEO deal is worth hundreds of millions at Arm's current share price; Haas negotiated it over a weekend, leveraging Nvidia's interest",
+        "url": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e",
+        "source": "Financial Times",
+        "publisher": "Financial Times",
+        "section": "news",
+        "publishedAt": "2026-12-03T12:21:05.000Z",
+        "summary": "Rene Haas's package at chip group could make him among highest-paid bosses in US &mdash; Rene Haas negotiated a pay package worth hundreds …",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "9c84580871",
+        "feed": "Techmeme",
+        "tags": [
+          "Chips"
+        ],
+        "score": 42,
+        "insight": ""
+      },
+      {
+        "title": "Nvidia partners with SpaceX to launch datacenters into space",
+        "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+        "source": "Hacker News",
+        "publisher": "",
+        "section": "news",
+        "publishedAt": "2026-12-02T15:41:51.000Z",
+        "summary": "498 pontos e discussão ativa no Hacker News.",
+        "image": "",
+        "points": 498,
+        "readingMinutes": 0,
+        "author": "jonbaer",
+        "id": "9480138cb8",
+        "feed": "Hacker News",
+        "tags": [
+          "Chips",
+          "Segurança",
+          "Espaço"
+        ],
+        "score": 41,
+        "insight": ""
+      },
+      {
+        "title": "An observational study of ~2,000 Claude users: 80% report net-positive views toward AI, with participants' life satisfaction levels matching the general public",
+        "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+        "source": "Anthropic",
+        "publisher": "Anthropic",
+        "section": "news",
+        "publishedAt": "2026-12-03T11:30:02.000Z",
+        "summary": "Is AI good for the people who use it? Similar questions have been asked of technologies like smartphones, video games …",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "1dbc2172fa",
+        "feed": "Techmeme",
+        "tags": [
+          "IA"
+        ],
+        "score": 39.7,
+        "insight": ""
+      },
+      {
+        "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+        "source": "The Verge",
+        "publisher": "",
+        "section": "news",
+        "publishedAt": "2026-12-02T19:01:43.000Z",
+        "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Emma Roth",
+        "id": "1386aadd75",
+        "feed": "The Verge",
+        "tags": [
+          "IA",
+          "Big Tech",
+          "Dev"
+        ],
+        "score": 38,
+        "insight": ""
+      },
+      {
+        "title": "Amazon buys an additional 120 Blue Origin New Glenn launches to deploy 5,000+ next-gen Leo satellites beginning in 2029; the deal includes a dedicated launchpad",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin",
+        "source": "Bloomberg",
+        "publisher": "Bloomberg",
+        "section": "news",
+        "publishedAt": "2026-12-03T11:55:01.000Z",
+        "summary": "Amazon.com Inc. has purchased an additional 120 launches of Blue Origin's New Glenn rocket, vastly expanding cooperation between …",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "16bb65a878",
+        "feed": "Techmeme",
+        "tags": [
+          "Big Tech",
+          "Espaço"
+        ],
+        "score": 37.7,
+        "insight": ""
+      },
+      {
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "source": "Hacker News",
+        "publisher": "",
+        "section": "news",
+        "publishedAt": "2026-12-03T03:58:00.000Z",
+        "summary": "391 pontos e discussão ativa no Hacker News.",
+        "image": "",
+        "points": 391,
+        "readingMinutes": 0,
+        "author": "thomasm6m6",
+        "id": "2c52a2c4fa",
+        "feed": "Hacker News",
+        "tags": [
+          "Segurança",
+          "Cripto"
+        ],
+        "score": 36.6,
+        "insight": ""
+      }
+    ],
+    "startups": [
+      {
+        "title": "AI detection startup Pangram, which claims a 1 in 10,000 false positive rate for texts of 50+ words, raised a $50M Series A led by a16z, after its July $9M seed",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
+        "source": "Bloomberg",
+        "publisher": "Bloomberg",
+        "section": "startup",
+        "publishedAt": "2026-12-03T12:15:01.000Z",
+        "summary": "Pangram Labs Inc., a startup that develops artificial intelligence content detection technology, has raised $50 million in a Series …",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "3c0dd7e7ed",
+        "feed": "Techmeme",
+        "funding": {
+          "currency": "USD",
+          "amount": 50000000,
+          "round": "Series A"
+        },
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 68.7,
+        "insight": ""
+      },
+      {
+        "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
+        "source": "Reuters",
+        "publisher": "Reuters",
+        "section": "startup",
+        "publishedAt": "2026-12-02T18:19:41.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "eb731b800b",
+        "feed": "Google News: Funding",
+        "funding": {
+          "currency": "USD",
+          "amount": 1200000000,
+          "round": "seed"
+        },
+        "tags": [
+          "IA",
+          "Big Tech",
+          "Rodada"
+        ],
+        "score": 55.1,
+        "insight": ""
+      },
+      {
+        "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+        "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+        "source": "TechCrunch Startups",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-02T13:00:00.000Z",
+        "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Jagmeet Singh",
+        "id": "e16714a289",
+        "feed": "TechCrunch Startups",
+        "funding": null,
+        "tags": [
+          "IA",
+          "Big Tech"
+        ],
+        "score": 52,
+        "insight": ""
+      },
+      {
+        "title": "Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion valuation - EU-Startups",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGc0RjF3dkxnVV9GSmVRREMycm1zc0hZWXFkZ2Y3dmowdVB1OHphSTRLaWdCdWtxMlpyX216MVZIUkRObjd1WXFyNUpqbGpoUERpQWMxa3RzbTBJRVhGcVlqTHo1Y3BZajRVenVKc1NnOUFscFJLXzJiaVhNV1FvSi1fRG5jWDFxTU0wZHJDaXFrR3Q3MlJDakp1UVp3eTNIcjUyRUJ0ZUhFZ1VhNGFQcjRrWU11dU95R0FObEhxUEFFTkVzOVZXWG1n?oc=5",
+        "source": "Google News",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-03T08:53:47.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "cb550cb312",
+        "feed": "Google News: Funding",
+        "funding": {
+          "currency": "EUR",
+          "amount": 342000000,
+          "round": ""
+        },
+        "tags": [
+          "Segurança",
+          "Rodada"
+        ],
+        "score": 50.2,
+        "insight": ""
+      },
+      {
+        "title": "AI data startup Eon raises $250M at $7B valuation",
+        "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+        "source": "TechCrunch Startups",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-01T19:38:52.000Z",
+        "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Julie Bort",
+        "id": "7a2f9916c3",
+        "feed": "TechCrunch Startups",
+        "funding": {
+          "currency": "USD",
+          "amount": 250000000,
+          "round": ""
+        },
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 43.4,
+        "insight": ""
+      },
+      {
+        "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+        "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+        "source": "TechCrunch Startups",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-03T01:44:59.000Z",
+        "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Julie Bort",
+        "id": "59ee9bc59a",
+        "feed": "TechCrunch Startups",
+        "funding": null,
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 42.3,
+        "insight": ""
+      },
+      {
+        "title": "Just months old, Israeli AI startup Ora raises $75 million in two funding rounds",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ORUlYcGJ3bnFOZjNMbDZENE51aEp1a3pmd1p2WkpGb1pmOHBFcUdmRmJNTWVid3hRWWpna2RrUlp0NUwtb1h5MHFBWTl3cmdkMUxDY3ZmR0NhU19vY2h0TEt5bFZlYU9f?oc=5",
+        "source": "CTech",
+        "publisher": "CTech",
+        "section": "startup",
+        "publishedAt": "2026-12-02T13:00:00.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "638ed500a5",
+        "feed": "Google News: Funding",
+        "funding": {
+          "currency": "USD",
+          "amount": 75000000,
+          "round": ""
+        },
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 36.9,
+        "insight": ""
+      },
+      {
+        "title": "Dan Lewis debuts new AI startup after massive seed round",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkNtOU40MDRlT05qZVNGVzU0U3pqUlJMTkJuMVd0TzItR19ZWFJ0blo5amVxYkxsM2xNeTBrTVdSbzZ0Y2ZDZE9DcVVjaGNhWTM3c0NiVEhVUFhOYzE1RnB5S0FvVnBCZ1dpU3RQcW94SEtsUGViaVAxd0h2X3BaMGdXdnpGdUkwckR3dERLUzR4M2l5RV8wRHpuUlA5OTg?oc=5",
+        "source": "The Business Journals",
+        "publisher": "The Business Journals",
+        "section": "startup",
+        "publishedAt": "2026-12-03T07:32:00.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "f62476904e",
+        "feed": "Google News: Funding",
+        "funding": null,
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 34.3,
+        "insight": ""
+      }
+    ],
+    "brasil": [
+      {
+        "title": "Dots do ChatGPT chegam para mais usuários no Brasil",
+        "url": "https://canaltech.com.br/inteligencia-artificial/dots-do-chatgpt-chegam-para-mais-usuarios-no-brasil/",
+        "source": "Canaltech",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-02T19:15:04.000Z",
+        "summary": "Dots do ChatGPT chegam para mais usuários no Brasil A OpenAI anunciou, nesta quarta-feira (2), a chegada dos Dots aos assinantes do ChatGPT Plus no Brasil. Os agentes de inteligência artificial (IA) funcionam como assistentes pessoais capazes de executar tarefas de forma autônoma e enviar…",
+        "image": "https://tl.ctcdn.com.br/Kpz1-BqQZH9BztCXwm1_RzDgU88=/1200x675/smart/filters:format(webp):quality(85)/5f64221e-2b4b-480e-ae79-3b88fd220810.png",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Marcelo Fischer",
+        "id": "8db1524d1d",
+        "feed": "Canaltech",
+        "funding": null,
+        "tags": [
+          "IA"
+        ],
+        "score": 38.3,
+        "insight": ""
+      },
+      {
+        "title": "Fundo ligado à B3 lidera aporte de R$ 50 milhões em fintech colombiana com 900 mil investidores",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUVBxWUM1ZTF5ZTcxNmpWZkZyVlB6Z1V3TUh3aVVBNU50NW5QaERwRWp1bUkwQm43NDItYTN2VlRFMHo5OFdjTTV0SGkwNFhSUHdwaVdVanEzdm51cHc2MVV2dy1HVlRYaUZ5TWktUEh5bjJqdjRUVnhNNGllWVRma0x4RmZOVXNQTUxtWThZRlp3YnVwRlZuWEk4a21vVkhPNGVSMGVkak41cWtWNTZGUkhBMGNRWmxXdkRJWGF2RQ?oc=5",
+        "source": "Exame",
+        "publisher": "Exame",
+        "section": "brasil",
+        "publishedAt": "2026-12-03T13:02:13.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "97692f3b8a",
+        "feed": "Google News: Startups BR",
+        "funding": {
+          "currency": "BRL",
+          "amount": 50000000,
+          "round": ""
+        },
+        "tags": [
+          "Rodada"
+        ],
+        "score": 37.7,
+        "insight": ""
+      },
+      {
+        "title": "Esqueça o moat, o negócio agora é defensabilidade",
+        "url": "https://startups.com.br/eventos/esqueca-o-moat-o-negocio-agora-e-defensabilidade/",
+        "source": "Startups.com.br",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-03T11:00:00.000Z",
+        "summary": "Jason Bennett, vice-presidente e diretor global de Startups e Venture Capital da AWS | Foto: Divulgação Jason Bennett, VP global de Startups e Venture Capital da AWS, fala sobre a nova vantagem competitiva das startups com a IA O post Esqueça o moat, o negócio agora é defensabilidade apareceu…",
+        "image": "https://uploads.startups.com.br/2026/12/Jason-Bennett-vice-presidente-e-diretor-global-de-Startups-e-Venture-Capital-da-AWS.jpg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Stephanie Tondo",
+        "id": "57136cd543",
+        "feed": "Startups.com.br",
+        "funding": null,
+        "tags": [
+          "IA"
+        ],
+        "score": 35.3,
+        "insight": ""
+      },
+      {
+        "title": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você",
+        "url": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/",
+        "source": "Canaltech",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-02T21:01:00.000Z",
+        "summary": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você O Google anunciou, nesta quarta-feira (2), a liberação gratuita do Tasks (Tarefas) do Gemini no Brasil. O agente de inteligência artificial (IA) permite delegar atividades ao assistente, como organizar e-mails, atualizar…",
+        "image": "https://tl.ctcdn.com.br/K7MGesuTuho3vxUmAk3Q31s9fsM=/1200x675/smart/filters:format(webp):quality(85)/bdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Marcelo Fischer",
+        "id": "240c95a2e9",
+        "feed": "Canaltech",
+        "funding": null,
+        "tags": [
+          "IA",
+          "Big Tech"
+        ],
+        "score": 34.7,
+        "insight": ""
+      },
+      {
+        "title": "O novo modelo da AWS e o avanço na parceria com a OpenAI",
+        "url": "https://startups.com.br/negocios/o-novo-modelo-da-aws-e-o-avanco-na-parceria-com-a-openai/",
+        "source": "Startups.com.br",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-01T21:46:46.000Z",
+        "summary": "Sam Altman no palco do AWS re:Invent 2026 | Foto: Stephanie Tondo Sam Altman subiu ao palco do re:Invent para anunciar a chegada do GPT-6 Cyber ao Bedrock; enquanto isso, AWS lança seu LLM Ergo O post O novo modelo da AWS e o avanço na parceria com a OpenAI apareceu primeiro em Startups.",
+        "image": "https://uploads.startups.com.br/2026/12/WhatsApp-Image-2026-12-01-at-18.21.42-1.jpeg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Stephanie Tondo",
+        "id": "9e8491a558",
+        "feed": "Startups.com.br",
+        "funding": null,
+        "tags": [
+          "IA",
+          "Segurança"
+        ],
+        "score": 34,
+        "insight": ""
+      },
+      {
+        "title": "Primeira rodada do leilão de baterias vira maratona e soma R$ 14,9 bilhões em projetos",
+        "url": "https://neofeed.com.br/negocios/primeira-rodada-do-leilao-de-baterias-vira-maratona-e-soma-r-149-bilhoes-em-projetos/",
+        "source": "Neofeed",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-03T00:29:04.000Z",
+        "summary": "Após quase 10 horas, a corrida pelo mercado de baterias em larga escala no Brasil tem seus primeiros vencedores. EDF, Neoenergia e CPFL estão entre os grupos com propostas selecionadas ao longo da quarta-feira, 2 de dezembro. Ao todo, os projetos somam cerca de R$ 14,9 bilhões em investimentos…",
+        "image": "https://neofeed.com.br/wp-content/uploads/2026/12/leilao-baterias-860x484-1-300x169.jpg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Elisa Calmon",
+        "id": "b505f4e240",
+        "feed": "Neofeed",
+        "funding": {
+          "currency": "BRL",
+          "amount": 14900000000,
+          "round": ""
+        },
+        "tags": [
+          "Rodada"
+        ],
+        "score": 33.2,
+        "insight": ""
+      }
+    ],
+    "reads": [
+      {
+        "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+        "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+        "source": "Latent Space",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-12-03T06:03:43.000Z",
+        "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+        "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d0b6b3b8-5315-420a-8a9d-2e7ca5dc0e21/image.png?t=1796277360",
+        "points": 0,
+        "readingMinutes": 33,
+        "author": "swyx .ai",
+        "id": "7a83223e0e",
+        "feed": "Latent Space",
+        "tags": [
+          "IA",
+          "Big Tech",
+          "Rodada"
+        ],
+        "score": 60.4,
+        "insight": "Leitura de 33 min."
+      },
+      {
+        "title": "How Ramp builds with AI",
+        "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+        "source": "The Pragmatic Engineer",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-12-02T16:56:36.000Z",
+        "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+        "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png",
+        "points": 0,
+        "readingMinutes": 7,
+        "author": "Gergely Orosz",
+        "id": "408e34ea7e",
+        "feed": "The Pragmatic Engineer",
+        "tags": [
+          "IA"
+        ],
+        "score": 34.3,
+        "insight": "Leitura de 7 min."
+      },
+      {
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "source": "Simon Willison",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-11-28T17:45:40.000Z",
+        "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very…",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "8b6b82f76d",
+        "feed": "Simon Willison",
+        "tags": [
+          "IA"
+        ],
+        "score": 30.4,
+        "insight": "Análise para ler com calma."
+      },
+      {
+        "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+        "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+        "source": "Stratechery",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-12-03T11:00:00.000Z",
+        "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
+        "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/10/Stripe-wordmark-Blurple-Small.png?resize=330%2C138&#038;ssl=1",
+        "points": 0,
+        "readingMinutes": 42,
+        "author": "Ben Thompson",
+        "id": "3608d262e4",
+        "feed": "Stratechery",
+        "tags": [
+          "IA"
+        ],
+        "score": 29.8,
+        "insight": "Leitura de 42 min."
+      },
+      {
+        "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+        "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+        "source": "Interconnects",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-12-02T19:56:47.000Z",
+        "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 35,
+        "author": "Nathan Lambert",
+        "id": "ca73653109",
+        "feed": "Interconnects",
+        "tags": [
+          "Big Tech"
+        ],
+        "score": 22.6,
+        "insight": "Leitura de 35 min."
+      }
+    ],
+    "papers": [
+      {
+        "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+        "url": "https://huggingface.co/papers/2612.02557",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on…",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02557.png",
+        "upvotes": 41,
+        "github": "https://github.com/molinx-ai/Neso",
+        "authors": [
+          "Kehan Li",
+          "Kun Xiang",
+          "Zesen Cheng"
+        ],
+        "organization": "MolinX",
+        "id": "668ade81c8",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 68.7,
+        "insight": "Em alta na comunidade, com 41 upvotes no Hugging Face."
+      },
+      {
+        "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+        "url": "https://huggingface.co/papers/2612.01413",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "summary": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games.",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01413.png",
+        "upvotes": 53,
+        "github": "https://github.com/OpenDCAI/GameFactory-3A",
+        "authors": [
+          "Yifan Yang",
+          "Bohan Zeng",
+          "Kaixin Zhu"
+        ],
+        "organization": "Peking University",
+        "id": "6046a83259",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 64.7,
+        "insight": "Em alta na comunidade, com 53 upvotes no Hugging Face."
+      },
+      {
+        "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+        "url": "https://huggingface.co/papers/2612.04362",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task…",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04362.png",
+        "upvotes": 104,
+        "github": "https://github.com/MirroS-Lab/EmbodiVerse",
+        "authors": [
+          "Chengyang Li",
+          "Bai Xu",
+          "Chi Su"
+        ],
+        "organization": "MirroS",
+        "id": "71b44e26c3",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 63.7,
+        "insight": "Em alta na comunidade, com 104 upvotes no Hugging Face."
+      },
+      {
+        "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+        "url": "https://huggingface.co/papers/2612.02018",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "summary": "A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02018.png",
+        "upvotes": 28,
+        "github": "https://github.com/PrevisWorld/PrevisWorld",
+        "authors": [
+          "Chenxing Jiang",
+          "Zihao Yang",
+          "Zhaohai Li"
+        ],
+        "organization": "TongyiLab",
+        "id": "8c9fa35ee0",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 62.8,
+        "insight": "Em alta na comunidade, com 28 upvotes no Hugging Face."
+      },
+      {
+        "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+        "url": "https://huggingface.co/papers/2611.36706",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a…",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36706.png",
+        "upvotes": 28,
+        "github": "",
+        "authors": [
+          "Litong Liu",
+          "Tianxin Wei",
+          "Yuanchen Bei"
+        ],
+        "organization": "Meta",
+        "id": "2403685348",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 52.8,
+        "insight": "Em alta na comunidade, com 28 upvotes no Hugging Face."
+      },
+      {
+        "title": "JeVLM: System 1.5 Made Easy for VLMs",
+        "url": "https://huggingface.co/papers/2612.04177",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "summary": "A single frozen vision-language model can interleave fast intuitive decisions with deliberate chain-of-thought reasoning to match stronger reasoning methods while substantially reducing computation.",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04177.png",
+        "upvotes": 19,
+        "github": "https://github.com/SuhZhang/JeVLM",
+        "authors": [
+          "Shihua Zhang",
+          "Haiquan Lu",
+          "Xinchao Wang"
+        ],
+        "organization": "National University of Singapore",
+        "id": "f891568617",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 51.6,
+        "insight": "Vem com código aberto, fácil de experimentar."
+      }
+    ],
+    "repos": [
+      {
+        "title": "wrong-nebula/forma",
+        "url": "https://github.com/wrong-nebula/forma",
+        "source": "GitHub",
+        "section": "repo",
+        "publishedAt": "2026-12-02T18:09:07.000Z",
+        "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+        "stars": 3012,
+        "language": "Rust",
+        "image": "https://avatars.githubusercontent.com/u/263823322?v=4",
+        "id": "d98472028d",
+        "feed": "GitHub",
+        "tags": [],
+        "score": 11.6,
+        "insight": "3.012 estrelas em poucos dias, escrito em Rust."
+      },
+      {
+        "title": "Nwflower/Reims-Go",
+        "url": "https://github.com/Nwflower/Reims-Go",
+        "source": "GitHub",
+        "section": "repo",
+        "publishedAt": "2026-11-28T10:38:22.000Z",
+        "summary": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+        "stars": 1956,
+        "language": "Go",
+        "image": "https://avatars.githubusercontent.com/u/105714958?v=4",
+        "id": "361234f7b6",
+        "feed": "GitHub",
+        "tags": [],
+        "score": 10.9,
+        "insight": "1.956 estrelas em poucos dias, escrito em Go."
+      },
+      {
+        "title": "mxhm11cr/WSM",
+        "url": "https://github.com/mxhm11cr/WSM",
+        "source": "GitHub",
+        "section": "repo",
+        "publishedAt": "2026-12-02T08:36:55.000Z",
+        "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+        "stars": 1730,
+        "language": "C++",
+        "image": "https://avatars.githubusercontent.com/u/100222176?v=4",
+        "id": "28e8d3602a",
+        "feed": "GitHub",
+        "tags": [],
+        "score": 10.8,
+        "insight": "1.730 estrelas em poucos dias, escrito em C++."
+      },
+      {
+        "title": "Wangdev0/ebti",
+        "url": "https://github.com/Wangdev0/ebti",
+        "source": "GitHub",
+        "section": "repo",
+        "publishedAt": "2026-11-30T16:12:36.000Z",
+        "summary": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+        "stars": 1159,
+        "language": "TypeScript",
+        "image": "https://avatars.githubusercontent.com/u/289119674?v=4",
+        "id": "679b13e235",
+        "feed": "GitHub",
+        "tags": [],
+        "score": 10.2,
+        "insight": "1.159 estrelas em poucos dias, escrito em TypeScript."
+      },
+      {
+        "title": "gokayfem/glsl-studies",
+        "url": "https://github.com/gokayfem/glsl-studies",
+        "source": "GitHub",
+        "section": "repo",
+        "publishedAt": "2026-11-27T09:15:43.000Z",
+        "summary": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+        "stars": 1144,
+        "language": "GLSL",
+        "image": "https://avatars.githubusercontent.com/u/88277926?v=4",
+        "id": "bd21054519",
+        "feed": "GitHub",
+        "tags": [],
+        "score": 10.2,
+        "insight": "1.144 estrelas em poucos dias, escrito em GLSL."
+      },
+      {
+        "title": "ZiZc3/VI-Patch",
+        "url": "https://github.com/ZiZc3/VI-Patch",
+        "source": "GitHub",
+        "section": "repo",
+        "publishedAt": "2026-11-27T02:41:47.000Z",
+        "summary": "VI patches for PS5",
+        "stars": 1129,
+        "language": "C",
+        "image": "https://avatars.githubusercontent.com/u/60833584?v=4",
+        "id": "42648bed9f",
+        "feed": "GitHub",
+        "tags": [],
+        "score": 10.1,
+        "insight": "1.129 estrelas em poucos dias, escrito em C."
+      }
+    ]
+  },
+  "items": [
+    {
+      "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+      "url": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+      "source": "Wired",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-03T12:00:00.000Z",
+      "summary": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
+      "image": "https://media.wired.com/photos/6b1154bb28b0476d76c8ca70/master/pass/Untitled-1.jpg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Isabella Ward",
+      "id": "e93bdeeff3",
+      "feed": "Wired",
+      "tags": [
+        "IA",
+        "Segurança",
+        "Big Tech"
+      ],
+      "score": 57.7,
+      "insight": ""
+    },
+    {
+      "title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "source": "The Verge",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-03T10:28:30.000Z",
+      "summary": "An alliance of major US tech giants is calling for organizations to swiftly adopt advanced encryption standards across their systems, backing US government ‌guidance for bolstering protections in light of evolving threats posed by AI. The joint statement - issued by Amazon, Anthropic, Apple,…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Jess Weatherbed",
+      "id": "73df32e1d0",
+      "feed": "The Verge",
+      "tags": [
+        "IA",
+        "Big Tech"
+      ],
+      "score": 56.3,
+      "insight": ""
+    },
+    {
+      "title": "The EU Commission issues a preliminary DSA ruling warning Meta to overhaul its safeguards for deceptive AI scam ads on Facebook and Instagram or face penalties",
+      "url": "https://www.nytimes.com/2026/12/03/business/meta-instagram-facebook-ai-ads-europe.html?unlocked_article_code=1.VFE.3V4W.HiQCABFz6HpW&smid=url-share",
+      "source": "New York Times",
+      "publisher": "New York Times",
+      "section": "news",
+      "publishedAt": "2026-12-03T11:45:03.000Z",
+      "summary": "European Union officials said the tech giant was not properly addressing deceptive ads created by artificial intelligence that could be used \"for financial scams.\"",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "b88e615f0d",
+      "feed": "Techmeme",
+      "tags": [
+        "IA",
+        "Big Tech"
+      ],
+      "score": 47.7,
+      "insight": ""
+    },
+    {
+      "title": "China's MIIT releases draft rules to prevent emotional dependence on humanoid robots, including mandating limits on \"excessive emotional companionship\"",
+      "url": "https://www.ft.com/content/cf496c43-e354-4373-90fe-d6fe23f6467b",
+      "source": "Financial Times",
+      "publisher": "Financial Times",
+      "section": "news",
+      "publishedAt": "2026-12-03T11:05:59.000Z",
+      "summary": "Beijing wants to limit 'excessive emotional companionship' and require consent for 'intimate' physical interaction",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "67d3f66677",
+      "feed": "Techmeme",
+      "tags": [],
+      "score": 44.3,
+      "insight": ""
+    },
+    {
+      "title": "GPTZero analysis of 10M+ LinkedIn posts: ~40% from May to October were entirely AI-generated, higher than Facebook and X, despite LinkedIn's \"slop\" crackdown",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/ai-writes-almost-half-of-linkedin-posts-despite-slop-crackdown",
+      "source": "Bloomberg",
+      "publisher": "Bloomberg",
+      "section": "news",
+      "publishedAt": "2026-12-03T11:40:02.000Z",
+      "summary": "For James Noll, scrolling through LinkedIn with an AI-detection tool installed is like wearing \"magic glasses.\"",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "860f4cafc9",
+      "feed": "Techmeme",
+      "tags": [
+        "IA",
+        "Big Tech"
+      ],
+      "score": 42.7,
+      "insight": ""
+    },
+    {
+      "title": "Sources: Rene Haas' new Arm CEO deal is worth hundreds of millions at Arm's current share price; Haas negotiated it over a weekend, leveraging Nvidia's interest",
+      "url": "https://www.ft.com/content/ea9ff2b5-fc60-4fde-b636-6eeeb11ea63e",
+      "source": "Financial Times",
+      "publisher": "Financial Times",
+      "section": "news",
+      "publishedAt": "2026-12-03T12:21:05.000Z",
+      "summary": "Rene Haas's package at chip group could make him among highest-paid bosses in US &mdash; Rene Haas negotiated a pay package worth hundreds …",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "9c84580871",
+      "feed": "Techmeme",
+      "tags": [
+        "Chips"
+      ],
+      "score": 42,
+      "insight": ""
+    },
+    {
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "Hacker News",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-02T15:41:51.000Z",
+      "summary": "498 pontos e discussão ativa no Hacker News.",
+      "image": "",
+      "points": 498,
+      "readingMinutes": 0,
+      "author": "jonbaer",
+      "id": "9480138cb8",
+      "feed": "Hacker News",
+      "tags": [
+        "Chips",
+        "Segurança",
+        "Espaço"
+      ],
+      "score": 41,
+      "insight": ""
+    },
+    {
+      "title": "An observational study of ~2,000 Claude users: 80% report net-positive views toward AI, with participants' life satisfaction levels matching the general public",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "source": "Anthropic",
+      "publisher": "Anthropic",
+      "section": "news",
+      "publishedAt": "2026-12-03T11:30:02.000Z",
+      "summary": "Is AI good for the people who use it? Similar questions have been asked of technologies like smartphones, video games …",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "1dbc2172fa",
+      "feed": "Techmeme",
+      "tags": [
+        "IA"
+      ],
+      "score": 39.7,
+      "insight": ""
+    },
+    {
+      "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "source": "The Verge",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-02T19:01:43.000Z",
+      "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Emma Roth",
+      "id": "1386aadd75",
+      "feed": "The Verge",
+      "tags": [
+        "IA",
+        "Big Tech",
+        "Dev"
+      ],
+      "score": 38,
+      "insight": ""
+    },
+    {
+      "title": "Amazon buys an additional 120 Blue Origin New Glenn launches to deploy 5,000+ next-gen Leo satellites beginning in 2029; the deal includes a dedicated launchpad",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/amazon-buys-120-more-rocket-launches-from-bezos-blue-origin",
+      "source": "Bloomberg",
+      "publisher": "Bloomberg",
+      "section": "news",
+      "publishedAt": "2026-12-03T11:55:01.000Z",
+      "summary": "Amazon.com Inc. has purchased an additional 120 launches of Blue Origin's New Glenn rocket, vastly expanding cooperation between …",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "16bb65a878",
+      "feed": "Techmeme",
+      "tags": [
+        "Big Tech",
+        "Espaço"
+      ],
+      "score": 37.7,
+      "insight": ""
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "source": "Hacker News",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-03T03:58:00.000Z",
+      "summary": "391 pontos e discussão ativa no Hacker News.",
+      "image": "",
+      "points": 391,
+      "readingMinutes": 0,
+      "author": "thomasm6m6",
+      "id": "2c52a2c4fa",
+      "feed": "Hacker News",
+      "tags": [
+        "Segurança",
+        "Cripto"
+      ],
+      "score": 36.6,
+      "insight": ""
+    },
+    {
+      "title": "AI detection startup Pangram, which claims a 1 in 10,000 false positive rate for texts of 50+ words, raised a $50M Series A led by a16z, after its July $9M seed",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/andreessen-horowitz-leads-50-million-funding-for-ai-detection-startup-pangram",
+      "source": "Bloomberg",
+      "publisher": "Bloomberg",
+      "section": "startup",
+      "publishedAt": "2026-12-03T12:15:01.000Z",
+      "summary": "Pangram Labs Inc., a startup that develops artificial intelligence content detection technology, has raised $50 million in a Series …",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "3c0dd7e7ed",
+      "feed": "Techmeme",
+      "funding": {
+        "currency": "USD",
+        "amount": 50000000,
+        "round": "Series A"
+      },
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 68.7,
+      "insight": ""
+    },
+    {
+      "title": "Ex-Google chief scientist Jeff Dean's AI startup Discovery Loop raises $1.2 billion in seed round",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPc2ZGZ3B2LWY0M3RSVTU2aUVzVmV0OE9wMXV2dnpnMkRKMXpSal9vLUxLMVBvSHJQQVJPNnJfYWJSY05LY0JtOHB1NGxwUVlFd1dzZjE3Q1Ytcmx1cnlXaW9ST0h3N1BvaklJUEFjS2pQRTZXVHZiQXplMU9ieG5HR01MNUhvVWlFNGtHZUhwQzVhZnA3d0E3YW9zMHlrT2tGWTdZODRLUHdSTkM4TFhZNDVIa0lrcHJDcE1FMGdUQkY2X3c3X3c?oc=5",
+      "source": "Reuters",
+      "publisher": "Reuters",
+      "section": "startup",
+      "publishedAt": "2026-12-02T18:19:41.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "eb731b800b",
+      "feed": "Google News: Funding",
+      "funding": {
+        "currency": "USD",
+        "amount": 1200000000,
+        "round": "seed"
+      },
+      "tags": [
+        "IA",
+        "Big Tech",
+        "Rodada"
+      ],
+      "score": 55.1,
+      "insight": ""
+    },
+    {
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch Startups",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Jagmeet Singh",
+      "id": "e16714a289",
+      "feed": "TechCrunch Startups",
+      "funding": null,
+      "tags": [
+        "IA",
+        "Big Tech"
+      ],
+      "score": 52,
+      "insight": ""
+    },
+    {
+      "title": "Cybersecurity unicorn Aikido Security raises €342 million at a €3.6 billion valuation - EU-Startups",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGc0RjF3dkxnVV9GSmVRREMycm1zc0hZWXFkZ2Y3dmowdVB1OHphSTRLaWdCdWtxMlpyX216MVZIUkRObjd1WXFyNUpqbGpoUERpQWMxa3RzbTBJRVhGcVlqTHo1Y3BZajRVenVKc1NnOUFscFJLXzJiaVhNV1FvSi1fRG5jWDFxTU0wZHJDaXFrR3Q3MlJDakp1UVp3eTNIcjUyRUJ0ZUhFZ1VhNGFQcjRrWU11dU95R0FObEhxUEFFTkVzOVZXWG1n?oc=5",
+      "source": "Google News",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-03T08:53:47.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "cb550cb312",
+      "feed": "Google News: Funding",
+      "funding": {
+        "currency": "EUR",
+        "amount": 342000000,
+        "round": ""
+      },
+      "tags": [
+        "Segurança",
+        "Rodada"
+      ],
+      "score": 50.2,
+      "insight": ""
+    },
+    {
+      "title": "AI data startup Eon raises $250M at $7B valuation",
+      "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+      "source": "TechCrunch Startups",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-01T19:38:52.000Z",
+      "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Julie Bort",
+      "id": "7a2f9916c3",
+      "feed": "TechCrunch Startups",
+      "funding": {
+        "currency": "USD",
+        "amount": 250000000,
+        "round": ""
+      },
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 43.4,
+      "insight": ""
+    },
+    {
+      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+      "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+      "source": "TechCrunch Startups",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-03T01:44:59.000Z",
+      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Julie Bort",
+      "id": "59ee9bc59a",
+      "feed": "TechCrunch Startups",
+      "funding": null,
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 42.3,
+      "insight": ""
+    },
+    {
+      "title": "Just months old, Israeli AI startup Ora raises $75 million in two funding rounds",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ORUlYcGJ3bnFOZjNMbDZENE51aEp1a3pmd1p2WkpGb1pmOHBFcUdmRmJNTWVid3hRWWpna2RrUlp0NUwtb1h5MHFBWTl3cmdkMUxDY3ZmR0NhU19vY2h0TEt5bFZlYU9f?oc=5",
+      "source": "CTech",
+      "publisher": "CTech",
+      "section": "startup",
+      "publishedAt": "2026-12-02T13:00:00.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "638ed500a5",
+      "feed": "Google News: Funding",
+      "funding": {
+        "currency": "USD",
+        "amount": 75000000,
+        "round": ""
+      },
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 36.9,
+      "insight": ""
+    },
+    {
+      "title": "Dan Lewis debuts new AI startup after massive seed round",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORkNtOU40MDRlT05qZVNGVzU0U3pqUlJMTkJuMVd0TzItR19ZWFJ0blo5amVxYkxsM2xNeTBrTVdSbzZ0Y2ZDZE9DcVVjaGNhWTM3c0NiVEhVUFhOYzE1RnB5S0FvVnBCZ1dpU3RQcW94SEtsUGViaVAxd0h2X3BaMGdXdnpGdUkwckR3dERLUzR4M2l5RV8wRHpuUlA5OTg?oc=5",
+      "source": "The Business Journals",
+      "publisher": "The Business Journals",
+      "section": "startup",
+      "publishedAt": "2026-12-03T07:32:00.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "f62476904e",
+      "feed": "Google News: Funding",
+      "funding": null,
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 34.3,
+      "insight": ""
+    },
+    {
+      "title": "Dots do ChatGPT chegam para mais usuários no Brasil",
+      "url": "https://canaltech.com.br/inteligencia-artificial/dots-do-chatgpt-chegam-para-mais-usuarios-no-brasil/",
+      "source": "Canaltech",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-02T19:15:04.000Z",
+      "summary": "Dots do ChatGPT chegam para mais usuários no Brasil A OpenAI anunciou, nesta quarta-feira (2), a chegada dos Dots aos assinantes do ChatGPT Plus no Brasil. Os agentes de inteligência artificial (IA) funcionam como assistentes pessoais capazes de executar tarefas de forma autônoma e enviar…",
+      "image": "https://tl.ctcdn.com.br/Kpz1-BqQZH9BztCXwm1_RzDgU88=/1200x675/smart/filters:format(webp):quality(85)/5f64221e-2b4b-480e-ae79-3b88fd220810.png",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Marcelo Fischer",
+      "id": "8db1524d1d",
+      "feed": "Canaltech",
+      "funding": null,
+      "tags": [
+        "IA"
+      ],
+      "score": 38.3,
+      "insight": ""
+    },
+    {
+      "title": "Fundo ligado à B3 lidera aporte de R$ 50 milhões em fintech colombiana com 900 mil investidores",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUVBxWUM1ZTF5ZTcxNmpWZkZyVlB6Z1V3TUh3aVVBNU50NW5QaERwRWp1bUkwQm43NDItYTN2VlRFMHo5OFdjTTV0SGkwNFhSUHdwaVdVanEzdm51cHc2MVV2dy1HVlRYaUZ5TWktUEh5bjJqdjRUVnhNNGllWVRma0x4RmZOVXNQTUxtWThZRlp3YnVwRlZuWEk4a21vVkhPNGVSMGVkak41cWtWNTZGUkhBMGNRWmxXdkRJWGF2RQ?oc=5",
+      "source": "Exame",
+      "publisher": "Exame",
+      "section": "brasil",
+      "publishedAt": "2026-12-03T13:02:13.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "97692f3b8a",
+      "feed": "Google News: Startups BR",
+      "funding": {
+        "currency": "BRL",
+        "amount": 50000000,
+        "round": ""
+      },
+      "tags": [
+        "Rodada"
+      ],
+      "score": 37.7,
+      "insight": ""
+    },
+    {
+      "title": "Esqueça o moat, o negócio agora é defensabilidade",
+      "url": "https://startups.com.br/eventos/esqueca-o-moat-o-negocio-agora-e-defensabilidade/",
+      "source": "Startups.com.br",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-03T11:00:00.000Z",
+      "summary": "Jason Bennett, vice-presidente e diretor global de Startups e Venture Capital da AWS | Foto: Divulgação Jason Bennett, VP global de Startups e Venture Capital da AWS, fala sobre a nova vantagem competitiva das startups com a IA O post Esqueça o moat, o negócio agora é defensabilidade apareceu…",
+      "image": "https://uploads.startups.com.br/2026/12/Jason-Bennett-vice-presidente-e-diretor-global-de-Startups-e-Venture-Capital-da-AWS.jpg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Stephanie Tondo",
+      "id": "57136cd543",
+      "feed": "Startups.com.br",
+      "funding": null,
+      "tags": [
+        "IA"
+      ],
+      "score": 35.3,
+      "insight": ""
+    },
+    {
+      "title": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você",
+      "url": "https://canaltech.com.br/inteligencia-artificial/gemini-libera-no-brasil-agente-de-ia-gratuito-que-executa-tarefas-por-voce/",
+      "source": "Canaltech",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-02T21:01:00.000Z",
+      "summary": "Gemini libera no Brasil agente de IA gratuito que executa tarefas por você O Google anunciou, nesta quarta-feira (2), a liberação gratuita do Tasks (Tarefas) do Gemini no Brasil. O agente de inteligência artificial (IA) permite delegar atividades ao assistente, como organizar e-mails, atualizar…",
+      "image": "https://tl.ctcdn.com.br/K7MGesuTuho3vxUmAk3Q31s9fsM=/1200x675/smart/filters:format(webp):quality(85)/bdc06da0-0714-4caa-bbad-1e18aad4f7e7.jpeg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Marcelo Fischer",
+      "id": "240c95a2e9",
+      "feed": "Canaltech",
+      "funding": null,
+      "tags": [
+        "IA",
+        "Big Tech"
+      ],
+      "score": 34.7,
+      "insight": ""
+    },
+    {
+      "title": "O novo modelo da AWS e o avanço na parceria com a OpenAI",
+      "url": "https://startups.com.br/negocios/o-novo-modelo-da-aws-e-o-avanco-na-parceria-com-a-openai/",
+      "source": "Startups.com.br",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-01T21:46:46.000Z",
+      "summary": "Sam Altman no palco do AWS re:Invent 2026 | Foto: Stephanie Tondo Sam Altman subiu ao palco do re:Invent para anunciar a chegada do GPT-6 Cyber ao Bedrock; enquanto isso, AWS lança seu LLM Ergo O post O novo modelo da AWS e o avanço na parceria com a OpenAI apareceu primeiro em Startups.",
+      "image": "https://uploads.startups.com.br/2026/12/WhatsApp-Image-2026-12-01-at-18.21.42-1.jpeg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Stephanie Tondo",
+      "id": "9e8491a558",
+      "feed": "Startups.com.br",
+      "funding": null,
+      "tags": [
+        "IA",
+        "Segurança"
+      ],
+      "score": 34,
+      "insight": ""
+    },
+    {
+      "title": "Primeira rodada do leilão de baterias vira maratona e soma R$ 14,9 bilhões em projetos",
+      "url": "https://neofeed.com.br/negocios/primeira-rodada-do-leilao-de-baterias-vira-maratona-e-soma-r-149-bilhoes-em-projetos/",
+      "source": "Neofeed",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-03T00:29:04.000Z",
+      "summary": "Após quase 10 horas, a corrida pelo mercado de baterias em larga escala no Brasil tem seus primeiros vencedores. EDF, Neoenergia e CPFL estão entre os grupos com propostas selecionadas ao longo da quarta-feira, 2 de dezembro. Ao todo, os projetos somam cerca de R$ 14,9 bilhões em investimentos…",
+      "image": "https://neofeed.com.br/wp-content/uploads/2026/12/leilao-baterias-860x484-1-300x169.jpg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Elisa Calmon",
+      "id": "b505f4e240",
+      "feed": "Neofeed",
+      "funding": {
+        "currency": "BRL",
+        "amount": 14900000000,
+        "round": ""
+      },
+      "tags": [
+        "Rodada"
+      ],
+      "score": 33.2,
+      "insight": ""
+    },
+    {
+      "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+      "url": "https://huggingface.co/papers/2612.02557",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on…",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02557.png",
+      "upvotes": 41,
+      "github": "https://github.com/molinx-ai/Neso",
+      "authors": [
+        "Kehan Li",
+        "Kun Xiang",
+        "Zesen Cheng"
+      ],
+      "organization": "MolinX",
+      "id": "668ade81c8",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 68.7,
+      "insight": "Em alta na comunidade, com 41 upvotes no Hugging Face."
+    },
+    {
+      "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+      "url": "https://huggingface.co/papers/2612.01413",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01413.png",
+      "upvotes": 53,
+      "github": "https://github.com/OpenDCAI/GameFactory-3A",
+      "authors": [
+        "Yifan Yang",
+        "Bohan Zeng",
+        "Kaixin Zhu"
+      ],
+      "organization": "Peking University",
+      "id": "6046a83259",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 64.7,
+      "insight": "Em alta na comunidade, com 53 upvotes no Hugging Face."
+    },
+    {
+      "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+      "url": "https://huggingface.co/papers/2612.04362",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task…",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04362.png",
+      "upvotes": 104,
+      "github": "https://github.com/MirroS-Lab/EmbodiVerse",
+      "authors": [
+        "Chengyang Li",
+        "Bai Xu",
+        "Chi Su"
+      ],
+      "organization": "MirroS",
+      "id": "71b44e26c3",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 63.7,
+      "insight": "Em alta na comunidade, com 104 upvotes no Hugging Face."
+    },
+    {
+      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+      "url": "https://huggingface.co/papers/2612.02018",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "A benchmark with three proxy levels evaluates how code agents and omni-reference video models interact in agentic 3D previsualization for controllable video generation.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02018.png",
+      "upvotes": 28,
+      "github": "https://github.com/PrevisWorld/PrevisWorld",
+      "authors": [
+        "Chenxing Jiang",
+        "Zihao Yang",
+        "Zhaohai Li"
+      ],
+      "organization": "TongyiLab",
+      "id": "8c9fa35ee0",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 62.8,
+      "insight": "Em alta na comunidade, com 28 upvotes no Hugging Face."
+    },
+    {
+      "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+      "url": "https://huggingface.co/papers/2611.36706",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a…",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36706.png",
+      "upvotes": 28,
+      "github": "",
+      "authors": [
+        "Litong Liu",
+        "Tianxin Wei",
+        "Yuanchen Bei"
+      ],
+      "organization": "Meta",
+      "id": "2403685348",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 52.8,
+      "insight": "Em alta na comunidade, com 28 upvotes no Hugging Face."
+    },
+    {
+      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "url": "https://huggingface.co/papers/2612.04177",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-03T00:00:00.000Z",
+      "summary": "A single frozen vision-language model can interleave fast intuitive decisions with deliberate chain-of-thought reasoning to match stronger reasoning methods while substantially reducing computation.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04177.png",
+      "upvotes": 19,
+      "github": "https://github.com/SuhZhang/JeVLM",
+      "authors": [
+        "Shihua Zhang",
+        "Haiquan Lu",
+        "Xinchao Wang"
+      ],
+      "organization": "National University of Singapore",
+      "id": "f891568617",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 51.6,
+      "insight": "Vem com código aberto, fácil de experimentar."
+    },
+    {
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "source": "Latent Space",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-12-03T06:03:43.000Z",
+      "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d0b6b3b8-5315-420a-8a9d-2e7ca5dc0e21/image.png?t=1796277360",
+      "points": 0,
+      "readingMinutes": 33,
+      "author": "swyx .ai",
+      "id": "7a83223e0e",
+      "feed": "Latent Space",
+      "tags": [
+        "IA",
+        "Big Tech",
+        "Rodada"
+      ],
+      "score": 60.4,
+      "insight": "Leitura de 33 min."
+    },
+    {
+      "title": "How Ramp builds with AI",
+      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
+      "source": "The Pragmatic Engineer",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-12-02T16:56:36.000Z",
+      "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
+      "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png",
+      "points": 0,
+      "readingMinutes": 7,
+      "author": "Gergely Orosz",
+      "id": "408e34ea7e",
+      "feed": "The Pragmatic Engineer",
+      "tags": [
+        "IA"
+      ],
+      "score": 34.3,
+      "insight": "Leitura de 7 min."
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-11-28T17:45:40.000Z",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very…",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "8b6b82f76d",
+      "feed": "Simon Willison",
+      "tags": [
+        "IA"
+      ],
+      "score": 30.4,
+      "insight": "Análise para ler com calma."
+    },
+    {
+      "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+      "url": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+      "source": "Stratechery",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-12-03T11:00:00.000Z",
+      "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
+      "image": "https://i0.wp.com/stratechery.com/wp-content/uploads/2026/10/Stripe-wordmark-Blurple-Small.png?resize=330%2C138&#038;ssl=1",
+      "points": 0,
+      "readingMinutes": 42,
+      "author": "Ben Thompson",
+      "id": "3608d262e4",
+      "feed": "Stratechery",
+      "tags": [
+        "IA"
+      ],
+      "score": 29.8,
+      "insight": "Leitura de 42 min."
+    },
+    {
+      "title": "Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In, Escalating Geopolitics, and 2027 RSI Predictions",
+      "url": "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model",
+      "source": "Interconnects",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-12-02T19:56:47.000Z",
+      "summary": "Florian Brand and Nathan Lambert are now podcasting once a month for Interconnects.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 35,
+      "author": "Nathan Lambert",
+      "id": "ca73653109",
+      "feed": "Interconnects",
+      "tags": [
+        "Big Tech"
+      ],
+      "score": 22.6,
+      "insight": "Leitura de 35 min."
+    },
+    {
+      "title": "wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma",
+      "source": "GitHub",
+      "section": "repo",
+      "publishedAt": "2026-12-02T18:09:07.000Z",
+      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 3012,
+      "language": "Rust",
+      "image": "https://avatars.githubusercontent.com/u/263823322?v=4",
+      "id": "d98472028d",
+      "feed": "GitHub",
+      "tags": [],
+      "score": 11.6,
+      "insight": "3.012 estrelas em poucos dias, escrito em Rust."
+    },
+    {
+      "title": "Nwflower/Reims-Go",
+      "url": "https://github.com/Nwflower/Reims-Go",
+      "source": "GitHub",
+      "section": "repo",
+      "publishedAt": "2026-11-28T10:38:22.000Z",
+      "summary": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "stars": 1956,
+      "language": "Go",
+      "image": "https://avatars.githubusercontent.com/u/105714958?v=4",
+      "id": "361234f7b6",
+      "feed": "GitHub",
+      "tags": [],
+      "score": 10.9,
+      "insight": "1.956 estrelas em poucos dias, escrito em Go."
+    },
+    {
+      "title": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "source": "GitHub",
+      "section": "repo",
+      "publishedAt": "2026-12-02T08:36:55.000Z",
+      "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "stars": 1730,
+      "language": "C++",
+      "image": "https://avatars.githubusercontent.com/u/100222176?v=4",
+      "id": "28e8d3602a",
+      "feed": "GitHub",
+      "tags": [],
+      "score": 10.8,
+      "insight": "1.730 estrelas em poucos dias, escrito em C++."
+    },
+    {
+      "title": "Wangdev0/ebti",
+      "url": "https://github.com/Wangdev0/ebti",
+      "source": "GitHub",
+      "section": "repo",
+      "publishedAt": "2026-11-30T16:12:36.000Z",
+      "summary": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "stars": 1159,
+      "language": "TypeScript",
+      "image": "https://avatars.githubusercontent.com/u/289119674?v=4",
+      "id": "679b13e235",
+      "feed": "GitHub",
+      "tags": [],
+      "score": 10.2,
+      "insight": "1.159 estrelas em poucos dias, escrito em TypeScript."
+    },
+    {
+      "title": "gokayfem/glsl-studies",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "source": "GitHub",
+      "section": "repo",
+      "publishedAt": "2026-11-27T09:15:43.000Z",
+      "summary": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "stars": 1144,
+      "language": "GLSL",
+      "image": "https://avatars.githubusercontent.com/u/88277926?v=4",
+      "id": "bd21054519",
+      "feed": "GitHub",
+      "tags": [],
+      "score": 10.2,
+      "insight": "1.144 estrelas em poucos dias, escrito em GLSL."
+    },
+    {
+      "title": "ZiZc3/VI-Patch",
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "source": "GitHub",
+      "section": "repo",
+      "publishedAt": "2026-11-27T02:41:47.000Z",
+      "summary": "VI patches for PS5",
+      "stars": 1129,
+      "language": "C",
+      "image": "https://avatars.githubusercontent.com/u/60833584?v=4",
+      "id": "42648bed9f",
+      "feed": "GitHub",
+      "tags": [],
+      "score": 10.1,
+      "insight": "1.129 estrelas em poucos dias, escrito em C."
+    }
+  ],
+  "counts": {
+    "total": 42
+  }
+}
