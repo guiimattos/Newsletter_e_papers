@@ -1,45 +1,45 @@
 {
   "title": "OpenClaw Tech Brief",
-  "generatedAt": "2026-12-08T00:20:40.845Z",
-  "date": "2026-12-07",
-  "dateLabel": "07/12/2026 21:20",
+  "generatedAt": "2026-12-08T22:13:26.805Z",
+  "date": "2026-12-08",
+  "dateLabel": "08/12/2026 19:13",
   "summary": "As principais notícias de tecnologia, startups e pesquisa das últimas 48 horas, escolhidas entre dezenas de fontes.",
   "highlights": [],
   "tags": [
     {
       "tag": "IA",
-      "count": 22
+      "count": 26
     },
     {
       "tag": "Rodada",
-      "count": 10
+      "count": 13
+    },
+    {
+      "tag": "Big Tech",
+      "count": 8
+    },
+    {
+      "tag": "Segurança",
+      "count": 4
     },
     {
       "tag": "Chips",
       "count": 4
     },
     {
-      "tag": "Big Tech",
-      "count": 3
-    },
-    {
       "tag": "Cripto",
-      "count": 3
-    },
-    {
-      "tag": "Segurança",
-      "count": 3
+      "count": 2
     },
     {
       "tag": "Regulação",
-      "count": 2
+      "count": 1
     },
     {
       "tag": "Dev",
       "count": 1
     },
     {
-      "tag": "Hardware",
+      "tag": "Espaço",
       "count": 1
     }
   ],
@@ -50,443 +50,502 @@
     "reads": 5,
     "papers": 6,
     "repos": 6,
-    "rounds": 7,
-    "sources": 32
+    "rounds": 9,
+    "sources": 35
   },
   "lead": {
-    "title": "Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
-    "source": "Bloomberg",
-    "publisher": "Bloomberg",
+    "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+    "source": "The Verge",
+    "publisher": "",
     "section": "news",
-    "publishedAt": "2026-12-07T17:00:50.000Z",
-    "summary": "Nvidia Corp., Microsoft Corp. and OpenAI are forming a new consortium focused on ensuring users can exchange data between various …",
-    "image": "",
+    "publishedAt": "2026-12-08T21:31:00.000Z",
+    "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The…",
+    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
     "points": 0,
     "readingMinutes": 0,
-    "author": "",
-    "id": "81ebd6d6bb",
-    "feed": "Techmeme",
+    "author": "Emma Roth",
+    "id": "e94cbfe696",
+    "feed": "The Verge",
     "tags": [
       "IA",
-      "Chips",
-      "Big Tech"
+      "Segurança",
+      "Cripto"
     ],
-    "score": 59.7,
+    "score": 54,
     "insight": ""
   },
   "sections": {
     "news": [
       {
-        "title": "California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training",
-        "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23?st=51j4Vk&reflink=desktopwebshare_permalink",
-        "source": "Wall Street Journal",
-        "publisher": "Wall Street Journal",
+        "title": "Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MDk2OSwiZXhwIjoxNzk3MzY1NzY5LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.y1EmzNMCeqNcG60ZclH2853E_rLnOGilQdK_wIR_w5M",
+        "source": "Bloomberg",
+        "publisher": "Bloomberg",
         "section": "news",
-        "publishedAt": "2026-12-07T18:10:00.000Z",
-        "summary": "A bill aims to address growing public concerns over AI technology developed by OpenAI, Anthropic and other large developers",
+        "publishedAt": "2026-12-08T20:40:01.000Z",
+        "summary": "Apple Inc. is pushing to introduce a robotic version of its new HomeView device next year, looking to demonstrate progress in artificial intelligence-powered hardware.",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
         "author": "",
-        "id": "6a26a433f7",
+        "id": "4fb2f09bd0",
         "feed": "Techmeme",
         "tags": [
           "IA",
-          "Dev"
+          "Big Tech"
         ],
-        "score": 48,
+        "score": 54.7,
         "insight": ""
       },
       {
-        "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-        "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
-        "source": "TechCrunch",
+        "title": "A data center trade group set new standards for companies",
+        "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+        "source": "The Verge",
         "publisher": "",
         "section": "news",
-        "publishedAt": "2026-12-07T21:23:35.000Z",
-        "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+        "publishedAt": "2026-12-08T18:46:52.000Z",
+        "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic,…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Justine Calma",
+        "id": "21e46bc44c",
+        "feed": "The Verge",
+        "tags": [
+          "IA",
+          "Big Tech"
+        ],
+        "score": 50,
+        "insight": ""
+      },
+      {
+        "title": "Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance's founder forbade distillation",
+        "url": "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals",
+        "source": "The Information",
+        "publisher": "The Information",
+        "section": "news",
+        "publishedAt": "2026-12-08T19:55:15.000Z",
+        "summary": "ByteDance CEO Rubo Liang is taking charge of AI development for the company as it tries to catch up to rivals such as Moonshot AI and DeepSeek.",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
-        "author": "Tim Fernholz",
-        "id": "9b4ea3bd6d",
+        "author": "",
+        "id": "5ccdff7ac1",
+        "feed": "Techmeme",
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 47.3,
+        "insight": ""
+      },
+      {
+        "title": "Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z",
+        "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+        "source": "TechCrunch",
+        "publisher": "TechCrunch",
+        "section": "news",
+        "publishedAt": "2026-12-08T20:50:02.000Z",
+        "summary": "How can an AI model be smart enough to solve a century-old math problem, but too clueless to be a useful coworker?",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "ca039f23cb",
+        "feed": "Techmeme",
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 46.7,
+        "insight": ""
+      },
+      {
+        "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+        "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+        "source": "TechCrunch",
+        "publisher": "",
+        "section": "news",
+        "publishedAt": "2026-12-08T11:00:00.000Z",
+        "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Ram Iyer",
+        "id": "d225005933",
         "feed": "TechCrunch",
         "tags": [
           "IA",
           "Chips",
-          "Regulação"
+          "Rodada"
         ],
         "score": 46.3,
         "insight": ""
       },
       {
-        "title": "Source: JPMorgan Chase is in talks with AI companies about setting up integrations that let agents use customers' Chase cards to make purchases on their behalf",
-        "url": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
-        "source": "The Information",
-        "publisher": "The Information",
+        "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+        "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+        "source": "The Verge",
+        "publisher": "",
         "section": "news",
-        "publishedAt": "2026-12-07T18:00:00.000Z",
-        "summary": "JPMorgan Chase is in talks with several leading AI firms about setting up direct integrations to allow agents to use customers' Chase cards …",
-        "image": "",
+        "publishedAt": "2026-12-08T19:40:46.000Z",
+        "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals,…",
+        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
         "points": 0,
         "readingMinutes": 0,
-        "author": "",
-        "id": "4273aa242a",
-        "feed": "Techmeme",
+        "author": "Emma Roth",
+        "id": "a2c35f269a",
+        "feed": "The Verge",
         "tags": [
-          "IA"
+          "IA",
+          "Chips",
+          "Regulação"
         ],
-        "score": 46,
+        "score": 45.3,
         "insight": ""
       },
       {
-        "title": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA",
-        "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
-        "source": "New York Times",
-        "publisher": "New York Times",
+        "title": "Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up",
+        "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+        "source": "TechCrunch",
+        "publisher": "TechCrunch",
         "section": "news",
-        "publishedAt": "2026-12-07T23:50:12.000Z",
-        "summary": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.",
+        "publishedAt": "2026-12-08T18:35:00.000Z",
+        "summary": "Canva today released a new AI assistant, called Cora, that works across the platform's features to create designs, which Canva says will sharply reduce its AI costs.",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
         "author": "",
-        "id": "69802d9bcf",
+        "id": "fe45116b53",
         "feed": "Techmeme",
         "tags": [
-          "IA",
-          "Cripto"
+          "IA"
         ],
         "score": 44,
         "insight": ""
       },
       {
-        "title": "Instinct and DoorDash team up for agent-led deliveries",
-        "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-        "source": "TechCrunch",
+        "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+        "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+        "source": "Ars Technica",
         "publisher": "",
         "section": "news",
-        "publishedAt": "2026-12-07T23:21:34.000Z",
-        "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-        "image": "",
+        "publishedAt": "2026-12-08T17:14:00.000Z",
+        "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
         "points": 0,
         "readingMinutes": 0,
-        "author": "Lucas Ropek",
-        "id": "b9c85b8a18",
-        "feed": "TechCrunch",
+        "author": "\n                    Ryan Whitwam\n                ",
+        "id": "623145ed06",
+        "feed": "Ars Technica",
         "tags": [
-          "IA"
+          "IA",
+          "Big Tech"
         ],
-        "score": 39,
+        "score": 40.7,
         "insight": ""
       },
       {
-        "title": "Critical Vulnerability Chain in TeamViewer Clients",
-        "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
         "source": "Hacker News",
         "publisher": "",
         "section": "news",
-        "publishedAt": "2026-12-07T11:35:17.000Z",
-        "summary": "517 pontos e discussão ativa no Hacker News.",
+        "publishedAt": "2026-12-08T14:48:53.000Z",
+        "summary": "534 pontos e discussão ativa no Hacker News.",
         "image": "",
-        "points": 517,
+        "points": 534,
         "readingMinutes": 0,
-        "author": "gaybees",
-        "id": "97e21cfd95",
+        "author": "encyclopedism",
+        "id": "88d5387b91",
         "feed": "Hacker News",
         "tags": [
-          "Segurança"
-        ],
-        "score": 38,
-        "insight": ""
-      },
-      {
-        "title": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption",
-        "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
-        "source": "South China Morning Post",
-        "publisher": "South China Morning Post",
-        "section": "news",
-        "publishedAt": "2026-12-07T19:15:01.000Z",
-        "summary": "MiniMax model was able to compromise several algorithms previously submitted to the US National Institute of Standards and Technology",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "",
-        "id": "d7591afb55",
-        "feed": "Techmeme",
-        "tags": [
-          "IA"
-        ],
-        "score": 35.3,
-        "insight": ""
-      },
-      {
-        "title": "How a Secret Longevity Project in Bhutan Fell Apart",
-        "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
-        "source": "Wired",
-        "publisher": "",
-        "section": "news",
-        "publishedAt": "2026-12-07T12:00:00.000Z",
-        "summary": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.",
-        "image": "https://media.wired.com/photos/6b12d2e516e27269a0832e62/master/pass/112726-Bhutan%20Bitcoin%20City.jpg",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Emily Mullin",
-        "id": "2ed5421d36",
-        "feed": "Wired",
-        "tags": [
-          "Regulação"
-        ],
-        "score": 34,
-        "insight": ""
-      },
-      {
-        "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-        "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-        "source": "MIT Technology Review",
-        "publisher": "",
-        "section": "news",
-        "publishedAt": "2026-12-07T18:28:21.000Z",
-        "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s…",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "James O'Donnell",
-        "id": "7c6e87c8ff",
-        "feed": "MIT Technology Review",
-        "tags": [
           "IA",
-          "Cripto"
+          "Segurança",
+          "Dev"
         ],
-        "score": 33.3,
+        "score": 40.7,
         "insight": ""
       },
       {
-        "title": "Have I Been Pwned: DoorDash's breach affects 273M+ customers; the leaked data includes customer names, email addresses, phone numbers, and drop-off locations",
-        "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-        "source": "TechCrunch",
-        "publisher": "TechCrunch",
+        "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+        "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+        "source": "Ars Technica",
+        "publisher": "",
         "section": "news",
-        "publishedAt": "2026-12-07T18:05:02.000Z",
-        "summary": "A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned.",
-        "image": "",
+        "publishedAt": "2026-12-08T19:53:50.000Z",
+        "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+        "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
         "points": 0,
         "readingMinutes": 0,
-        "author": "",
-        "id": "2f20601620",
-        "feed": "Techmeme",
+        "author": "\n                    Jeremy Hsu\n                ",
+        "id": "6e5daaebf4",
+        "feed": "Ars Technica",
         "tags": [
-          "Segurança"
+          "Big Tech"
         ],
-        "score": 33,
+        "score": 40.3,
         "insight": ""
       }
     ],
     "startups": [
       {
-        "title": "Tel Aviv-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8",
-        "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-        "source": "TechCrunch",
-        "publisher": "TechCrunch",
+        "title": "Overland AI, which builds off-road robots and autonomous vehicles for the US military, raised $360M at a $1.5B valuation, closing out its Series B at $460M",
+        "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/",
+        "source": "GeekWire",
+        "publisher": "GeekWire",
         "section": "startup",
-        "publishedAt": "2026-12-07T17:25:00.000Z",
-        "summary": "Cybersecurity is going through a rough patch. In recent months, concerns have mounted over the potential weaponization of AI …",
+        "publishedAt": "2026-12-08T18:40:00.000Z",
+        "summary": "Seattle-based Overland AI has raised $360 million in a funding round that values the 4-year-old defense startup at $1.5 billion.",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
         "author": "",
-        "id": "713b61aeaf",
+        "id": "2bf4aec8c8",
         "feed": "Techmeme",
         "funding": {
           "currency": "USD",
-          "amount": 19000000,
-          "round": "Series A"
-        },
-        "tags": [
-          "IA",
-          "Segurança",
-          "Rodada"
-        ],
-        "score": 54.3,
-        "insight": ""
-      },
-      {
-        "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-        "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-        "source": "TechCrunch",
-        "publisher": "",
-        "section": "startup",
-        "publishedAt": "2026-12-07T18:37:57.000Z",
-        "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Kirsten Korosec",
-        "id": "f3c40c48fa",
-        "feed": "TechCrunch",
-        "funding": {
-          "currency": "USD",
-          "amount": 10000000000,
-          "round": ""
-        },
-        "tags": [
-          "IA",
-          "Chips",
-          "Rodada"
-        ],
-        "score": 52.3,
-        "insight": ""
-      },
-      {
-        "title": "AI data startup Datology raises $100 million at $1 billion valuation",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
-        "source": "Reuters",
-        "publisher": "Reuters",
-        "section": "startup",
-        "publishedAt": "2026-12-07T10:23:30.000Z",
-        "summary": "",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "",
-        "id": "95f8e784b6",
-        "feed": "Google News: Funding",
-        "funding": {
-          "currency": "USD",
-          "amount": 100000000,
-          "round": ""
-        },
-        "tags": [
-          "IA",
-          "Rodada"
-        ],
-        "score": 50.7,
-        "insight": ""
-      },
-      {
-        "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
-        "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
-        "source": "Sifted",
-        "publisher": "",
-        "section": "startup",
-        "publishedAt": "2026-12-07T16:55:35.000Z",
-        "summary": "",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "",
-        "id": "989455d285",
-        "feed": "Sifted",
-        "funding": {
-          "currency": "USD",
-          "amount": 100000000,
+          "amount": 360000000,
           "round": "Series B"
         },
         "tags": [
           "IA",
           "Rodada"
         ],
-        "score": 49.7,
+        "score": 64.6,
         "insight": ""
       },
       {
-        "title": "Exclusive: Physical AI startup Burro raises $30M",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTdJT2p3UWRWUF9qbHFxdWlaR3lvQ0dfd1Z6VlBNNm1MTldnLXctemtURzhyTlVzYTRVN1A4andveEJxbEJBVldBTWZaOVJpbUlCVzRIclh0NzE1ZThDT0t2dHNPcnRoZ29VbU1lQWRPa1J6NThOR0VHZHZqRHNSTkVKTEFqc29TTkpfOEdMMWxucGRwUmxr?oc=5",
-        "source": "Axios",
-        "publisher": "Axios",
+        "title": "Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round",
+        "source": "Bloomberg",
+        "publisher": "Bloomberg",
         "section": "startup",
-        "publishedAt": "2026-12-07T22:10:19.000Z",
-        "summary": "",
+        "publishedAt": "2026-12-08T21:00:54.000Z",
+        "summary": "ClickHouse Inc. is in talks for a new funding round that would value the startup at about $25 billion, according to people familiar …",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
         "author": "",
-        "id": "b16500573e",
-        "feed": "Google News: Funding",
-        "funding": {
-          "currency": "USD",
-          "amount": 30000000,
-          "round": ""
-        },
-        "tags": [
-          "IA",
-          "Rodada"
-        ],
-        "score": 41.8,
-        "insight": ""
-      },
-      {
-        "title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN0lGQ1lqYVlEMWtkS3NhVlhMX0cwZG9ZX1lxMXJwdWxRYWs2bkpKMnlkUVp3elV0b1ZEMzRvRUIzNUR3R0dlTm92NGNNNElDcDNpbkdWbmlJTzlRcEc0cTBNYy1Qc1FmekNHSVB0akpIeElsTXlzczVWYlE2OUJNem1jNWRIMXFVWkk3MFY3TlZDeW44dlVTMUU4SlVDQUdsVmNjSVoxYzU?oc=5",
-        "source": "Bloomberg.com",
-        "publisher": "Bloomberg.com",
-        "section": "startup",
-        "publishedAt": "2026-12-07T12:00:29.000Z",
-        "summary": "",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "",
-        "id": "2843767194",
-        "feed": "Google News: Funding",
-        "funding": null,
-        "tags": [
-          "IA",
-          "Rodada"
-        ],
-        "score": 40,
-        "insight": ""
-      },
-      {
-        "title": "Robotics chip startup Weifan raises hundreds of millions of yuan in angel funding",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVI0VDVpejFiV0M4Uzd0MlR1ZExuMURYX2h5c0lyNDRyTkI4cnlsTmhzYWpObmhVckRid2tjLWNjOXctbUVIWnIyQXZ0YnE2eVJ0UmdDRmtieXF2am5hRjFnWE5IOV9Tc2RsRFBvaUx5akZQUF9sOHZRUWJXN0hfNllEMnJuTFJnYlpOZnp2dHNYX2ZHR0ozc1dGMXByRURLNS0xYW1rX1NBNENBLWl0UnNJdHQ?oc=5",
-        "source": "TechNode",
-        "publisher": "TechNode",
-        "section": "startup",
-        "publishedAt": "2026-12-07T08:04:13.000Z",
-        "summary": "",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "",
-        "id": "a979939270",
-        "feed": "Google News: Funding",
-        "funding": null,
-        "tags": [
-          "Chips",
-          "Rodada"
-        ],
-        "score": 39.7,
-        "insight": ""
-      },
-      {
-        "title": "D.C. defense startup Covenant raises $500M, hits $4B valuation",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOGUzVE50U3o2REMzNktTcGdRU18tQWgzLXlKbVpBaG9LakFKb29YaFZXeUJ4MXJzSnZzZ21UQi1XZ2xFWjB0SVVOR29GenhkZHJkQjhNbHJVM2NxTzFxU3Fsd0pWalRMb2RxNDk1ekNPd1lVcGU4elAwblVqalBlQ1Rwd3dOVzl2Q2Jzd2t3TFFSUjNrWGdGMA?oc=5",
-        "source": "The Business Journals",
-        "publisher": "The Business Journals",
-        "section": "startup",
-        "publishedAt": "2026-12-07T17:35:00.000Z",
-        "summary": "",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "",
-        "id": "f4c8ed3006",
-        "feed": "Google News: Funding",
+        "id": "08ecf18a89",
+        "feed": "Techmeme",
         "funding": {
           "currency": "USD",
           "amount": 500000000,
           "round": ""
         },
         "tags": [
+          "Big Tech",
           "Rodada"
         ],
-        "score": 37.7,
+        "score": 61.4,
+        "insight": ""
+      },
+      {
+        "title": "Mottu, which runs a fleet of about 250K rental motorcycles for delivery drivers in Brazil and Mexico, raised $125M led by Uber at a $1.2B post-money valuation",
+        "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+        "source": "TechCrunch",
+        "publisher": "TechCrunch",
+        "section": "startup",
+        "publishedAt": "2026-12-08T19:40:01.000Z",
+        "summary": "Uber is backing Brazilian motorcycle rental startup Mottu as the U.S. ride-hailing giant looks to expand its network of drivers …",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "13623f9ec0",
+        "feed": "Techmeme",
+        "funding": {
+          "currency": "USD",
+          "amount": 125000000,
+          "round": ""
+        },
+        "tags": [
+          "Rodada"
+        ],
+        "score": 49.4,
+        "insight": ""
+      },
+      {
+        "title": "Israeli startup Kora Security raises $20 million to bring AI agents into cybersecurity teams",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EZWdVTnU2aFhnVEJsVl9CTGtvTnduWkdjZnNScTdsd0pDY0R5Vk0yWTJPLWI3a2ctY2tXSXR3N0RGeWtER250OXNnbHRWb1VsZFRMcXNjc2h4ZnI3SDNBa3lR?oc=5",
+        "source": "Ynetnews",
+        "publisher": "Ynetnews",
+        "section": "startup",
+        "publishedAt": "2026-12-08T13:11:11.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "ce57eca983",
+        "feed": "Google News: Funding",
+        "funding": {
+          "currency": "USD",
+          "amount": 20000000,
+          "round": ""
+        },
+        "tags": [
+          "IA",
+          "Segurança",
+          "Rodada"
+        ],
+        "score": 48.3,
+        "insight": ""
+      },
+      {
+        "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+        "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+        "source": "TechCrunch Startups",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-08T16:41:00.000Z",
+        "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Julie Bort",
+        "id": "148490d6ff",
+        "feed": "TechCrunch Startups",
+        "funding": {
+          "currency": "USD",
+          "amount": 35000000,
+          "round": ""
+        },
+        "tags": [
+          "IA",
+          "Segurança",
+          "Rodada"
+        ],
+        "score": 47.9,
+        "insight": ""
+      },
+      {
+        "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+        "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+        "source": "TechCrunch Startups",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-08T14:00:00.000Z",
+        "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Aisha Malik",
+        "id": "40fed6cb80",
+        "feed": "TechCrunch Startups",
+        "funding": {
+          "currency": "USD",
+          "amount": 6000000,
+          "round": ""
+        },
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 46.1,
+        "insight": ""
+      },
+      {
+        "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzkxVENON3JoZElLZ1RRQndFY1Qwa1JRMHU3VHdnUkg5LTNBazF2Y3Nja05FclM0b2lOVU4xdnhKSEVVNWthYXlPbUlfbzZKVHQwMzlSeEpjSm5Pd3U0OVV0WFc5OGI5N05QT3dROTNOR0VOanpoanFYVWdObWhlWjBaWmk3enVhTVBpeDNOellsTWRSZlBrR0JPbFc?oc=5",
+        "source": "Yahoo Finance",
+        "publisher": "Yahoo Finance",
+        "section": "startup",
+        "publishedAt": "2026-12-08T19:06:01.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "fbdeaaf1bc",
+        "feed": "Google News: IA",
+        "funding": null,
+        "tags": [
+          "IA",
+          "Chips",
+          "Espaço"
+        ],
+        "score": 46,
+        "insight": ""
+      },
+      {
+        "title": "AI safety startup White Circle raises $60m at $500m valuation",
+        "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
+        "source": "Sifted",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-08T15:36:40.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "df4b78163f",
+        "feed": "Sifted",
+        "funding": {
+          "currency": "USD",
+          "amount": 60000000,
+          "round": ""
+        },
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 43.8,
         "insight": ""
       }
     ],
     "brasil": [
+      {
+        "title": "Gigantes de IA se unem para padronizar contexto e habilidades de agentes",
+        "url": "https://canaltech.com.br/inteligencia-artificial/gigantes-de-ia-se-unem-para-padronizar-contexto-e-habilidades-de-agentes/",
+        "source": "Canaltech",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-08T21:01:00.000Z",
+        "summary": "Gigantes de IA se unem para padronizar contexto e habilidades de agentes OpenAI, Nvidia, Microsoft e Notion anunciaram, nesta segunda-feira (7), uma iniciativa conjunta para desenvolver padrões que permitam o compartilhamento de informações, instruções e habilidades entre agentes de inteligência…",
+        "image": "https://tl.ctcdn.com.br/h_M5gp3mJqnzzMuZjeWZkGMxOTA=/1200x675/smart/filters:format(webp):quality(85)/d0423c97-52b8-4690-b81a-2786671f910f.png",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Marcelo Fischer",
+        "id": "2792d5f21a",
+        "feed": "Canaltech",
+        "funding": null,
+        "tags": [
+          "IA",
+          "Chips",
+          "Big Tech"
+        ],
+        "score": 46.7,
+        "insight": ""
+      },
+      {
+        "title": "Startup que nasceu numa garagem vira unicórnio com aporte de R$ 709 milhões liderado pela Uber",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdVhsbmEzOUNzcnRZcDFLNEs3R1hiWmt0a1F4enpGRDVJRW10aWVUZjFHV0lhbXRoMVM1NXJEWGpyNnA5ZGdWNWh6NzVqZ09WT0Z3U1pkbllTOUFpZlBqMEItZ3ZocEVodEtwQnhvYkdzaUVkZFVUa2RMTUpFbWI0V0l5Zmp1UkY2c3BLZU5NOHFKaWdtMFE1WDRLNDBNdUVBSmFiODhTRVEwc0MweWd4ZjZiTzFMUUZPZ1dHN0xn?oc=5",
+        "source": "Exame",
+        "publisher": "Exame",
+        "section": "brasil",
+        "publishedAt": "2026-12-08T18:02:41.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "70e5aaddfe",
+        "feed": "Google News: Startups BR",
+        "funding": {
+          "currency": "BRL",
+          "amount": 709000000,
+          "round": ""
+        },
+        "tags": [
+          "Rodada"
+        ],
+        "score": 45.5,
+        "insight": ""
+      },
       {
         "title": "Com aporte de R$ 3 milhões, startup quer criar agentes de IA para analisar preços de planos de saúde",
         "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMU1UdWpFampRNDNGelMxUTlLakJqSXBZQXh6MUl5RlZybnhqWExQLXp6aC1PRkNMRlg2TXVuTWtDNlM2bjlFVzYxZU80NlVMWUF0YzFnUTJBXzcxb3lyenpkV2NLUVZ2T3lBMXRIU0s0YWZwZ2VmMjBCcDZCek01TExFTzFZcEtha0M3SGZHUTVWZFNfQVNuX0xjM0M1OXJBd3hLOEJOeFFCYXBS?oc=5",
@@ -510,108 +569,70 @@
           "IA",
           "Rodada"
         ],
-        "score": 44.8,
+        "score": 37.5,
         "insight": ""
       },
       {
-        "title": "Xiaomi desafia Mark Zuckerberg com novo óculos inteligente com câmera 4K",
-        "url": "https://canaltech.com.br/produtos/xiaomi-desafia-mark-zuckerberg-com-novo-oculos-inteligente-com-camera-4k/",
+        "title": "Na IA, a maré não leva mais todo mundo para cima, dizem BlackRock e J.P. Morgan",
+        "url": "https://neofeed.com.br/negocios/na-ia-a-mare-nao-leva-mais-todo-mundo-para-cima-dizem-blackrock-e-j-p-morgan/",
+        "source": "Neofeed",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-08T19:28:19.000Z",
+        "summary": "Depois de um ciclo de valorização em inteligência artificial impulsionado pelas grandes empresas de tecnologia e pelos investimentos em infraestrutura, grandes gestores globais avaliam que 2027 exigirá mais seletividade. “Não vai ser mais aquela maré que vem e leva toda empresa de IA para cima.…",
+        "image": "https://neofeed.com.br/wp-content/uploads/2026/07/inteligencia-artificial-mais-bolha-300x169.jpg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Beatriz Quesada",
+        "id": "6aa3cddd93",
+        "feed": "Neofeed",
+        "funding": null,
+        "tags": [
+          "IA"
+        ],
+        "score": 36.3,
+        "insight": ""
+      },
+      {
+        "title": "Canva lança IA para criar posts e apresentações editáveis de graça",
+        "url": "https://canaltech.com.br/internet-e-redes-sociais/canva-lanca-ia-para-criar-posts-e-apresentacoes-editaveis-de-graca/",
         "source": "Canaltech",
         "publisher": "",
         "section": "brasil",
-        "publishedAt": "2026-12-07T16:19:17.000Z",
-        "summary": "Xiaomi desafia Mark Zuckerberg com novo óculos inteligente com câmera 4K A Xiaomi revelou detalhes dos novos AI Glasses Pro, óculos inteligentes que terão gravação de vídeo em 4K e recursos de inteligência artificial (IA). O anúncio coloca a fabricante chinesa na disputa por um segmento que tem os…",
-        "image": "https://tl.ctcdn.com.br/xQLoekxrmdNrQUAtFiYFQaBV6is=/1200x675/smart/filters:format(webp):quality(85)/63ccfaf2-fabb-4390-a7ad-441a33995960.png",
+        "publishedAt": "2026-12-08T18:00:00.000Z",
+        "summary": "Canva lança IA para criar posts e apresentações editáveis de graça O Canva lançou nesta terça-feira (8) o Cora, um assistente de inteligência artificial (IA) que funciona como um chatbot dentro da plataforma de design. Na conversa, o usuário pode enviar a foto de um produto, pedir um post para o…",
+        "image": "https://tl.ctcdn.com.br/2QNR81uIyBAeTsAMC-KNkwKHQrY=/1200x675/smart/filters:format(webp):quality(85)/5dd391c8-1388-424a-95b8-f120447f02bb.png",
         "points": 0,
         "readingMinutes": 0,
-        "author": "João Melo",
-        "id": "e2eef4a926",
+        "author": "Marcelo Fischer",
+        "id": "6c55ff13fa",
         "feed": "Canaltech",
         "funding": null,
         "tags": [
           "IA"
         ],
-        "score": 33.3,
+        "score": 32.7,
         "insight": ""
       },
       {
-        "title": "initdesk conecta o suporte a LLMs e abre os chamados para toda a empresa",
-        "url": "https://startups.com.br/branded-content/initdesk-conecta-o-suporte-a-llms-e-abre-os-chamados-para-toda-a-empresa/",
+        "title": "Mais do que consultor com IA, Decade vira agente de investimentos",
+        "url": "https://startups.com.br/negocios/fintech/mais-do-que-consultor-com-ia-decade-vira-agente-de-investimentos/",
         "source": "Startups.com.br",
         "publisher": "",
         "section": "brasil",
-        "publishedAt": "2026-12-07T17:45:46.000Z",
-        "summary": "initdesk | Imagem: Divulgação Com integração via MCP ao Claude e ao ChatGPT, além de usuários ilimitados, o help desk leva as conversas com clientes às áreas de produto, engenharia e financeiro e corta custos O post initdesk conecta o suporte a LLMs e abre os chamados para toda a empresa apareceu…",
-        "image": "https://uploads.startups.com.br/2026/12/initdesk.jpg",
+        "publishedAt": "2026-12-08T11:00:00.000Z",
+        "summary": "Vitor Olivier e Felipe Meneses, fundadores da Decade | Foto: divulgação Fintech do ex-CTO do Nubank passa a executar ordens de investimento pela plataforma, e lança um plano de R$ 50 para chegar a um público mais amplo O post Mais do que consultor com IA, Decade vira agente de investimentos…",
+        "image": "https://uploads.startups.com.br/2026/12/1320-X-768-8.jpg",
         "points": 0,
         "readingMinutes": 0,
-        "author": "Initdesk",
-        "id": "24f6b33a45",
+        "author": "Leandro Miguel Souza",
+        "id": "11d61032ce",
         "feed": "Startups.com.br",
         "funding": null,
         "tags": [
           "IA"
         ],
-        "score": 32,
-        "insight": ""
-      },
-      {
-        "title": "Laura Constantini é a nova colunista do Startups",
-        "url": "https://startups.com.br/negocios/laura-constantini-e-a-nova-colunista-do-startups/",
-        "source": "Startups.com.br",
-        "publisher": "",
-        "section": "brasil",
-        "publishedAt": "2026-12-07T15:38:55.000Z",
-        "summary": "Laura Constantini, fundadora da Nido | Foto: Divulgação Coluna irá abordar assuntos que vão desde IA nos negócios, até estratégias de construção de portfólio neste momento de evolução da tecnologia O post Laura Constantini é a nova colunista do Startups apareceu primeiro em Startups.",
-        "image": "https://startups.com.br/wp-content/uploads/2024/03/1200x675-41.webp",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Stephanie Tondo",
-        "id": "8ce8cf0e8b",
-        "feed": "Startups.com.br",
-        "funding": null,
-        "tags": [
-          "IA"
-        ],
-        "score": 28.3,
-        "insight": ""
-      },
-      {
-        "title": "Nova regra prevê ajuste de R$ 390 bilhões em quatro anos, mas tem freio curto para dívida longa",
-        "url": "https://neofeed.com.br/economia/nova-regra-preve-ajuste-de-r-390-bilhoes-em-quatro-anos-mas-tem-freio-curto-para-divida-longa/",
-        "source": "Neofeed",
-        "publisher": "",
-        "section": "brasil",
-        "publishedAt": "2026-12-07T23:12:01.000Z",
-        "summary": "Brasília e São Paulo – A três semanas do fim de 2026, a equipe econômica do governo Lula anunciou na segunda-feira, 7 de dezembro, um novo plano fiscal que promete um impacto de R$ 390,9 bilhões até 2030, sendo R$ 78,4 bilhões apenas em 2027. O pacote será enviado ao Congresso Nacional por meio de…",
-        "image": "https://neofeed.com.br/wp-content/uploads/2026/12/pacote-fiscal-lula-3-1-300x169.jpg",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Cristiano Zaia e José Eduardo Barella",
-        "id": "5552282f00",
-        "feed": "Neofeed",
-        "funding": null,
-        "tags": [],
-        "score": 21.7,
-        "insight": ""
-      },
-      {
-        "title": "Direcional mira aliança estratégica e negocia fatia de 30% na Pacaembu",
-        "url": "https://neofeed.com.br/negocios/direcional-mira-alianca-estrategica-e-negocia-fatia-de-30-na-pacaembu/",
-        "source": "Neofeed",
-        "publisher": "",
-        "section": "brasil",
-        "publishedAt": "2026-12-07T23:01:59.000Z",
-        "summary": "A incorporadora mineira Direcional Engenharia anunciou que celebrou um memorando de entendimentos (MoU) não vinculante para uma potencial parceria estratégica com a Pacaembu Construtora, de São Paulo. Pelos termos do acordo em negociação, divulgado na noite de segunda-feira, 7 de dezembro, os…",
-        "image": "https://neofeed.com.br/wp-content/uploads/2026/12/direcional-engenharia-300x169.jpg",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Moacir Drska",
-        "id": "eda084da21",
-        "feed": "Neofeed",
-        "funding": null,
-        "tags": [],
-        "score": 21.7,
+        "score": 32.3,
         "insight": ""
       }
     ],
@@ -635,8 +656,29 @@
           "Big Tech",
           "Rodada"
         ],
-        "score": 51.5,
+        "score": 49.7,
         "insight": "Leitura de 33 min."
+      },
+      {
+        "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+        "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+        "source": "Import AI",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-12-07T14:02:45.000Z",
+        "summary": "Who decides about the moon?",
+        "image": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
+        "points": 0,
+        "readingMinutes": 9,
+        "author": "Jack Clark",
+        "id": "5a3da60e49",
+        "feed": "Import AI",
+        "tags": [
+          "IA",
+          "Big Tech"
+        ],
+        "score": 37.3,
+        "insight": "Leitura de 9 min."
       },
       {
         "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
@@ -656,8 +698,28 @@
           "IA",
           "Cripto"
         ],
-        "score": 27.9,
+        "score": 26.1,
         "insight": "Leitura de 1 min."
+      },
+      {
+        "title": "A web app for running live transcription through Cohere Transcribe 2",
+        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+        "source": "Simon Willison",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-12-07T21:46:56.000Z",
+        "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new…",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "a465ea7fa9",
+        "feed": "Simon Willison",
+        "tags": [
+          "IA"
+        ],
+        "score": 26,
+        "insight": "Análise para ler com calma."
       },
       {
         "title": "RSI's human factors",
@@ -676,183 +738,142 @@
         "tags": [
           "IA"
         ],
-        "score": 27.8,
+        "score": 26,
         "insight": "Leitura de 6 min."
-      },
-      {
-        "title": "How Ramp builds with AI",
-        "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
-        "source": "The Pragmatic Engineer",
-        "publisher": "",
-        "section": "read",
-        "publishedAt": "2026-12-02T16:56:36.000Z",
-        "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
-        "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png",
-        "points": 0,
-        "readingMinutes": 7,
-        "author": "Gergely Orosz",
-        "id": "408e34ea7e",
-        "feed": "The Pragmatic Engineer",
-        "tags": [
-          "IA"
-        ],
-        "score": 25.4,
-        "insight": "Leitura de 7 min."
-      },
-      {
-        "title": "Weekly Dose of Optimism #222",
-        "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
-        "source": "Not Boring",
-        "publisher": "",
-        "section": "read",
-        "publishedAt": "2026-12-04T13:59:21.000Z",
-        "summary": "CellGemma, BAJAA, Kyber Galaxy, Samsung River DC, Amazon Ergo, Euler + Strategy Case + Extra Doses",
-        "image": "https://substackcdn.com/image/fetch/$s_!319Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ad5e992-a93e-4076-8489-70056b068a76_960x540.gif",
-        "points": 0,
-        "readingMinutes": 11,
-        "author": "Packy McCormick",
-        "id": "82546d3f9a",
-        "feed": "Not Boring",
-        "tags": [
-          "Big Tech",
-          "Hardware"
-        ],
-        "score": 18.2,
-        "insight": "Leitura de 11 min."
       }
     ],
     "papers": [
       {
-        "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-        "url": "https://huggingface.co/papers/2612.04464",
+        "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+        "url": "https://huggingface.co/papers/2612.02290",
         "source": "Hugging Face Papers",
         "section": "paper",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
-        "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of…",
-        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04464.png",
-        "upvotes": 82,
-        "github": "https://github.com/SecondAct-AI/ORGWorld",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of…",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02290.png",
+        "upvotes": 30,
+        "github": "https://github.com/CognitiveAISystems/GigaEvo-Robotics",
         "authors": [
-          "Yingpeng Ma",
-          "Yifei Leng",
-          "Yixin Huang"
-        ],
-        "organization": "SecondAct",
-        "id": "baa1270d3f",
-        "feed": "Hugging Face Papers",
-        "tags": [],
-        "score": 63,
-        "insight": "Em alta na comunidade, com 82 upvotes no Hugging Face."
-      },
-      {
-        "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
-        "url": "https://huggingface.co/papers/2612.06392",
-        "source": "Hugging Face Papers",
-        "section": "paper",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
-        "summary": "VideoPkg and a Code-as-Action Video Harness enable small vision-language agents to perform video reasoning via executable code, with supervised fine-tuning and reinforcement learning improving long-video understanding and video deep research.",
-        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06392.png",
-        "upvotes": 19,
-        "github": "https://github.com/HKU-MMLab/VideoPkg",
-        "authors": [
-          "Chengqi Duan",
-          "Zhekai Chen",
-          "Donglei Yu"
-        ],
-        "organization": "The University of Hong Kong",
-        "id": "8f1158bd2e",
-        "feed": "Hugging Face Papers",
-        "tags": [],
-        "score": 53.9,
-        "insight": "Vem com código aberto, fácil de experimentar."
-      },
-      {
-        "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
-        "url": "https://huggingface.co/papers/2612.06455",
-        "source": "Hugging Face Papers",
-        "section": "paper",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
-        "summary": "As LLM multi-agent teams scale, central coordinators become slower and less effective, whereas adaptive leaderless mechanisms such as NatureSwarm preserve coordination and lower cost, especially under communication constraints.",
-        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06455.png",
-        "upvotes": 14,
-        "github": "https://github.com/NatureSwarm/NatureSwarm",
-        "authors": [
-          "Kunlun Zhu",
-          "Hongyi Du",
-          "Junyu Lu"
-        ],
-        "organization": "University of Illinois at Urbana-Champaign",
-        "id": "c9766000c9",
-        "feed": "Hugging Face Papers",
-        "tags": [],
-        "score": 53.4,
-        "insight": "Vem com código aberto, fácil de experimentar."
-      },
-      {
-        "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
-        "url": "https://huggingface.co/papers/2612.03822",
-        "source": "Hugging Face Papers",
-        "section": "paper",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
-        "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which…",
-        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03822.png",
-        "upvotes": 25,
-        "github": "https://github.com/OpenDCAI/GameFactory-3A",
-        "authors": [
-          "Dongge Yu",
-          "Yuran Wang",
-          "Bohan Zeng"
-        ],
-        "organization": "Peking University",
-        "id": "df65b8fdae",
-        "feed": "Hugging Face Papers",
-        "tags": [],
-        "score": 52.2,
-        "insight": "Em alta na comunidade, com 25 upvotes no Hugging Face."
-      },
-      {
-        "title": "Asynchronous Agentic Poisoning",
-        "url": "https://huggingface.co/papers/2612.06851",
-        "source": "Hugging Face Papers",
-        "section": "paper",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
-        "summary": "Memory evolution in LLM agents can be exploited by a malicious provider to implant hidden markers that later trigger unsafe behavior after deployment.",
-        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06851.png",
-        "upvotes": 14,
-        "github": "",
-        "authors": [
-          "Guangnian Wan",
-          "Shizun Wang",
-          "Qi Li"
+          "Egor Cherepanov",
+          "Nikita Kachaev",
+          "Aleksandr Ermakov"
         ],
         "organization": "",
-        "id": "79443f810b",
+        "id": "9e32ff95a6",
         "feed": "Hugging Face Papers",
         "tags": [],
-        "score": 50.4,
-        "insight": "Pesquisa recente que pode antecipar técnicas que ainda não chegaram ao mercado."
+        "score": 57.4,
+        "insight": "Em alta na comunidade, com 30 upvotes no Hugging Face."
       },
       {
-        "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-        "url": "https://huggingface.co/papers/2611.33165",
+        "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+        "url": "https://huggingface.co/papers/2612.11007",
         "source": "Hugging Face Papers",
         "section": "paper",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
-        "summary": "AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to a formal library. Existing…",
-        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.33165.png",
-        "upvotes": 8,
-        "github": "https://github.com/facebookresearch/autoformbench",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and…",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11007.png",
+        "upvotes": 32,
+        "github": "https://github.com/DAGroup-PKU/ReEmbody",
         "authors": [
-          "Charles Arnal",
-          "Ahmad Rammal",
-          "Niket Patel"
+          "Yichen Liu",
+          "Guodong Lv",
+          "Yintianrun Zhang"
         ],
-        "organization": "Meta",
-        "id": "d97e51ed79",
+        "organization": "",
+        "id": "65bdf34714",
         "feed": "Hugging Face Papers",
         "tags": [],
-        "score": 49,
+        "score": 55.7,
+        "insight": "Em alta na comunidade, com 32 upvotes no Hugging Face."
+      },
+      {
+        "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+        "url": "https://huggingface.co/papers/2612.10884",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "summary": "A large-scale benchmark study of agentic memory across long-horizon tasks finds that evaluated memory mechanisms are unreliable for continual learning and that memory-based self-improvement is not guaranteed.",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10884.png",
+        "upvotes": 20,
+        "github": "",
+        "authors": [
+          "Dongyang Fan",
+          "Alex Gronskiy",
+          "JP Vasseur"
+        ],
+        "organization": "NVIDIA",
+        "id": "0c68acc743",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 54,
+        "insight": "Em alta na comunidade, com 20 upvotes no Hugging Face."
+      },
+      {
+        "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+        "url": "https://huggingface.co/papers/2612.11702",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of…",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11702.png",
+        "upvotes": 3,
+        "github": "https://github.com/TencentARC/WorldRender",
+        "authors": [
+          "Chaofan Luo",
+          "Zihao Yang",
+          "Wangbo Yu"
+        ],
+        "organization": "",
+        "id": "c3bb5c17f3",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 48.7,
         "insight": "Novo benchmark ou dataset, um sinal técnico que pode virar produto."
+      },
+      {
+        "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+        "url": "https://huggingface.co/papers/2612.11533",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "summary": "LoopMax is a speculative decoding framework for looped Transformers that reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth and verifies across recurrent depths, yielding large decoding speedups and longer acceptance lengths.",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11533.png",
+        "upvotes": 63,
+        "github": "https://github.com/haiquanlu/LoopMax",
+        "authors": [
+          "Haiquan Lu",
+          "Zigeng Chen",
+          "Xinchao Wang"
+        ],
+        "organization": "National University of Singapore",
+        "id": "dcfcaabde7",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 47.7,
+        "insight": "Em alta na comunidade, com 63 upvotes no Hugging Face."
+      },
+      {
+        "title": "ManyUp: Multi-View Any Feature Upsampling",
+        "url": "https://huggingface.co/papers/2612.10935",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these…",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10935.png",
+        "upvotes": 45,
+        "github": "https://github.com/cvlab-kaist/ManyUp",
+        "authors": [
+          "Hyeonseo Yu",
+          "Hyunah Ko",
+          "Mungyeom Kim"
+        ],
+        "organization": "KAIST AI",
+        "id": "dcd5cf6e40",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 47.7,
+        "insight": "Em alta na comunidade, com 45 upvotes no Hugging Face."
       }
     ],
     "repos": [
@@ -862,15 +883,15 @@
         "source": "GitHub",
         "section": "repo",
         "publishedAt": "2026-12-02T18:09:07.000Z",
-        "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-        "stars": 12698,
+        "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+        "stars": 13879,
         "language": "Rust",
         "image": "https://avatars.githubusercontent.com/u/263823322?v=4",
         "id": "e327d0bf7b",
         "feed": "GitHub",
         "tags": [],
-        "score": 13.6,
-        "insight": "12.698 estrelas em poucos dias, escrito em Rust."
+        "score": 13.8,
+        "insight": "13.879 estrelas em poucos dias, escrito em Rust."
       },
       {
         "title": "larpcity/larp",
@@ -879,14 +900,14 @@
         "section": "repo",
         "publishedAt": "2026-12-05T11:09:19.000Z",
         "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-        "stars": 9274,
+        "stars": 11828,
         "language": "HLSL",
         "image": "https://avatars.githubusercontent.com/u/365798485?v=4",
         "id": "60aa5a4768",
         "feed": "GitHub",
         "tags": [],
-        "score": 13.2,
-        "insight": "9.274 estrelas em poucos dias, escrito em HLSL."
+        "score": 13.5,
+        "insight": "11.828 estrelas em poucos dias, escrito em HLSL."
       },
       {
         "title": "mxhm11cr/WSM",
@@ -895,14 +916,14 @@
         "section": "repo",
         "publishedAt": "2026-12-02T08:36:55.000Z",
         "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-        "stars": 5062,
+        "stars": 5713,
         "language": "C++",
         "image": "https://avatars.githubusercontent.com/u/100222176?v=4",
         "id": "28e8d3602a",
         "feed": "GitHub",
         "tags": [],
-        "score": 12.3,
-        "insight": "5.062 estrelas em poucos dias, escrito em C++."
+        "score": 12.5,
+        "insight": "5.713 estrelas em poucos dias, escrito em C++."
       },
       {
         "title": "HKUDS/Game-Anything",
@@ -911,30 +932,14 @@
         "section": "repo",
         "publishedAt": "2026-12-06T05:12:35.000Z",
         "summary": "Game-Anything: Play Games. Learn Anything",
-        "stars": 2349,
+        "stars": 3534,
         "language": "JavaScript",
         "image": "https://avatars.githubusercontent.com/u/118165258?v=4",
         "id": "a8957376c9",
         "feed": "GitHub",
         "tags": [],
-        "score": 11.2,
-        "insight": "2.349 estrelas em poucos dias, escrito em JavaScript."
-      },
-      {
-        "title": "luka0x12/Lyra",
-        "url": "https://github.com/luka0x12/Lyra",
-        "source": "GitHub",
-        "section": "repo",
-        "publishedAt": "2026-12-02T20:52:39.000Z",
-        "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-        "stars": 1814,
-        "language": "Python",
-        "image": "https://avatars.githubusercontent.com/u/218414541?v=4",
-        "id": "1b11d26422",
-        "feed": "GitHub",
-        "tags": [],
-        "score": 10.8,
-        "insight": "1.814 estrelas em poucos dias, escrito em Python."
+        "score": 11.8,
+        "insight": "3.534 estrelas em poucos dias, escrito em JavaScript."
       },
       {
         "title": "xikhar/pixelcore",
@@ -943,444 +948,519 @@
         "section": "repo",
         "publishedAt": "2026-12-04T00:52:37.000Z",
         "summary": "An Agent Skill for making pixel art games and animations",
-        "stars": 1462,
+        "stars": 1921,
         "language": "JavaScript",
         "image": "https://avatars.githubusercontent.com/u/215908419?v=4",
         "id": "754dcd052a",
         "feed": "GitHub",
         "tags": [],
-        "score": 10.5,
-        "insight": "1.462 estrelas em poucos dias, escrito em JavaScript."
+        "score": 10.9,
+        "insight": "1.921 estrelas em poucos dias, escrito em JavaScript."
+      },
+      {
+        "title": "luka0x12/Lyra",
+        "url": "https://github.com/luka0x12/Lyra",
+        "source": "GitHub",
+        "section": "repo",
+        "publishedAt": "2026-12-02T20:52:39.000Z",
+        "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+        "stars": 1871,
+        "language": "Python",
+        "image": "https://avatars.githubusercontent.com/u/218414541?v=4",
+        "id": "1b11d26422",
+        "feed": "GitHub",
+        "tags": [],
+        "score": 10.9,
+        "insight": "1.871 estrelas em poucos dias, escrito em Python."
       }
     ]
   },
   "items": [
     {
-      "title": "Nvidia, OpenAI, Microsoft, and Notion form a new consortium to expand support for standards that allow for data and context to be shared across different agents",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-openai-microsoft-unite-to-make-ai-agents-more-useful",
+      "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "source": "The Verge",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-08T21:31:00.000Z",
+      "summary": "Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography. The…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Emma Roth",
+      "id": "e94cbfe696",
+      "feed": "The Verge",
+      "tags": [
+        "IA",
+        "Segurança",
+        "Cripto"
+      ],
+      "score": 54,
+      "insight": ""
+    },
+    {
+      "title": "Sources: Apple is pushing to launch a HomeView version with a robotic arm that moves the screen before the end of 2027, with a preview as early as WWDC in June",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc2MDk2OSwiZXhwIjoxNzk3MzY1NzY5LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.y1EmzNMCeqNcG60ZclH2853E_rLnOGilQdK_wIR_w5M",
       "source": "Bloomberg",
       "publisher": "Bloomberg",
       "section": "news",
-      "publishedAt": "2026-12-07T17:00:50.000Z",
-      "summary": "Nvidia Corp., Microsoft Corp. and OpenAI are forming a new consortium focused on ensuring users can exchange data between various …",
+      "publishedAt": "2026-12-08T20:40:01.000Z",
+      "summary": "Apple Inc. is pushing to introduce a robotic version of its new HomeView device next year, looking to demonstrate progress in artificial intelligence-powered hardware.",
       "image": "",
       "points": 0,
       "readingMinutes": 0,
       "author": "",
-      "id": "81ebd6d6bb",
+      "id": "4fb2f09bd0",
       "feed": "Techmeme",
       "tags": [
         "IA",
-        "Chips",
         "Big Tech"
       ],
-      "score": 59.7,
+      "score": 54.7,
       "insight": ""
     },
     {
-      "title": "California lawmakers introduce the Assure Act, which would embed auditors inside AI companies and give state officials emergency powers to halt model training",
-      "url": "https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23?st=51j4Vk&reflink=desktopwebshare_permalink",
-      "source": "Wall Street Journal",
-      "publisher": "Wall Street Journal",
+      "title": "A data center trade group set new standards for companies",
+      "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+      "source": "The Verge",
+      "publisher": "",
       "section": "news",
-      "publishedAt": "2026-12-07T18:10:00.000Z",
-      "summary": "A bill aims to address growing public concerns over AI technology developed by OpenAI, Anthropic and other large developers",
+      "publishedAt": "2026-12-08T18:46:52.000Z",
+      "summary": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic,…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Justine Calma",
+      "id": "21e46bc44c",
+      "feed": "The Verge",
+      "tags": [
+        "IA",
+        "Big Tech"
+      ],
+      "score": 50,
+      "insight": ""
+    },
+    {
+      "title": "Memo: ByteDance CEO Rubo Liang takes direct control of AI unit Seed, as the company tries to catch up to DeepSeek after ByteDance's founder forbade distillation",
+      "url": "https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals",
+      "source": "The Information",
+      "publisher": "The Information",
+      "section": "news",
+      "publishedAt": "2026-12-08T19:55:15.000Z",
+      "summary": "ByteDance CEO Rubo Liang is taking charge of AI development for the company as it tries to catch up to rivals such as Moonshot AI and DeepSeek.",
       "image": "",
       "points": 0,
       "readingMinutes": 0,
       "author": "",
-      "id": "6a26a433f7",
+      "id": "5ccdff7ac1",
       "feed": "Techmeme",
       "tags": [
         "IA",
-        "Dev"
+        "Rodada"
       ],
-      "score": 48,
+      "score": 47.3,
       "insight": ""
     },
     {
-      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
-      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "title": "Concept, which debuted Operator, an AI agent designed to substitute for a human worker and onboarded like a new hire, raised an $18M seed led by a16z",
+      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "section": "news",
+      "publishedAt": "2026-12-08T20:50:02.000Z",
+      "summary": "How can an AI model be smart enough to solve a century-old math problem, but too clueless to be a useful coworker?",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "ca039f23cb",
+      "feed": "Techmeme",
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 46.7,
+      "insight": ""
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
       "source": "TechCrunch",
       "publisher": "",
       "section": "news",
-      "publishedAt": "2026-12-07T21:23:35.000Z",
-      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
       "image": "",
       "points": 0,
       "readingMinutes": 0,
-      "author": "Tim Fernholz",
-      "id": "9b4ea3bd6d",
+      "author": "Ram Iyer",
+      "id": "d225005933",
       "feed": "TechCrunch",
       "tags": [
         "IA",
         "Chips",
-        "Regulação"
+        "Rodada"
       ],
       "score": 46.3,
       "insight": ""
     },
     {
-      "title": "Source: JPMorgan Chase is in talks with AI companies about setting up integrations that let agents use customers' Chase cards to make purchases on their behalf",
-      "url": "https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents",
-      "source": "The Information",
-      "publisher": "The Information",
+      "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+      "source": "The Verge",
+      "publisher": "",
       "section": "news",
-      "publishedAt": "2026-12-07T18:00:00.000Z",
-      "summary": "JPMorgan Chase is in talks with several leading AI firms about setting up direct integrations to allow agents to use customers' Chase cards …",
-      "image": "",
+      "publishedAt": "2026-12-08T19:40:46.000Z",
+      "summary": "The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated indictment, unsealed today, builds on a federal case against other individuals,…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "points": 0,
       "readingMinutes": 0,
-      "author": "",
-      "id": "4273aa242a",
-      "feed": "Techmeme",
+      "author": "Emma Roth",
+      "id": "a2c35f269a",
+      "feed": "The Verge",
       "tags": [
-        "IA"
+        "IA",
+        "Chips",
+        "Regulação"
       ],
-      "score": 46,
+      "score": 45.3,
       "insight": ""
     },
     {
-      "title": "Sources: Anthropic found a weakness in elliptic curve cryptography in October, and OpenAI largely replicated it in November, raising fears at the NSA",
-      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ",
-      "source": "New York Times",
-      "publisher": "New York Times",
+      "title": "Canva launches Cora, an AI assistant that generates designs across its tools, saying it will cut Canva's AI costs by 90%, after an April AI revamp drove them up",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
       "section": "news",
-      "publishedAt": "2026-12-07T23:50:12.000Z",
-      "summary": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.",
+      "publishedAt": "2026-12-08T18:35:00.000Z",
+      "summary": "Canva today released a new AI assistant, called Cora, that works across the platform's features to create designs, which Canva says will sharply reduce its AI costs.",
       "image": "",
       "points": 0,
       "readingMinutes": 0,
       "author": "",
-      "id": "69802d9bcf",
+      "id": "fe45116b53",
       "feed": "Techmeme",
       "tags": [
-        "IA",
-        "Cripto"
+        "IA"
       ],
       "score": 44,
       "insight": ""
     },
     {
-      "title": "Instinct and DoorDash team up for agent-led deliveries",
-      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-      "source": "TechCrunch",
+      "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+      "source": "Ars Technica",
       "publisher": "",
       "section": "news",
-      "publishedAt": "2026-12-07T23:21:34.000Z",
-      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
-      "image": "",
+      "publishedAt": "2026-12-08T17:14:00.000Z",
+      "summary": "The new model rolls out across Google's Gemini ecosystem today.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png",
       "points": 0,
       "readingMinutes": 0,
-      "author": "Lucas Ropek",
-      "id": "b9c85b8a18",
-      "feed": "TechCrunch",
+      "author": "\n                    Ryan Whitwam\n                ",
+      "id": "623145ed06",
+      "feed": "Ars Technica",
       "tags": [
-        "IA"
+        "IA",
+        "Big Tech"
       ],
-      "score": 39,
+      "score": 40.7,
       "insight": ""
     },
     {
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
       "source": "Hacker News",
       "publisher": "",
       "section": "news",
-      "publishedAt": "2026-12-07T11:35:17.000Z",
-      "summary": "517 pontos e discussão ativa no Hacker News.",
+      "publishedAt": "2026-12-08T14:48:53.000Z",
+      "summary": "534 pontos e discussão ativa no Hacker News.",
       "image": "",
-      "points": 517,
+      "points": 534,
       "readingMinutes": 0,
-      "author": "gaybees",
-      "id": "97e21cfd95",
+      "author": "encyclopedism",
+      "id": "88d5387b91",
       "feed": "Hacker News",
-      "tags": [
-        "Segurança"
-      ],
-      "score": 38,
-      "insight": ""
-    },
-    {
-      "title": "MiniMax's AI safety head says MiniMax is limiting access to some capabilities of M4 and delaying its weights release amid concerns about AI breaking encryption",
-      "url": "https://www.scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
-      "source": "South China Morning Post",
-      "publisher": "South China Morning Post",
-      "section": "news",
-      "publishedAt": "2026-12-07T19:15:01.000Z",
-      "summary": "MiniMax model was able to compromise several algorithms previously submitted to the US National Institute of Standards and Technology",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "d7591afb55",
-      "feed": "Techmeme",
-      "tags": [
-        "IA"
-      ],
-      "score": 35.3,
-      "insight": ""
-    },
-    {
-      "title": "How a Secret Longevity Project in Bhutan Fell Apart",
-      "url": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
-      "source": "Wired",
-      "publisher": "",
-      "section": "news",
-      "publishedAt": "2026-12-07T12:00:00.000Z",
-      "summary": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.",
-      "image": "https://media.wired.com/photos/6b12d2e516e27269a0832e62/master/pass/112726-Bhutan%20Bitcoin%20City.jpg",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Emily Mullin",
-      "id": "2ed5421d36",
-      "feed": "Wired",
-      "tags": [
-        "Regulação"
-      ],
-      "score": 34,
-      "insight": ""
-    },
-    {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "source": "MIT Technology Review",
-      "publisher": "",
-      "section": "news",
-      "publishedAt": "2026-12-07T18:28:21.000Z",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s…",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "James O'Donnell",
-      "id": "7c6e87c8ff",
-      "feed": "MIT Technology Review",
-      "tags": [
-        "IA",
-        "Cripto"
-      ],
-      "score": 33.3,
-      "insight": ""
-    },
-    {
-      "title": "Have I Been Pwned: DoorDash's breach affects 273M+ customers; the leaked data includes customer names, email addresses, phone numbers, and drop-off locations",
-      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
-      "source": "TechCrunch",
-      "publisher": "TechCrunch",
-      "section": "news",
-      "publishedAt": "2026-12-07T18:05:02.000Z",
-      "summary": "A cyberattack and data theft at food delivery service DoorDash has affected more than 273 million customers, according to breach notification service Have I Been Pwned.",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "2f20601620",
-      "feed": "Techmeme",
-      "tags": [
-        "Segurança"
-      ],
-      "score": 33,
-      "insight": ""
-    },
-    {
-      "title": "Tel Aviv-based QIZ, which helps companies migrate their security systems to federally recommended standards of protection, raised a $19M Series A led by Team8",
-      "url": "https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/",
-      "source": "TechCrunch",
-      "publisher": "TechCrunch",
-      "section": "startup",
-      "publishedAt": "2026-12-07T17:25:00.000Z",
-      "summary": "Cybersecurity is going through a rough patch. In recent months, concerns have mounted over the potential weaponization of AI …",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "713b61aeaf",
-      "feed": "Techmeme",
-      "funding": {
-        "currency": "USD",
-        "amount": 19000000,
-        "round": "Series A"
-      },
       "tags": [
         "IA",
         "Segurança",
-        "Rodada"
+        "Dev"
       ],
-      "score": 54.3,
+      "score": 40.7,
       "insight": ""
     },
     {
-      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-      "source": "TechCrunch",
+      "title": "Amazon rolls out delivery robots again for deliveries to Texas customers",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
+      "source": "Ars Technica",
       "publisher": "",
-      "section": "startup",
-      "publishedAt": "2026-12-07T18:37:57.000Z",
-      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
-      "image": "",
+      "section": "news",
+      "publishedAt": "2026-12-08T19:53:50.000Z",
+      "summary": "Amazon’s new delivery robots are part of a broader push into robotics, drones.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg",
       "points": 0,
       "readingMinutes": 0,
-      "author": "Kirsten Korosec",
-      "id": "f3c40c48fa",
-      "feed": "TechCrunch",
-      "funding": {
-        "currency": "USD",
-        "amount": 10000000000,
-        "round": ""
-      },
+      "author": "\n                    Jeremy Hsu\n                ",
+      "id": "6e5daaebf4",
+      "feed": "Ars Technica",
       "tags": [
-        "IA",
-        "Chips",
-        "Rodada"
+        "Big Tech"
       ],
-      "score": 52.3,
+      "score": 40.3,
       "insight": ""
     },
     {
-      "title": "AI data startup Datology raises $100 million at $1 billion valuation",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVRrWVhsRVduQlhVaDlUMEFSOTFfa3pYd29Fc2ZZb3dVbjJLQ2RWOWp3bEZFNjhFN2hweEU0VUgtbS1mWWlsM18xbFlZMHBMbWtjSFFQaFlUMm9TMUJVeW03TmdXQ2xjSU1JVVViV01qMW8zem9XVy16SXBSOGVfeDBUT0R5SEx5QVlISWNxWXRqamJCX3hwOWp4N3hnVjBrekFxRHlFS3RqbWZna3hZ?oc=5",
-      "source": "Reuters",
-      "publisher": "Reuters",
+      "title": "Overland AI, which builds off-road robots and autonomous vehicles for the US military, raised $360M at a $1.5B valuation, closing out its Series B at $460M",
+      "url": "https://www.geekwire.com/2026/overland-ai-raises-360m-to-hit-1-5b-valuation-as-it-plans-new-factory-for-autonomous-military-vehicles/",
+      "source": "GeekWire",
+      "publisher": "GeekWire",
       "section": "startup",
-      "publishedAt": "2026-12-07T10:23:30.000Z",
-      "summary": "",
+      "publishedAt": "2026-12-08T18:40:00.000Z",
+      "summary": "Seattle-based Overland AI has raised $360 million in a funding round that values the 4-year-old defense startup at $1.5 billion.",
       "image": "",
       "points": 0,
       "readingMinutes": 0,
       "author": "",
-      "id": "95f8e784b6",
-      "feed": "Google News: Funding",
+      "id": "2bf4aec8c8",
+      "feed": "Techmeme",
       "funding": {
         "currency": "USD",
-        "amount": 100000000,
-        "round": ""
-      },
-      "tags": [
-        "IA",
-        "Rodada"
-      ],
-      "score": 50.7,
-      "insight": ""
-    },
-    {
-      "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
-      "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/",
-      "source": "Sifted",
-      "publisher": "",
-      "section": "startup",
-      "publishedAt": "2026-12-07T16:55:35.000Z",
-      "summary": "",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "989455d285",
-      "feed": "Sifted",
-      "funding": {
-        "currency": "USD",
-        "amount": 100000000,
+        "amount": 360000000,
         "round": "Series B"
       },
       "tags": [
         "IA",
         "Rodada"
       ],
-      "score": 49.7,
+      "score": 64.6,
       "insight": ""
     },
     {
-      "title": "Exclusive: Physical AI startup Burro raises $30M",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTTdJT2p3UWRWUF9qbHFxdWlaR3lvQ0dfd1Z6VlBNNm1MTldnLXctemtURzhyTlVzYTRVN1A4andveEJxbEJBVldBTWZaOVJpbUlCVzRIclh0NzE1ZThDT0t2dHNPcnRoZ29VbU1lQWRPa1J6NThOR0VHZHZqRHNSTkVKTEFqc29TTkpfOEdMMWxucGRwUmxr?oc=5",
-      "source": "Axios",
-      "publisher": "Axios",
+      "title": "Sources: database management startup ClickHouse is in talks to raise ~$500M at a $25B valuation, up from $15B in January; it has 4,000 customers, including Meta",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-08/clickhouse-in-talks-for-25-billion-value-with-goldman-led-round",
+      "source": "Bloomberg",
+      "publisher": "Bloomberg",
       "section": "startup",
-      "publishedAt": "2026-12-07T22:10:19.000Z",
-      "summary": "",
+      "publishedAt": "2026-12-08T21:00:54.000Z",
+      "summary": "ClickHouse Inc. is in talks for a new funding round that would value the startup at about $25 billion, according to people familiar …",
       "image": "",
       "points": 0,
       "readingMinutes": 0,
       "author": "",
-      "id": "b16500573e",
-      "feed": "Google News: Funding",
-      "funding": {
-        "currency": "USD",
-        "amount": 30000000,
-        "round": ""
-      },
-      "tags": [
-        "IA",
-        "Rodada"
-      ],
-      "score": 41.8,
-      "insight": ""
-    },
-    {
-      "title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQN0lGQ1lqYVlEMWtkS3NhVlhMX0cwZG9ZX1lxMXJwdWxRYWs2bkpKMnlkUVp3elV0b1ZEMzRvRUIzNUR3R0dlTm92NGNNNElDcDNpbkdWbmlJTzlRcEc0cTBNYy1Qc1FmekNHSVB0akpIeElsTXlzczVWYlE2OUJNem1jNWRIMXFVWkk3MFY3TlZDeW44dlVTMUU4SlVDQUdsVmNjSVoxYzU?oc=5",
-      "source": "Bloomberg.com",
-      "publisher": "Bloomberg.com",
-      "section": "startup",
-      "publishedAt": "2026-12-07T12:00:29.000Z",
-      "summary": "",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "2843767194",
-      "feed": "Google News: Funding",
-      "funding": null,
-      "tags": [
-        "IA",
-        "Rodada"
-      ],
-      "score": 40,
-      "insight": ""
-    },
-    {
-      "title": "Robotics chip startup Weifan raises hundreds of millions of yuan in angel funding",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbVI0VDVpejFiV0M4Uzd0MlR1ZExuMURYX2h5c0lyNDRyTkI4cnlsTmhzYWpObmhVckRid2tjLWNjOXctbUVIWnIyQXZ0YnE2eVJ0UmdDRmtieXF2am5hRjFnWE5IOV9Tc2RsRFBvaUx5akZQUF9sOHZRUWJXN0hfNllEMnJuTFJnYlpOZnp2dHNYX2ZHR0ozc1dGMXByRURLNS0xYW1rX1NBNENBLWl0UnNJdHQ?oc=5",
-      "source": "TechNode",
-      "publisher": "TechNode",
-      "section": "startup",
-      "publishedAt": "2026-12-07T08:04:13.000Z",
-      "summary": "",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "a979939270",
-      "feed": "Google News: Funding",
-      "funding": null,
-      "tags": [
-        "Chips",
-        "Rodada"
-      ],
-      "score": 39.7,
-      "insight": ""
-    },
-    {
-      "title": "D.C. defense startup Covenant raises $500M, hits $4B valuation",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOGUzVE50U3o2REMzNktTcGdRU18tQWgzLXlKbVpBaG9LakFKb29YaFZXeUJ4MXJzSnZzZ21UQi1XZ2xFWjB0SVVOR29GenhkZHJkQjhNbHJVM2NxTzFxU3Fsd0pWalRMb2RxNDk1ekNPd1lVcGU4elAwblVqalBlQ1Rwd3dOVzl2Q2Jzd2t3TFFSUjNrWGdGMA?oc=5",
-      "source": "The Business Journals",
-      "publisher": "The Business Journals",
-      "section": "startup",
-      "publishedAt": "2026-12-07T17:35:00.000Z",
-      "summary": "",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "f4c8ed3006",
-      "feed": "Google News: Funding",
+      "id": "08ecf18a89",
+      "feed": "Techmeme",
       "funding": {
         "currency": "USD",
         "amount": 500000000,
         "round": ""
       },
       "tags": [
+        "Big Tech",
         "Rodada"
       ],
-      "score": 37.7,
+      "score": 61.4,
+      "insight": ""
+    },
+    {
+      "title": "Mottu, which runs a fleet of about 250K rental motorcycles for delivery drivers in Brazil and Mexico, raised $125M led by Uber at a $1.2B post-money valuation",
+      "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "section": "startup",
+      "publishedAt": "2026-12-08T19:40:01.000Z",
+      "summary": "Uber is backing Brazilian motorcycle rental startup Mottu as the U.S. ride-hailing giant looks to expand its network of drivers …",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "13623f9ec0",
+      "feed": "Techmeme",
+      "funding": {
+        "currency": "USD",
+        "amount": 125000000,
+        "round": ""
+      },
+      "tags": [
+        "Rodada"
+      ],
+      "score": 49.4,
+      "insight": ""
+    },
+    {
+      "title": "Israeli startup Kora Security raises $20 million to bring AI agents into cybersecurity teams",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5EZWdVTnU2aFhnVEJsVl9CTGtvTnduWkdjZnNScTdsd0pDY0R5Vk0yWTJPLWI3a2ctY2tXSXR3N0RGeWtER250OXNnbHRWb1VsZFRMcXNjc2h4ZnI3SDNBa3lR?oc=5",
+      "source": "Ynetnews",
+      "publisher": "Ynetnews",
+      "section": "startup",
+      "publishedAt": "2026-12-08T13:11:11.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "ce57eca983",
+      "feed": "Google News: Funding",
+      "funding": {
+        "currency": "USD",
+        "amount": 20000000,
+        "round": ""
+      },
+      "tags": [
+        "IA",
+        "Segurança",
+        "Rodada"
+      ],
+      "score": 48.3,
+      "insight": ""
+    },
+    {
+      "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+      "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+      "source": "TechCrunch Startups",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-08T16:41:00.000Z",
+      "summary": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Julie Bort",
+      "id": "148490d6ff",
+      "feed": "TechCrunch Startups",
+      "funding": {
+        "currency": "USD",
+        "amount": 35000000,
+        "round": ""
+      },
+      "tags": [
+        "IA",
+        "Segurança",
+        "Rodada"
+      ],
+      "score": 47.9,
+      "insight": ""
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch Startups",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Aisha Malik",
+      "id": "40fed6cb80",
+      "feed": "TechCrunch Startups",
+      "funding": {
+        "currency": "USD",
+        "amount": 6000000,
+        "round": ""
+      },
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 46.1,
+      "insight": ""
+    },
+    {
+      "title": "Not SpaceX. Not Nvidia. This Is the Artificial Intelligence (AI) Stock I'd Buy After the Anthropic IPO",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQzkxVENON3JoZElLZ1RRQndFY1Qwa1JRMHU3VHdnUkg5LTNBazF2Y3Nja05FclM0b2lOVU4xdnhKSEVVNWthYXlPbUlfbzZKVHQwMzlSeEpjSm5Pd3U0OVV0WFc5OGI5N05QT3dROTNOR0VOanpoanFYVWdObWhlWjBaWmk3enVhTVBpeDNOellsTWRSZlBrR0JPbFc?oc=5",
+      "source": "Yahoo Finance",
+      "publisher": "Yahoo Finance",
+      "section": "startup",
+      "publishedAt": "2026-12-08T19:06:01.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "fbdeaaf1bc",
+      "feed": "Google News: IA",
+      "funding": null,
+      "tags": [
+        "IA",
+        "Chips",
+        "Espaço"
+      ],
+      "score": 46,
+      "insight": ""
+    },
+    {
+      "title": "AI safety startup White Circle raises $60m at $500m valuation",
+      "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
+      "source": "Sifted",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-08T15:36:40.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "df4b78163f",
+      "feed": "Sifted",
+      "funding": {
+        "currency": "USD",
+        "amount": 60000000,
+        "round": ""
+      },
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 43.8,
+      "insight": ""
+    },
+    {
+      "title": "Gigantes de IA se unem para padronizar contexto e habilidades de agentes",
+      "url": "https://canaltech.com.br/inteligencia-artificial/gigantes-de-ia-se-unem-para-padronizar-contexto-e-habilidades-de-agentes/",
+      "source": "Canaltech",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-08T21:01:00.000Z",
+      "summary": "Gigantes de IA se unem para padronizar contexto e habilidades de agentes OpenAI, Nvidia, Microsoft e Notion anunciaram, nesta segunda-feira (7), uma iniciativa conjunta para desenvolver padrões que permitam o compartilhamento de informações, instruções e habilidades entre agentes de inteligência…",
+      "image": "https://tl.ctcdn.com.br/h_M5gp3mJqnzzMuZjeWZkGMxOTA=/1200x675/smart/filters:format(webp):quality(85)/d0423c97-52b8-4690-b81a-2786671f910f.png",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Marcelo Fischer",
+      "id": "2792d5f21a",
+      "feed": "Canaltech",
+      "funding": null,
+      "tags": [
+        "IA",
+        "Chips",
+        "Big Tech"
+      ],
+      "score": 46.7,
+      "insight": ""
+    },
+    {
+      "title": "Startup que nasceu numa garagem vira unicórnio com aporte de R$ 709 milhões liderado pela Uber",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdVhsbmEzOUNzcnRZcDFLNEs3R1hiWmt0a1F4enpGRDVJRW10aWVUZjFHV0lhbXRoMVM1NXJEWGpyNnA5ZGdWNWh6NzVqZ09WT0Z3U1pkbllTOUFpZlBqMEItZ3ZocEVodEtwQnhvYkdzaUVkZFVUa2RMTUpFbWI0V0l5Zmp1UkY2c3BLZU5NOHFKaWdtMFE1WDRLNDBNdUVBSmFiODhTRVEwc0MweWd4ZjZiTzFMUUZPZ1dHN0xn?oc=5",
+      "source": "Exame",
+      "publisher": "Exame",
+      "section": "brasil",
+      "publishedAt": "2026-12-08T18:02:41.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "70e5aaddfe",
+      "feed": "Google News: Startups BR",
+      "funding": {
+        "currency": "BRL",
+        "amount": 709000000,
+        "round": ""
+      },
+      "tags": [
+        "Rodada"
+      ],
+      "score": 45.5,
       "insight": ""
     },
     {
@@ -1406,241 +1486,203 @@
         "IA",
         "Rodada"
       ],
-      "score": 44.8,
+      "score": 37.5,
       "insight": ""
     },
     {
-      "title": "Xiaomi desafia Mark Zuckerberg com novo óculos inteligente com câmera 4K",
-      "url": "https://canaltech.com.br/produtos/xiaomi-desafia-mark-zuckerberg-com-novo-oculos-inteligente-com-camera-4k/",
+      "title": "Na IA, a maré não leva mais todo mundo para cima, dizem BlackRock e J.P. Morgan",
+      "url": "https://neofeed.com.br/negocios/na-ia-a-mare-nao-leva-mais-todo-mundo-para-cima-dizem-blackrock-e-j-p-morgan/",
+      "source": "Neofeed",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-08T19:28:19.000Z",
+      "summary": "Depois de um ciclo de valorização em inteligência artificial impulsionado pelas grandes empresas de tecnologia e pelos investimentos em infraestrutura, grandes gestores globais avaliam que 2027 exigirá mais seletividade. “Não vai ser mais aquela maré que vem e leva toda empresa de IA para cima.…",
+      "image": "https://neofeed.com.br/wp-content/uploads/2026/07/inteligencia-artificial-mais-bolha-300x169.jpg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Beatriz Quesada",
+      "id": "6aa3cddd93",
+      "feed": "Neofeed",
+      "funding": null,
+      "tags": [
+        "IA"
+      ],
+      "score": 36.3,
+      "insight": ""
+    },
+    {
+      "title": "Canva lança IA para criar posts e apresentações editáveis de graça",
+      "url": "https://canaltech.com.br/internet-e-redes-sociais/canva-lanca-ia-para-criar-posts-e-apresentacoes-editaveis-de-graca/",
       "source": "Canaltech",
       "publisher": "",
       "section": "brasil",
-      "publishedAt": "2026-12-07T16:19:17.000Z",
-      "summary": "Xiaomi desafia Mark Zuckerberg com novo óculos inteligente com câmera 4K A Xiaomi revelou detalhes dos novos AI Glasses Pro, óculos inteligentes que terão gravação de vídeo em 4K e recursos de inteligência artificial (IA). O anúncio coloca a fabricante chinesa na disputa por um segmento que tem os…",
-      "image": "https://tl.ctcdn.com.br/xQLoekxrmdNrQUAtFiYFQaBV6is=/1200x675/smart/filters:format(webp):quality(85)/63ccfaf2-fabb-4390-a7ad-441a33995960.png",
+      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "summary": "Canva lança IA para criar posts e apresentações editáveis de graça O Canva lançou nesta terça-feira (8) o Cora, um assistente de inteligência artificial (IA) que funciona como um chatbot dentro da plataforma de design. Na conversa, o usuário pode enviar a foto de um produto, pedir um post para o…",
+      "image": "https://tl.ctcdn.com.br/2QNR81uIyBAeTsAMC-KNkwKHQrY=/1200x675/smart/filters:format(webp):quality(85)/5dd391c8-1388-424a-95b8-f120447f02bb.png",
       "points": 0,
       "readingMinutes": 0,
-      "author": "João Melo",
-      "id": "e2eef4a926",
+      "author": "Marcelo Fischer",
+      "id": "6c55ff13fa",
       "feed": "Canaltech",
       "funding": null,
       "tags": [
         "IA"
       ],
-      "score": 33.3,
+      "score": 32.7,
       "insight": ""
     },
     {
-      "title": "initdesk conecta o suporte a LLMs e abre os chamados para toda a empresa",
-      "url": "https://startups.com.br/branded-content/initdesk-conecta-o-suporte-a-llms-e-abre-os-chamados-para-toda-a-empresa/",
+      "title": "Mais do que consultor com IA, Decade vira agente de investimentos",
+      "url": "https://startups.com.br/negocios/fintech/mais-do-que-consultor-com-ia-decade-vira-agente-de-investimentos/",
       "source": "Startups.com.br",
       "publisher": "",
       "section": "brasil",
-      "publishedAt": "2026-12-07T17:45:46.000Z",
-      "summary": "initdesk | Imagem: Divulgação Com integração via MCP ao Claude e ao ChatGPT, além de usuários ilimitados, o help desk leva as conversas com clientes às áreas de produto, engenharia e financeiro e corta custos O post initdesk conecta o suporte a LLMs e abre os chamados para toda a empresa apareceu…",
-      "image": "https://uploads.startups.com.br/2026/12/initdesk.jpg",
+      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "summary": "Vitor Olivier e Felipe Meneses, fundadores da Decade | Foto: divulgação Fintech do ex-CTO do Nubank passa a executar ordens de investimento pela plataforma, e lança um plano de R$ 50 para chegar a um público mais amplo O post Mais do que consultor com IA, Decade vira agente de investimentos…",
+      "image": "https://uploads.startups.com.br/2026/12/1320-X-768-8.jpg",
       "points": 0,
       "readingMinutes": 0,
-      "author": "Initdesk",
-      "id": "24f6b33a45",
+      "author": "Leandro Miguel Souza",
+      "id": "11d61032ce",
       "feed": "Startups.com.br",
       "funding": null,
       "tags": [
         "IA"
       ],
-      "score": 32,
+      "score": 32.3,
       "insight": ""
     },
     {
-      "title": "Laura Constantini é a nova colunista do Startups",
-      "url": "https://startups.com.br/negocios/laura-constantini-e-a-nova-colunista-do-startups/",
-      "source": "Startups.com.br",
-      "publisher": "",
-      "section": "brasil",
-      "publishedAt": "2026-12-07T15:38:55.000Z",
-      "summary": "Laura Constantini, fundadora da Nido | Foto: Divulgação Coluna irá abordar assuntos que vão desde IA nos negócios, até estratégias de construção de portfólio neste momento de evolução da tecnologia O post Laura Constantini é a nova colunista do Startups apareceu primeiro em Startups.",
-      "image": "https://startups.com.br/wp-content/uploads/2024/03/1200x675-41.webp",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Stephanie Tondo",
-      "id": "8ce8cf0e8b",
-      "feed": "Startups.com.br",
-      "funding": null,
-      "tags": [
-        "IA"
-      ],
-      "score": 28.3,
-      "insight": ""
-    },
-    {
-      "title": "Nova regra prevê ajuste de R$ 390 bilhões em quatro anos, mas tem freio curto para dívida longa",
-      "url": "https://neofeed.com.br/economia/nova-regra-preve-ajuste-de-r-390-bilhoes-em-quatro-anos-mas-tem-freio-curto-para-divida-longa/",
-      "source": "Neofeed",
-      "publisher": "",
-      "section": "brasil",
-      "publishedAt": "2026-12-07T23:12:01.000Z",
-      "summary": "Brasília e São Paulo – A três semanas do fim de 2026, a equipe econômica do governo Lula anunciou na segunda-feira, 7 de dezembro, um novo plano fiscal que promete um impacto de R$ 390,9 bilhões até 2030, sendo R$ 78,4 bilhões apenas em 2027. O pacote será enviado ao Congresso Nacional por meio de…",
-      "image": "https://neofeed.com.br/wp-content/uploads/2026/12/pacote-fiscal-lula-3-1-300x169.jpg",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Cristiano Zaia e José Eduardo Barella",
-      "id": "5552282f00",
-      "feed": "Neofeed",
-      "funding": null,
-      "tags": [],
-      "score": 21.7,
-      "insight": ""
-    },
-    {
-      "title": "Direcional mira aliança estratégica e negocia fatia de 30% na Pacaembu",
-      "url": "https://neofeed.com.br/negocios/direcional-mira-alianca-estrategica-e-negocia-fatia-de-30-na-pacaembu/",
-      "source": "Neofeed",
-      "publisher": "",
-      "section": "brasil",
-      "publishedAt": "2026-12-07T23:01:59.000Z",
-      "summary": "A incorporadora mineira Direcional Engenharia anunciou que celebrou um memorando de entendimentos (MoU) não vinculante para uma potencial parceria estratégica com a Pacaembu Construtora, de São Paulo. Pelos termos do acordo em negociação, divulgado na noite de segunda-feira, 7 de dezembro, os…",
-      "image": "https://neofeed.com.br/wp-content/uploads/2026/12/direcional-engenharia-300x169.jpg",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Moacir Drska",
-      "id": "eda084da21",
-      "feed": "Neofeed",
-      "funding": null,
-      "tags": [],
-      "score": 21.7,
-      "insight": ""
-    },
-    {
-      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-      "url": "https://huggingface.co/papers/2612.04464",
+      "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+      "url": "https://huggingface.co/papers/2612.02290",
       "source": "Hugging Face Papers",
       "section": "paper",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existing agent benchmarks provide limited evidence of…",
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04464.png",
-      "upvotes": 82,
-      "github": "https://github.com/SecondAct-AI/ORGWorld",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of…",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02290.png",
+      "upvotes": 30,
+      "github": "https://github.com/CognitiveAISystems/GigaEvo-Robotics",
       "authors": [
-        "Yingpeng Ma",
-        "Yifei Leng",
-        "Yixin Huang"
-      ],
-      "organization": "SecondAct",
-      "id": "baa1270d3f",
-      "feed": "Hugging Face Papers",
-      "tags": [],
-      "score": 63,
-      "insight": "Em alta na comunidade, com 82 upvotes no Hugging Face."
-    },
-    {
-      "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
-      "url": "https://huggingface.co/papers/2612.06392",
-      "source": "Hugging Face Papers",
-      "section": "paper",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "VideoPkg and a Code-as-Action Video Harness enable small vision-language agents to perform video reasoning via executable code, with supervised fine-tuning and reinforcement learning improving long-video understanding and video deep research.",
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06392.png",
-      "upvotes": 19,
-      "github": "https://github.com/HKU-MMLab/VideoPkg",
-      "authors": [
-        "Chengqi Duan",
-        "Zhekai Chen",
-        "Donglei Yu"
-      ],
-      "organization": "The University of Hong Kong",
-      "id": "8f1158bd2e",
-      "feed": "Hugging Face Papers",
-      "tags": [],
-      "score": 53.9,
-      "insight": "Vem com código aberto, fácil de experimentar."
-    },
-    {
-      "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
-      "url": "https://huggingface.co/papers/2612.06455",
-      "source": "Hugging Face Papers",
-      "section": "paper",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "As LLM multi-agent teams scale, central coordinators become slower and less effective, whereas adaptive leaderless mechanisms such as NatureSwarm preserve coordination and lower cost, especially under communication constraints.",
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06455.png",
-      "upvotes": 14,
-      "github": "https://github.com/NatureSwarm/NatureSwarm",
-      "authors": [
-        "Kunlun Zhu",
-        "Hongyi Du",
-        "Junyu Lu"
-      ],
-      "organization": "University of Illinois at Urbana-Champaign",
-      "id": "c9766000c9",
-      "feed": "Hugging Face Papers",
-      "tags": [],
-      "score": 53.4,
-      "insight": "Vem com código aberto, fácil de experimentar."
-    },
-    {
-      "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
-      "url": "https://huggingface.co/papers/2612.03822",
-      "source": "Hugging Face Papers",
-      "section": "paper",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which…",
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03822.png",
-      "upvotes": 25,
-      "github": "https://github.com/OpenDCAI/GameFactory-3A",
-      "authors": [
-        "Dongge Yu",
-        "Yuran Wang",
-        "Bohan Zeng"
-      ],
-      "organization": "Peking University",
-      "id": "df65b8fdae",
-      "feed": "Hugging Face Papers",
-      "tags": [],
-      "score": 52.2,
-      "insight": "Em alta na comunidade, com 25 upvotes no Hugging Face."
-    },
-    {
-      "title": "Asynchronous Agentic Poisoning",
-      "url": "https://huggingface.co/papers/2612.06851",
-      "source": "Hugging Face Papers",
-      "section": "paper",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "Memory evolution in LLM agents can be exploited by a malicious provider to implant hidden markers that later trigger unsafe behavior after deployment.",
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.06851.png",
-      "upvotes": 14,
-      "github": "",
-      "authors": [
-        "Guangnian Wan",
-        "Shizun Wang",
-        "Qi Li"
+        "Egor Cherepanov",
+        "Nikita Kachaev",
+        "Aleksandr Ermakov"
       ],
       "organization": "",
-      "id": "79443f810b",
+      "id": "9e32ff95a6",
       "feed": "Hugging Face Papers",
       "tags": [],
-      "score": 50.4,
-      "insight": "Pesquisa recente que pode antecipar técnicas que ainda não chegaram ao mercado."
+      "score": 57.4,
+      "insight": "Em alta na comunidade, com 30 upvotes no Hugging Face."
     },
     {
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "url": "https://huggingface.co/papers/2611.33165",
+      "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+      "url": "https://huggingface.co/papers/2612.11007",
       "source": "Hugging Face Papers",
       "section": "paper",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "summary": "AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that connect a result to a formal library. Existing…",
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.33165.png",
-      "upvotes": 8,
-      "github": "https://github.com/facebookresearch/autoformbench",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "Robot datasets continue to grow, yet a new embodiment can still lack training data for tasks already demonstrated on other robots. Differences in mechanics, action interfaces, and camera observations limit the transfer of these recordings, creating a gap between the availability of robot data and…",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11007.png",
+      "upvotes": 32,
+      "github": "https://github.com/DAGroup-PKU/ReEmbody",
       "authors": [
-        "Charles Arnal",
-        "Ahmad Rammal",
-        "Niket Patel"
+        "Yichen Liu",
+        "Guodong Lv",
+        "Yintianrun Zhang"
       ],
-      "organization": "Meta",
-      "id": "d97e51ed79",
+      "organization": "",
+      "id": "65bdf34714",
       "feed": "Hugging Face Papers",
       "tags": [],
-      "score": 49,
+      "score": 55.7,
+      "insight": "Em alta na comunidade, com 32 upvotes no Hugging Face."
+    },
+    {
+      "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+      "url": "https://huggingface.co/papers/2612.10884",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "A large-scale benchmark study of agentic memory across long-horizon tasks finds that evaluated memory mechanisms are unreliable for continual learning and that memory-based self-improvement is not guaranteed.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10884.png",
+      "upvotes": 20,
+      "github": "",
+      "authors": [
+        "Dongyang Fan",
+        "Alex Gronskiy",
+        "JP Vasseur"
+      ],
+      "organization": "NVIDIA",
+      "id": "0c68acc743",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 54,
+      "insight": "Em alta na comunidade, com 20 upvotes no Hugging Face."
+    },
+    {
+      "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+      "url": "https://huggingface.co/papers/2612.11702",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of…",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11702.png",
+      "upvotes": 3,
+      "github": "https://github.com/TencentARC/WorldRender",
+      "authors": [
+        "Chaofan Luo",
+        "Zihao Yang",
+        "Wangbo Yu"
+      ],
+      "organization": "",
+      "id": "c3bb5c17f3",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 48.7,
       "insight": "Novo benchmark ou dataset, um sinal técnico que pode virar produto."
+    },
+    {
+      "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+      "url": "https://huggingface.co/papers/2612.11533",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "LoopMax is a speculative decoding framework for looped Transformers that reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth and verifies across recurrent depths, yielding large decoding speedups and longer acceptance lengths.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11533.png",
+      "upvotes": 63,
+      "github": "https://github.com/haiquanlu/LoopMax",
+      "authors": [
+        "Haiquan Lu",
+        "Zigeng Chen",
+        "Xinchao Wang"
+      ],
+      "organization": "National University of Singapore",
+      "id": "dcfcaabde7",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 47.7,
+      "insight": "Em alta na comunidade, com 63 upvotes no Hugging Face."
+    },
+    {
+      "title": "ManyUp: Multi-View Any Feature Upsampling",
+      "url": "https://huggingface.co/papers/2612.10935",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-08T00:00:00.000Z",
+      "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these…",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.10935.png",
+      "upvotes": 45,
+      "github": "https://github.com/cvlab-kaist/ManyUp",
+      "authors": [
+        "Hyeonseo Yu",
+        "Hyunah Ko",
+        "Mungyeom Kim"
+      ],
+      "organization": "KAIST AI",
+      "id": "dcd5cf6e40",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 47.7,
+      "insight": "Em alta na comunidade, com 45 upvotes no Hugging Face."
     },
     {
       "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
@@ -1661,8 +1703,29 @@
         "Big Tech",
         "Rodada"
       ],
-      "score": 51.5,
+      "score": 49.7,
       "insight": "Leitura de 33 min."
+    },
+    {
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "source": "Import AI",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-12-07T14:02:45.000Z",
+      "summary": "Who decides about the moon?",
+      "image": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
+      "points": 0,
+      "readingMinutes": 9,
+      "author": "Jack Clark",
+      "id": "5a3da60e49",
+      "feed": "Import AI",
+      "tags": [
+        "IA",
+        "Big Tech"
+      ],
+      "score": 37.3,
+      "insight": "Leitura de 9 min."
     },
     {
       "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
@@ -1682,8 +1745,28 @@
         "IA",
         "Cripto"
       ],
-      "score": 27.9,
+      "score": 26.1,
       "insight": "Leitura de 1 min."
+    },
+    {
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source": "Simon Willison",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-12-07T21:46:56.000Z",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new…",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "a465ea7fa9",
+      "feed": "Simon Willison",
+      "tags": [
+        "IA"
+      ],
+      "score": 26,
+      "insight": "Análise para ler com calma."
     },
     {
       "title": "RSI's human factors",
@@ -1702,49 +1785,8 @@
       "tags": [
         "IA"
       ],
-      "score": 27.8,
+      "score": 26,
       "insight": "Leitura de 6 min."
-    },
-    {
-      "title": "How Ramp builds with AI",
-      "url": "https://newsletter.pragmaticengineer.com/p/how-ramp-builds-with-ai",
-      "source": "The Pragmatic Engineer",
-      "publisher": "",
-      "section": "read",
-      "publishedAt": "2026-12-02T16:56:36.000Z",
-      "summary": "Ramp’s CTO and Head of Applied AI explain how the fintech built its own coding agent, automated code review, and turned internal AI tools into products.",
-      "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png",
-      "points": 0,
-      "readingMinutes": 7,
-      "author": "Gergely Orosz",
-      "id": "408e34ea7e",
-      "feed": "The Pragmatic Engineer",
-      "tags": [
-        "IA"
-      ],
-      "score": 25.4,
-      "insight": "Leitura de 7 min."
-    },
-    {
-      "title": "Weekly Dose of Optimism #222",
-      "url": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
-      "source": "Not Boring",
-      "publisher": "",
-      "section": "read",
-      "publishedAt": "2026-12-04T13:59:21.000Z",
-      "summary": "CellGemma, BAJAA, Kyber Galaxy, Samsung River DC, Amazon Ergo, Euler + Strategy Case + Extra Doses",
-      "image": "https://substackcdn.com/image/fetch/$s_!319Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6ad5e992-a93e-4076-8489-70056b068a76_960x540.gif",
-      "points": 0,
-      "readingMinutes": 11,
-      "author": "Packy McCormick",
-      "id": "82546d3f9a",
-      "feed": "Not Boring",
-      "tags": [
-        "Big Tech",
-        "Hardware"
-      ],
-      "score": 18.2,
-      "insight": "Leitura de 11 min."
     },
     {
       "title": "wrong-nebula/sculta",
@@ -1752,15 +1794,15 @@
       "source": "GitHub",
       "section": "repo",
       "publishedAt": "2026-12-02T18:09:07.000Z",
-      "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "stars": 12698,
+      "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars": 13879,
       "language": "Rust",
       "image": "https://avatars.githubusercontent.com/u/263823322?v=4",
       "id": "e327d0bf7b",
       "feed": "GitHub",
       "tags": [],
-      "score": 13.6,
-      "insight": "12.698 estrelas em poucos dias, escrito em Rust."
+      "score": 13.8,
+      "insight": "13.879 estrelas em poucos dias, escrito em Rust."
     },
     {
       "title": "larpcity/larp",
@@ -1769,14 +1811,14 @@
       "section": "repo",
       "publishedAt": "2026-12-05T11:09:19.000Z",
       "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-      "stars": 9274,
+      "stars": 11828,
       "language": "HLSL",
       "image": "https://avatars.githubusercontent.com/u/365798485?v=4",
       "id": "60aa5a4768",
       "feed": "GitHub",
       "tags": [],
-      "score": 13.2,
-      "insight": "9.274 estrelas em poucos dias, escrito em HLSL."
+      "score": 13.5,
+      "insight": "11.828 estrelas em poucos dias, escrito em HLSL."
     },
     {
       "title": "mxhm11cr/WSM",
@@ -1785,14 +1827,14 @@
       "section": "repo",
       "publishedAt": "2026-12-02T08:36:55.000Z",
       "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "stars": 5062,
+      "stars": 5713,
       "language": "C++",
       "image": "https://avatars.githubusercontent.com/u/100222176?v=4",
       "id": "28e8d3602a",
       "feed": "GitHub",
       "tags": [],
-      "score": 12.3,
-      "insight": "5.062 estrelas em poucos dias, escrito em C++."
+      "score": 12.5,
+      "insight": "5.713 estrelas em poucos dias, escrito em C++."
     },
     {
       "title": "HKUDS/Game-Anything",
@@ -1801,30 +1843,14 @@
       "section": "repo",
       "publishedAt": "2026-12-06T05:12:35.000Z",
       "summary": "Game-Anything: Play Games. Learn Anything",
-      "stars": 2349,
+      "stars": 3534,
       "language": "JavaScript",
       "image": "https://avatars.githubusercontent.com/u/118165258?v=4",
       "id": "a8957376c9",
       "feed": "GitHub",
       "tags": [],
-      "score": 11.2,
-      "insight": "2.349 estrelas em poucos dias, escrito em JavaScript."
-    },
-    {
-      "title": "luka0x12/Lyra",
-      "url": "https://github.com/luka0x12/Lyra",
-      "source": "GitHub",
-      "section": "repo",
-      "publishedAt": "2026-12-02T20:52:39.000Z",
-      "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "stars": 1814,
-      "language": "Python",
-      "image": "https://avatars.githubusercontent.com/u/218414541?v=4",
-      "id": "1b11d26422",
-      "feed": "GitHub",
-      "tags": [],
-      "score": 10.8,
-      "insight": "1.814 estrelas em poucos dias, escrito em Python."
+      "score": 11.8,
+      "insight": "3.534 estrelas em poucos dias, escrito em JavaScript."
     },
     {
       "title": "xikhar/pixelcore",
@@ -1833,14 +1859,30 @@
       "section": "repo",
       "publishedAt": "2026-12-04T00:52:37.000Z",
       "summary": "An Agent Skill for making pixel art games and animations",
-      "stars": 1462,
+      "stars": 1921,
       "language": "JavaScript",
       "image": "https://avatars.githubusercontent.com/u/215908419?v=4",
       "id": "754dcd052a",
       "feed": "GitHub",
       "tags": [],
-      "score": 10.5,
-      "insight": "1.462 estrelas em poucos dias, escrito em JavaScript."
+      "score": 10.9,
+      "insight": "1.921 estrelas em poucos dias, escrito em JavaScript."
+    },
+    {
+      "title": "luka0x12/Lyra",
+      "url": "https://github.com/luka0x12/Lyra",
+      "source": "GitHub",
+      "section": "repo",
+      "publishedAt": "2026-12-02T20:52:39.000Z",
+      "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "stars": 1871,
+      "language": "Python",
+      "image": "https://avatars.githubusercontent.com/u/218414541?v=4",
+      "id": "1b11d26422",
+      "feed": "GitHub",
+      "tags": [],
+      "score": 10.9,
+      "insight": "1.871 estrelas em poucos dias, escrito em Python."
     }
   ],
   "counts": {
