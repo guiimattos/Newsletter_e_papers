@@ -1,0 +1,1638 @@
+{
+  "title": "OpenClaw Tech Brief",
+  "generatedAt": "2026-12-10T01:18:21.671Z",
+  "date": "2026-12-09",
+  "dateLabel": "09/12/2026 22:18",
+  "summary": "As principais notícias de tecnologia, startups e pesquisa das últimas 48 horas, escolhidas entre dezenas de fontes.",
+  "highlights": [],
+  "tags": [
+    {
+      "tag": "IA",
+      "count": 23
+    },
+    {
+      "tag": "Big Tech",
+      "count": 11
+    },
+    {
+      "tag": "Rodada",
+      "count": 9
+    },
+    {
+      "tag": "Chips",
+      "count": 2
+    },
+    {
+      "tag": "Hardware",
+      "count": 1
+    },
+    {
+      "tag": "Dev",
+      "count": 1
+    }
+  ],
+  "stats": {
+    "news": 11,
+    "startups": 8,
+    "brasil": 6,
+    "reads": 5,
+    "papers": 6,
+    "repos": 0,
+    "rounds": 7,
+    "sources": 35
+  },
+  "lead": {
+    "title": "OpenAI says it's testing, with a small group, the ability for its Dots agents to place outbound phone calls on users' behalf; the agents disclose they're AI",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
+    "source": "Bloomberg",
+    "publisher": "Bloomberg",
+    "section": "news",
+    "publishedAt": "2026-12-09T23:30:01.000Z",
+    "summary": "OpenAI is testing a feature that would let its artificial intelligence agent, Dots, place outbound phone calls on users' behalf …",
+    "image": "",
+    "points": 0,
+    "readingMinutes": 0,
+    "author": "",
+    "id": "50b78f1089",
+    "feed": "Techmeme",
+    "tags": [
+      "IA"
+    ],
+    "score": 66.7,
+    "insight": ""
+  },
+  "sections": {
+    "news": [
+      {
+        "title": "The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order restoring their access",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
+        "source": "Bloomberg",
+        "publisher": "Bloomberg",
+        "section": "news",
+        "publishedAt": "2026-12-09T19:15:06.000Z",
+        "summary": "Meta Platforms Inc. is being investigated for allegedly abusing of its dominant position by blocking rival artificial intelligence assistants and agents from using WhatsApp.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "01b19eb7b9",
+        "feed": "Techmeme",
+        "tags": [
+          "IA",
+          "Big Tech"
+        ],
+        "score": 61,
+        "insight": ""
+      },
+      {
+        "title": "Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row, followed by Gemini, TikTok, WhatsApp, Google, and Threads",
+        "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+        "source": "TechCrunch",
+        "publisher": "TechCrunch",
+        "section": "news",
+        "publishedAt": "2026-12-09T21:20:01.000Z",
+        "summary": "Apple has released its annual list of the most downloaded apps and games of 2026 in the U.S., with OpenAI's ChatGPT taking the top spot among free iPhone apps.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "6567bd8cce",
+        "feed": "Techmeme",
+        "tags": [
+          "IA",
+          "Big Tech",
+          "Hardware"
+        ],
+        "score": 56,
+        "insight": ""
+      },
+      {
+        "title": "Nscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project financing",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njg2MDA0MSwiZXhwIjoxNzk3NDY0ODQxLCJhcnRpY2xlSWQiOiJUUFNWSTVLSkg2VjQwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.gkOTadlINLKjoqZyRf-t5yqLnFPWuyKI4wQqfvCIQQ8",
+        "source": "Bloomberg",
+        "publisher": "Bloomberg",
+        "section": "news",
+        "publishedAt": "2026-12-10T00:45:02.000Z",
+        "summary": "AI infrastructure provider Nscale Plc is pausing construction on a crucial data center project in West Virginia that will support Anthropic PBC.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "6116ac4971",
+        "feed": "Techmeme",
+        "tags": [
+          "IA"
+        ],
+        "score": 51,
+        "insight": ""
+      },
+      {
+        "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+        "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+        "source": "Wired",
+        "publisher": "",
+        "section": "news",
+        "publishedAt": "2026-12-09T19:45:00.000Z",
+        "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+        "image": "https://media.wired.com/photos/6b1858f068fd8019a330952e/master/pass/AI-Lab-AI-Dream-of-Better-Internet-Business.jpg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Will Knight",
+        "id": "f83fe81d2e",
+        "feed": "Wired",
+        "tags": [
+          "IA",
+          "Big Tech"
+        ],
+        "score": 49.3,
+        "insight": ""
+      },
+      {
+        "title": "10-Q: Nvidia says it is reviewing deliveries of export-controlled chips in Taiwan involving an unidentified customer, and potential fines \"could be material\"",
+        "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+        "source": "Wired",
+        "publisher": "Wired",
+        "section": "news",
+        "publishedAt": "2026-12-10T01:01:02.000Z",
+        "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House's role in reinstating Huang as CEO.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "1f21968723",
+        "feed": "Techmeme",
+        "tags": [
+          "Chips"
+        ],
+        "score": 47,
+        "insight": ""
+      },
+      {
+        "title": "Broadcom reports Q4 revenue up 97% YoY to $35.4B, vs. $34.9B est., AI chip revenue up 245% to $22.3B, vs. $21.3B est., and forecasts Q1 revenue above estimates",
+        "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+        "source": "CNBC",
+        "publisher": "CNBC",
+        "section": "news",
+        "publishedAt": "2026-12-09T21:45:01.000Z",
+        "summary": "Broadcom reported better-than-expected fiscal fourth-quarter results on Wednesday and issued a forecast for the current period that also topped estimates.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "e761496d24",
+        "feed": "Techmeme",
+        "tags": [
+          "IA",
+          "Chips"
+        ],
+        "score": 44,
+        "insight": ""
+      },
+      {
+        "title": "OpenAI details new ChatGPT interventions to help prevent violence-related harm, including in-chat warnings, ending conversations, and restricting account access",
+        "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+        "source": "CNBC",
+        "publisher": "CNBC",
+        "section": "news",
+        "publishedAt": "2026-12-10T00:00:59.000Z",
+        "summary": "OpenAI on Wednesday announced new interventions within its ChatGPT chatbot to interrupt \"potentially harmful interactions\" …",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "bb111da3ea",
+        "feed": "Techmeme",
+        "tags": [
+          "IA"
+        ],
+        "score": 41.7,
+        "insight": ""
+      },
+      {
+        "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+        "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+        "source": "TechCrunch",
+        "publisher": "",
+        "section": "news",
+        "publishedAt": "2026-12-09T21:17:22.000Z",
+        "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Tim Fernholz",
+        "id": "9509603762",
+        "feed": "TechCrunch",
+        "tags": [
+          "IA"
+        ],
+        "score": 40.7,
+        "insight": ""
+      },
+      {
+        "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+        "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+        "source": "TechCrunch",
+        "publisher": "",
+        "section": "news",
+        "publishedAt": "2026-12-09T16:33:45.000Z",
+        "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the…",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Connie Loizos",
+        "id": "c2f601a9ae",
+        "feed": "TechCrunch",
+        "tags": [
+          "IA",
+          "Big Tech",
+          "Rodada"
+        ],
+        "score": 40.3,
+        "insight": ""
+      },
+      {
+        "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+        "source": "MIT Technology Review",
+        "publisher": "",
+        "section": "news",
+        "publishedAt": "2026-12-09T14:54:05.000Z",
+        "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher…",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Amit Katwala",
+        "id": "b098f669c8",
+        "feed": "MIT Technology Review",
+        "tags": [
+          "IA"
+        ],
+        "score": 39.7,
+        "insight": ""
+      }
+    ],
+    "startups": [
+      {
+        "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "source": "TechCrunch Startups",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-09T19:11:23.000Z",
+        "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Julie Bort",
+        "id": "3890e33a6f",
+        "feed": "TechCrunch Startups",
+        "funding": {
+          "currency": "USD",
+          "amount": 500000000,
+          "round": ""
+        },
+        "tags": [
+          "IA",
+          "Big Tech",
+          "Rodada"
+        ],
+        "score": 63.7,
+        "insight": ""
+      },
+      {
+        "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+        "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+        "source": "TechCrunch",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-09T22:19:32.000Z",
+        "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Julie Bort",
+        "id": "0a521836f9",
+        "feed": "TechCrunch",
+        "funding": {
+          "currency": "USD",
+          "amount": 1500000000,
+          "round": "Series B"
+        },
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 59.5,
+        "insight": ""
+      },
+      {
+        "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+        "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+        "source": "TechCrunch Startups",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-08T22:54:27.000Z",
+        "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Lucas Ropek",
+        "id": "4207a7e95a",
+        "feed": "TechCrunch Startups",
+        "funding": {
+          "currency": "USD",
+          "amount": 126000000,
+          "round": ""
+        },
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 56.4,
+        "insight": ""
+      },
+      {
+        "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+        "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+        "source": "TechCrunch Startups",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-09T15:25:26.000Z",
+        "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Sarah Perez",
+        "id": "dce2acad49",
+        "feed": "TechCrunch Startups",
+        "funding": {
+          "currency": "USD",
+          "amount": 4500000,
+          "round": ""
+        },
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 51.7,
+        "insight": ""
+      },
+      {
+        "title": "Hercules, which lets businesses vibe code business apps for CRM, ERP, and supply chain management systems, raised a $41M Series A led by General Catalyst",
+        "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+        "source": "TechCrunch",
+        "publisher": "TechCrunch",
+        "section": "startup",
+        "publishedAt": "2026-12-09T17:50:01.000Z",
+        "summary": "Years after selling his developer tools startup Fig to Amazon, Brendan Falk (pictured above, right) is pursuing what he sees …",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "ad7824c4b9",
+        "feed": "Techmeme",
+        "funding": {
+          "currency": "USD",
+          "amount": 41000000,
+          "round": "Series A"
+        },
+        "tags": [
+          "Big Tech",
+          "Rodada",
+          "Dev"
+        ],
+        "score": 51.3,
+        "insight": ""
+      },
+      {
+        "title": "Former product chief at X launches trust infrastructure startup called Foil",
+        "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+        "source": "TechCrunch",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-09T22:26:39.000Z",
+        "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Lucas Ropek",
+        "id": "a0d5e8bba7",
+        "feed": "TechCrunch",
+        "funding": null,
+        "tags": [
+          "IA"
+        ],
+        "score": 42.3,
+        "insight": ""
+      },
+      {
+        "title": "AI Ad Startup Bigged Raises $1M To Predict Meta Ad Performance Before Launch",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVlzUkdTNFJGWHNCdWdHQWszUFphbGNiSWxVQVBtanhxX0R0RWtYaDlnR3Zrc2lCVmtnZUVsRnJBZ0hEOHg2X3BDSGczSzk5dHNRNkkxemJOYXZmbHhLT1VTamRjU3YtR3QwRC1wd3BzM3lRUDFxcnlfanF6ajVDZElWaG1PUWVTaE0yOVhRNTl5dWRiRmxsdG51NU8taTRlcURQS3FjbS03N3o5SDFn?oc=5",
+        "source": "Net Influencer",
+        "publisher": "Net Influencer",
+        "section": "startup",
+        "publishedAt": "2026-12-09T14:00:00.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "44133c061c",
+        "feed": "Google News: Funding",
+        "funding": {
+          "currency": "USD",
+          "amount": 1000000,
+          "round": ""
+        },
+        "tags": [
+          "IA",
+          "Big Tech",
+          "Rodada"
+        ],
+        "score": 42.3,
+        "insight": ""
+      },
+      {
+        "title": "Quantum Startup Funding Hits All-Time High",
+        "url": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
+        "source": "Crunchbase News",
+        "publisher": "",
+        "section": "startup",
+        "publishedAt": "2026-12-09T19:33:00.000Z",
+        "summary": "Investors have poured just over $6.5 billion into seed- through growth-stage rounds for startups in the space this year, per Crunchbase data. That’s up more than 60% from the previous record set in 2025.",
+        "image": "https://news.crunchbase.com/wp-content/uploads/Nuclear.jpeg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Joanna Glasner",
+        "id": "5b13a24303",
+        "feed": "Crunchbase News",
+        "funding": {
+          "currency": "USD",
+          "amount": 6500000000,
+          "round": "seed"
+        },
+        "tags": [
+          "Rodada"
+        ],
+        "score": 42.1,
+        "insight": ""
+      }
+    ],
+    "brasil": [
+      {
+        "title": "Moises abre estúdio para artistas em SP e veta uso de gravações no treino de IA",
+        "url": "https://startups.com.br/musictech/moises-abre-estudio-para-artistas-em-sp-e-veta-uso-de-gravacoes-no-treino-de-ia/",
+        "source": "Startups.com.br",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-09T18:29:51.000Z",
+        "summary": "Eddie Hsu e Geraldo Ramos, cofundadores da Moises | Crédito: Divulgação Com 80 milhões de usuários no mundo, startup de tecnologia musical instala hub de cerca de 90 m² no mesmo andar da Monashees, sua investidora O post Moises abre estúdio para artistas em SP e veta uso de gravações no treino de…",
+        "image": "https://uploads.startups.com.br/2026/12/Eddie-Hsu-e-Geraldo-Ramos.jpg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Gabriela Del Carmen",
+        "id": "fe2c7a7883",
+        "feed": "Startups.com.br",
+        "funding": null,
+        "tags": [
+          "IA"
+        ],
+        "score": 29,
+        "insight": ""
+      },
+      {
+        "title": "Spotify demite 400, mas mantém São Paulo entre cidades-chave",
+        "url": "https://startups.com.br/negocios/spotify-demite-400-mas-mantem-sao-paulo-entre-cidades-chave/",
+        "source": "Startups.com.br",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-09T12:30:53.000Z",
+        "summary": "Spotify | Foto: Canva Companhia anuncia demissão de 5% da sua força de trabalho para concentrar talentos em cidades-chave; pode haver mais cortes em 2027 O post Spotify demite 400, mas mantém São Paulo entre cidades-chave apareceu primeiro em Startups.",
+        "image": "https://startups.com.br/wp-content/uploads/2026/02/1320-X-768-1.jpg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Stephanie Tondo",
+        "id": "cd293266a5",
+        "feed": "Startups.com.br",
+        "funding": null,
+        "tags": [],
+        "score": 27,
+        "insight": ""
+      },
+      {
+        "title": "Aplicativo do Instagram para TVs chega ao Brasil",
+        "url": "https://canaltech.com.br/apps/aplicativo-do-instagram-para-tvs-chega-ao-brasil/",
+        "source": "Canaltech",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-09T13:35:06.000Z",
+        "summary": "Aplicativo do Instagram para TVs chega ao Brasil O Instagram começou a expandir seu aplicativo para smart TVs no Brasil. A novidade leva Reels e Stories para a tela da sala de estar e está chegando aos dispositivos Amazon Fire TV, Apple TV e Google TV. A distribuição também contempla Argentina,…",
+        "image": "https://tl.ctcdn.com.br/BBBU9CKvS3OYDR7Jw1F7VOD8SJA=/1200x675/smart/filters:format(webp):quality(85)/38eb5aa5-808e-46f0-a6f8-537d7fae1ff5.jpeg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Viviane França",
+        "id": "4e4e57dd4f",
+        "feed": "Canaltech",
+        "funding": null,
+        "tags": [
+          "Big Tech"
+        ],
+        "score": 25.3,
+        "insight": ""
+      },
+      {
+        "title": "YouTube libera detector de deepfake facial no app para qualquer usuário",
+        "url": "https://canaltech.com.br/software/youtube-libera-detector-de-deepfake-facial-no-app-para-qualquer-usuario/",
+        "source": "Canaltech",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-09T17:01:00.000Z",
+        "summary": "YouTube libera detector de deepfake facial no app para qualquer usuário O YouTube expandiu sua ferramenta de detecção de deepfakes com inteligência artificial para os aplicativos de Android e iOS. Antes restrita a criadores de conteúdo, a novidade agora está disponível para qualquer pessoa com uma…",
+        "image": "https://tl.ctcdn.com.br/MweUrF9UvcgavG_Sf3VrByb227o=/1200x675/smart/filters:format(webp):quality(85)/3ca9311b-1839-4369-8411-e108a6bcc44c.png",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Viviane França",
+        "id": "6f67193234",
+        "feed": "Canaltech",
+        "funding": null,
+        "tags": [
+          "IA"
+        ],
+        "score": 23.3,
+        "insight": ""
+      },
+      {
+        "title": "O pacote fiscal já era visto como vento. Com a tesoura do Congresso, pode virar fumaça",
+        "url": "https://neofeed.com.br/poder/o-pacote-fiscal-ja-era-visto-como-vento-com-a-tesoura-do-congresso-pode-virar-fumaca/",
+        "source": "Neofeed",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-10T00:36:20.000Z",
+        "summary": "Brasília – Quando o que ficou conhecido como Plano Moretti 2 foi apresentado, no começo desta semana, Rodrigo Xavier, o fundador da gestora SPX disse sem meias palavras: “É uma grande venda de vento.” Pois o que já era considerado vento pelo mercado financeiro pode virar fumaça – inclusive de…",
+        "image": "https://neofeed.com.br/wp-content/uploads/2026/11/congresso-nacional-e-esplanada-dos-ministerios-300x169.jpg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Cristiano Zaia",
+        "id": "d7ffe711ca",
+        "feed": "Neofeed",
+        "funding": null,
+        "tags": [],
+        "score": 22,
+        "insight": ""
+      },
+      {
+        "title": "EXCLUSIVO: Os vínculos ocultos na Toky, que podem levar a uma OPA",
+        "url": "https://neofeed.com.br/negocios/exclusivo-os-vinculos-ocultos-na-toky-que-podem-levar-a-uma-opa/",
+        "source": "Neofeed",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-09T16:09:59.000Z",
+        "summary": "O Grupo Toky, dono da Mobly e da Tok&Stok, vive uma longa disputa entre a administração e minoritários. Em agosto, a companhia informou ao mercado que a Soller Participações e a Paladino Capital haviam se tornado suas maiores acionistas. Os comunicados divulgaram o tamanho das fatias – que somavam…",
+        "image": "https://neofeed.com.br/wp-content/uploads/2026/12/tokstok-fachada-da-loja-300x169.jpeg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Guilherme Guilherme",
+        "id": "2fb2d902ba",
+        "feed": "Neofeed",
+        "funding": null,
+        "tags": [],
+        "score": 22,
+        "insight": ""
+      }
+    ],
+    "reads": [
+      {
+        "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+        "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+        "source": "Latent Space",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-12-03T06:03:43.000Z",
+        "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+        "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d0b6b3b8-5315-420a-8a9d-2e7ca5dc0e21/image.png?t=1796277360",
+        "points": 0,
+        "readingMinutes": 33,
+        "author": "swyx .ai",
+        "id": "7a83223e0e",
+        "feed": "Latent Space",
+        "tags": [
+          "IA",
+          "Big Tech",
+          "Rodada"
+        ],
+        "score": 47.4,
+        "insight": "Leitura de 33 min."
+      },
+      {
+        "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+        "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+        "source": "Import AI",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-12-07T14:02:45.000Z",
+        "summary": "Who decides about the moon?",
+        "image": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
+        "points": 0,
+        "readingMinutes": 9,
+        "author": "Jack Clark",
+        "id": "5a3da60e49",
+        "feed": "Import AI",
+        "tags": [
+          "IA",
+          "Big Tech"
+        ],
+        "score": 35.1,
+        "insight": "Leitura de 9 min."
+      },
+      {
+        "title": "iOS and AI, The App Inversion, AI Abstraction",
+        "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+        "source": "Stratechery",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-12-09T11:00:00.000Z",
+        "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 1,
+        "author": "Ben Thompson",
+        "id": "5f549e748d",
+        "feed": "Stratechery",
+        "tags": [
+          "IA",
+          "Big Tech"
+        ],
+        "score": 31.8,
+        "insight": "Leitura de 1 min."
+      },
+      {
+        "title": "Building a bare-metal cloud provider with 48 people: Railway",
+        "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+        "source": "The Pragmatic Engineer",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-12-09T16:27:02.000Z",
+        "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+        "image": "https://substackcdn.com/image/fetch/$s_!UGrj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46ec67cf-a95b-4452-aab0-250084c1efcf_1600x140.png",
+        "points": 0,
+        "readingMinutes": 9,
+        "author": "Gergely Orosz",
+        "id": "0dde7744e9",
+        "feed": "The Pragmatic Engineer",
+        "tags": [
+          "IA"
+        ],
+        "score": 31.3,
+        "insight": "Leitura de 9 min."
+      },
+      {
+        "title": "A web app for running live transcription through Cohere Transcribe 2",
+        "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+        "source": "Simon Willison",
+        "publisher": "",
+        "section": "read",
+        "publishedAt": "2026-12-07T21:46:56.000Z",
+        "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new…",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "a465ea7fa9",
+        "feed": "Simon Willison",
+        "tags": [
+          "IA"
+        ],
+        "score": 23.8,
+        "insight": "Análise para ler com calma."
+      }
+    ],
+    "papers": [
+      {
+        "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+        "url": "https://huggingface.co/papers/2612.12838",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "summary": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short.",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12838.png",
+        "upvotes": 69,
+        "github": "https://github.com/aiming-lab/RSI-Exam",
+        "authors": [
+          "Xinyu Ye",
+          "Kaiwen Xiong",
+          "Haoqin Tu"
+        ],
+        "organization": "University of North Carolina at Chapel Hill",
+        "id": "0a9233d939",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 59.7,
+        "insight": "Em alta na comunidade, com 69 upvotes no Hugging Face."
+      },
+      {
+        "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+        "url": "https://huggingface.co/papers/2612.13684",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "summary": "AmphionLive is an open-source full-duplex voice agent that pairs a fast spoken frontend with an asynchronous LLM backend to enable real-time conversation, tool calls, and user interruptions, supported by a new multilingual dialogue corpus and a model suite.",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13684.png",
+        "upvotes": 14,
+        "github": "https://github.com/AmphionTeam/AmphionLive",
+        "authors": [
+          "Jiaqi Li",
+          "Yutong Bian",
+          "Yanglin Zhang"
+        ],
+        "organization": "AmphionLive",
+        "id": "ffb92e7f22",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 53.1,
+        "insight": "Vem com código aberto, fácil de experimentar."
+      },
+      {
+        "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+        "url": "https://huggingface.co/papers/2612.05657",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "summary": "Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and…",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05657.png",
+        "upvotes": 65,
+        "github": "https://github.com/HarnessTax/harnesstax",
+        "authors": [
+          "Melissa Z. Pan",
+          "Shuo Yang",
+          "Negar Arabzadeh"
+        ],
+        "organization": "University of California, Berkeley",
+        "id": "5d1c21f2d8",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 52.7,
+        "insight": "Em alta na comunidade, com 65 upvotes no Hugging Face."
+      },
+      {
+        "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+        "url": "https://huggingface.co/papers/2612.11567",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "summary": "A system that independently verifies and automatically promotes a language model's self-optimizations of its own execution stack prevents silent numerical faults and safely compounds speed improvements across generations.",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11567.png",
+        "upvotes": 70,
+        "github": "https://github.com/INTOSYN/aritheia",
+        "authors": [
+          "Xingyu Yi",
+          "Chen Zhao",
+          "Yunshen Zhou"
+        ],
+        "organization": "INTOSYN AI Labs",
+        "id": "cbbf4da31c",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 52.7,
+        "insight": "Em alta na comunidade, com 70 upvotes no Hugging Face."
+      },
+      {
+        "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+        "url": "https://huggingface.co/papers/2612.13700",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "summary": "WearAct is a streaming, high-quality, interactive virtual try-on framework that combines multi-task training with event-guided streaming reinforcement learning to model user-garment interactions and is evaluated by a new benchmark.",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13700.png",
+        "upvotes": 24,
+        "github": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+        "authors": [
+          "Mengting Chen",
+          "Zuan Gao",
+          "Taihang Hu"
+        ],
+        "organization": "alibaba",
+        "id": "92ab4a2432",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 51.5,
+        "insight": "Em alta na comunidade, com 24 upvotes no Hugging Face."
+      },
+      {
+        "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+        "url": "https://huggingface.co/papers/2612.09718",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "summary": "A data curation pipeline and a general world action model pretrained on large-scale egocentric human demonstrations enable generalist dexterous robot control with improved real-time execution and generalization.",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09718.png",
+        "upvotes": 27,
+        "github": "https://github.com/zhaorw02/DexWAM",
+        "authors": [
+          "Ruowen Zhao",
+          "Rongxu Cui",
+          "Jingrui Pang"
+        ],
+        "organization": "",
+        "id": "7022f6f19d",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 50.5,
+        "insight": "Em alta na comunidade, com 27 upvotes no Hugging Face."
+      }
+    ],
+    "repos": []
+  },
+  "items": [
+    {
+      "title": "OpenAI says it's testing, with a small group, the ability for its Dots agents to place outbound phone calls on users' behalf; the agents disclose they're AI",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/openai-is-testing-ability-for-ai-tool-to-make-outbound-calls",
+      "source": "Bloomberg",
+      "publisher": "Bloomberg",
+      "section": "news",
+      "publishedAt": "2026-12-09T23:30:01.000Z",
+      "summary": "OpenAI is testing a feature that would let its artificial intelligence agent, Dots, place outbound phone calls on users' behalf …",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "50b78f1089",
+      "feed": "Techmeme",
+      "tags": [
+        "IA"
+      ],
+      "score": 66.7,
+      "insight": ""
+    },
+    {
+      "title": "The UK CMA opens a probe into whether Meta abused its dominance by blocking rival AI agents from WhatsApp, and proposes an interim order restoring their access",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access",
+      "source": "Bloomberg",
+      "publisher": "Bloomberg",
+      "section": "news",
+      "publishedAt": "2026-12-09T19:15:06.000Z",
+      "summary": "Meta Platforms Inc. is being investigated for allegedly abusing of its dominant position by blocking rival artificial intelligence assistants and agents from using WhatsApp.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "01b19eb7b9",
+      "feed": "Techmeme",
+      "tags": [
+        "IA",
+        "Big Tech"
+      ],
+      "score": 61,
+      "insight": ""
+    },
+    {
+      "title": "Apple says ChatGPT was the most downloaded free iPhone app in the US for the second year in a row, followed by Gemini, TikTok, WhatsApp, Google, and Threads",
+      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "section": "news",
+      "publishedAt": "2026-12-09T21:20:01.000Z",
+      "summary": "Apple has released its annual list of the most downloaded apps and games of 2026 in the U.S., with OpenAI's ChatGPT taking the top spot among free iPhone apps.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "6567bd8cce",
+      "feed": "Techmeme",
+      "tags": [
+        "IA",
+        "Big Tech",
+        "Hardware"
+      ],
+      "score": 56,
+      "insight": ""
+    },
+    {
+      "title": "Nscale says it is pausing construction of its Monarch Compute Campus in West Virginia, which will support Anthropic, as it addresses project financing",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njg2MDA0MSwiZXhwIjoxNzk3NDY0ODQxLCJhcnRpY2xlSWQiOiJUUFNWSTVLSkg2VjQwMCIsImJjb25uZWN0SWQiOiJEQ0FGMjNFM0YyMkE0Qzk5OTM0RUMyRDEwNkM0ODc0NyJ9.gkOTadlINLKjoqZyRf-t5yqLnFPWuyKI4wQqfvCIQQ8",
+      "source": "Bloomberg",
+      "publisher": "Bloomberg",
+      "section": "news",
+      "publishedAt": "2026-12-10T00:45:02.000Z",
+      "summary": "AI infrastructure provider Nscale Plc is pausing construction on a crucial data center project in West Virginia that will support Anthropic PBC.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "6116ac4971",
+      "feed": "Techmeme",
+      "tags": [
+        "IA"
+      ],
+      "score": 51,
+      "insight": ""
+    },
+    {
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "source": "Wired",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-09T19:45:00.000Z",
+      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.",
+      "image": "https://media.wired.com/photos/6b1858f068fd8019a330952e/master/pass/AI-Lab-AI-Dream-of-Better-Internet-Business.jpg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Will Knight",
+      "id": "f83fe81d2e",
+      "feed": "Wired",
+      "tags": [
+        "IA",
+        "Big Tech"
+      ],
+      "score": 49.3,
+      "insight": ""
+    },
+    {
+      "title": "10-Q: Nvidia says it is reviewing deliveries of export-controlled chips in Taiwan involving an unidentified customer, and potential fines \"could be material\"",
+      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "source": "Wired",
+      "publisher": "Wired",
+      "section": "news",
+      "publishedAt": "2026-12-10T01:01:02.000Z",
+      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House's role in reinstating Huang as CEO.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "1f21968723",
+      "feed": "Techmeme",
+      "tags": [
+        "Chips"
+      ],
+      "score": 47,
+      "insight": ""
+    },
+    {
+      "title": "Broadcom reports Q4 revenue up 97% YoY to $35.4B, vs. $34.9B est., AI chip revenue up 245% to $22.3B, vs. $21.3B est., and forecasts Q1 revenue above estimates",
+      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "source": "CNBC",
+      "publisher": "CNBC",
+      "section": "news",
+      "publishedAt": "2026-12-09T21:45:01.000Z",
+      "summary": "Broadcom reported better-than-expected fiscal fourth-quarter results on Wednesday and issued a forecast for the current period that also topped estimates.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "e761496d24",
+      "feed": "Techmeme",
+      "tags": [
+        "IA",
+        "Chips"
+      ],
+      "score": 44,
+      "insight": ""
+    },
+    {
+      "title": "OpenAI details new ChatGPT interventions to help prevent violence-related harm, including in-chat warnings, ending conversations, and restricting account access",
+      "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "source": "CNBC",
+      "publisher": "CNBC",
+      "section": "news",
+      "publishedAt": "2026-12-10T00:00:59.000Z",
+      "summary": "OpenAI on Wednesday announced new interventions within its ChatGPT chatbot to interrupt \"potentially harmful interactions\" …",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "bb111da3ea",
+      "feed": "Techmeme",
+      "tags": [
+        "IA"
+      ],
+      "score": 41.7,
+      "insight": ""
+    },
+    {
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "source": "TechCrunch",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-09T21:17:22.000Z",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Tim Fernholz",
+      "id": "9509603762",
+      "feed": "TechCrunch",
+      "tags": [
+        "IA"
+      ],
+      "score": 40.7,
+      "insight": ""
+    },
+    {
+      "title": "Sequoia-backed Astrocade bets AI-generated games can hook you, but Roblox and Google are building rivals",
+      "url": "https://techcrunch.com/2026/12/09/sequoia-backed-astrocade-bets-ai-generated-games-can-hook-you-but-roblox-and-google-are-building-rivals/",
+      "source": "TechCrunch",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-09T16:33:45.000Z",
+      "summary": "Astrocade, a Sequoia-backed startup that lets anyone make a video game by typing a description, says it has tripled to 15 million monthly users and quietly raised another $60 million, but it still has to prove that games made in minutes can keep people playing as Roblox and Google move in on the…",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Connie Loizos",
+      "id": "c2f601a9ae",
+      "feed": "TechCrunch",
+      "tags": [
+        "IA",
+        "Big Tech",
+        "Rodada"
+      ],
+      "score": 40.3,
+      "insight": ""
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "source": "MIT Technology Review",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-09T14:54:05.000Z",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher…",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Amit Katwala",
+      "id": "b098f669c8",
+      "feed": "MIT Technology Review",
+      "tags": [
+        "IA"
+      ],
+      "score": 39.7,
+      "insight": ""
+    },
+    {
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "source": "TechCrunch Startups",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-09T19:11:23.000Z",
+      "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Julie Bort",
+      "id": "3890e33a6f",
+      "feed": "TechCrunch Startups",
+      "funding": {
+        "currency": "USD",
+        "amount": 500000000,
+        "round": ""
+      },
+      "tags": [
+        "IA",
+        "Big Tech",
+        "Rodada"
+      ],
+      "score": 63.7,
+      "insight": ""
+    },
+    {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-09T22:19:32.000Z",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Julie Bort",
+      "id": "0a521836f9",
+      "feed": "TechCrunch",
+      "funding": {
+        "currency": "USD",
+        "amount": 1500000000,
+        "round": "Series B"
+      },
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 59.5,
+      "insight": ""
+    },
+    {
+      "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "source": "TechCrunch Startups",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-08T22:54:27.000Z",
+      "summary": "Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Lucas Ropek",
+      "id": "4207a7e95a",
+      "feed": "TechCrunch Startups",
+      "funding": {
+        "currency": "USD",
+        "amount": 126000000,
+        "round": ""
+      },
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 56.4,
+      "insight": ""
+    },
+    {
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+      "source": "TechCrunch Startups",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-09T15:25:26.000Z",
+      "summary": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Sarah Perez",
+      "id": "dce2acad49",
+      "feed": "TechCrunch Startups",
+      "funding": {
+        "currency": "USD",
+        "amount": 4500000,
+        "round": ""
+      },
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 51.7,
+      "insight": ""
+    },
+    {
+      "title": "Hercules, which lets businesses vibe code business apps for CRM, ERP, and supply chain management systems, raised a $41M Series A led by General Catalyst",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "section": "startup",
+      "publishedAt": "2026-12-09T17:50:01.000Z",
+      "summary": "Years after selling his developer tools startup Fig to Amazon, Brendan Falk (pictured above, right) is pursuing what he sees …",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "ad7824c4b9",
+      "feed": "Techmeme",
+      "funding": {
+        "currency": "USD",
+        "amount": 41000000,
+        "round": "Series A"
+      },
+      "tags": [
+        "Big Tech",
+        "Rodada",
+        "Dev"
+      ],
+      "score": 51.3,
+      "insight": ""
+    },
+    {
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-09T22:26:39.000Z",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Lucas Ropek",
+      "id": "a0d5e8bba7",
+      "feed": "TechCrunch",
+      "funding": null,
+      "tags": [
+        "IA"
+      ],
+      "score": 42.3,
+      "insight": ""
+    },
+    {
+      "title": "AI Ad Startup Bigged Raises $1M To Predict Meta Ad Performance Before Launch",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWVlzUkdTNFJGWHNCdWdHQWszUFphbGNiSWxVQVBtanhxX0R0RWtYaDlnR3Zrc2lCVmtnZUVsRnJBZ0hEOHg2X3BDSGczSzk5dHNRNkkxemJOYXZmbHhLT1VTamRjU3YtR3QwRC1wd3BzM3lRUDFxcnlfanF6ajVDZElWaG1PUWVTaE0yOVhRNTl5dWRiRmxsdG51NU8taTRlcURQS3FjbS03N3o5SDFn?oc=5",
+      "source": "Net Influencer",
+      "publisher": "Net Influencer",
+      "section": "startup",
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "44133c061c",
+      "feed": "Google News: Funding",
+      "funding": {
+        "currency": "USD",
+        "amount": 1000000,
+        "round": ""
+      },
+      "tags": [
+        "IA",
+        "Big Tech",
+        "Rodada"
+      ],
+      "score": 42.3,
+      "insight": ""
+    },
+    {
+      "title": "Quantum Startup Funding Hits All-Time High",
+      "url": "https://news.crunchbase.com/quantum/quantum-computing-startups-vc-funding-quobly-atom-chart/",
+      "source": "Crunchbase News",
+      "publisher": "",
+      "section": "startup",
+      "publishedAt": "2026-12-09T19:33:00.000Z",
+      "summary": "Investors have poured just over $6.5 billion into seed- through growth-stage rounds for startups in the space this year, per Crunchbase data. That’s up more than 60% from the previous record set in 2025.",
+      "image": "https://news.crunchbase.com/wp-content/uploads/Nuclear.jpeg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Joanna Glasner",
+      "id": "5b13a24303",
+      "feed": "Crunchbase News",
+      "funding": {
+        "currency": "USD",
+        "amount": 6500000000,
+        "round": "seed"
+      },
+      "tags": [
+        "Rodada"
+      ],
+      "score": 42.1,
+      "insight": ""
+    },
+    {
+      "title": "Moises abre estúdio para artistas em SP e veta uso de gravações no treino de IA",
+      "url": "https://startups.com.br/musictech/moises-abre-estudio-para-artistas-em-sp-e-veta-uso-de-gravacoes-no-treino-de-ia/",
+      "source": "Startups.com.br",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-09T18:29:51.000Z",
+      "summary": "Eddie Hsu e Geraldo Ramos, cofundadores da Moises | Crédito: Divulgação Com 80 milhões de usuários no mundo, startup de tecnologia musical instala hub de cerca de 90 m² no mesmo andar da Monashees, sua investidora O post Moises abre estúdio para artistas em SP e veta uso de gravações no treino de…",
+      "image": "https://uploads.startups.com.br/2026/12/Eddie-Hsu-e-Geraldo-Ramos.jpg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Gabriela Del Carmen",
+      "id": "fe2c7a7883",
+      "feed": "Startups.com.br",
+      "funding": null,
+      "tags": [
+        "IA"
+      ],
+      "score": 29,
+      "insight": ""
+    },
+    {
+      "title": "Spotify demite 400, mas mantém São Paulo entre cidades-chave",
+      "url": "https://startups.com.br/negocios/spotify-demite-400-mas-mantem-sao-paulo-entre-cidades-chave/",
+      "source": "Startups.com.br",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-09T12:30:53.000Z",
+      "summary": "Spotify | Foto: Canva Companhia anuncia demissão de 5% da sua força de trabalho para concentrar talentos em cidades-chave; pode haver mais cortes em 2027 O post Spotify demite 400, mas mantém São Paulo entre cidades-chave apareceu primeiro em Startups.",
+      "image": "https://startups.com.br/wp-content/uploads/2026/02/1320-X-768-1.jpg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Stephanie Tondo",
+      "id": "cd293266a5",
+      "feed": "Startups.com.br",
+      "funding": null,
+      "tags": [],
+      "score": 27,
+      "insight": ""
+    },
+    {
+      "title": "Aplicativo do Instagram para TVs chega ao Brasil",
+      "url": "https://canaltech.com.br/apps/aplicativo-do-instagram-para-tvs-chega-ao-brasil/",
+      "source": "Canaltech",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-09T13:35:06.000Z",
+      "summary": "Aplicativo do Instagram para TVs chega ao Brasil O Instagram começou a expandir seu aplicativo para smart TVs no Brasil. A novidade leva Reels e Stories para a tela da sala de estar e está chegando aos dispositivos Amazon Fire TV, Apple TV e Google TV. A distribuição também contempla Argentina,…",
+      "image": "https://tl.ctcdn.com.br/BBBU9CKvS3OYDR7Jw1F7VOD8SJA=/1200x675/smart/filters:format(webp):quality(85)/38eb5aa5-808e-46f0-a6f8-537d7fae1ff5.jpeg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Viviane França",
+      "id": "4e4e57dd4f",
+      "feed": "Canaltech",
+      "funding": null,
+      "tags": [
+        "Big Tech"
+      ],
+      "score": 25.3,
+      "insight": ""
+    },
+    {
+      "title": "YouTube libera detector de deepfake facial no app para qualquer usuário",
+      "url": "https://canaltech.com.br/software/youtube-libera-detector-de-deepfake-facial-no-app-para-qualquer-usuario/",
+      "source": "Canaltech",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-09T17:01:00.000Z",
+      "summary": "YouTube libera detector de deepfake facial no app para qualquer usuário O YouTube expandiu sua ferramenta de detecção de deepfakes com inteligência artificial para os aplicativos de Android e iOS. Antes restrita a criadores de conteúdo, a novidade agora está disponível para qualquer pessoa com uma…",
+      "image": "https://tl.ctcdn.com.br/MweUrF9UvcgavG_Sf3VrByb227o=/1200x675/smart/filters:format(webp):quality(85)/3ca9311b-1839-4369-8411-e108a6bcc44c.png",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Viviane França",
+      "id": "6f67193234",
+      "feed": "Canaltech",
+      "funding": null,
+      "tags": [
+        "IA"
+      ],
+      "score": 23.3,
+      "insight": ""
+    },
+    {
+      "title": "O pacote fiscal já era visto como vento. Com a tesoura do Congresso, pode virar fumaça",
+      "url": "https://neofeed.com.br/poder/o-pacote-fiscal-ja-era-visto-como-vento-com-a-tesoura-do-congresso-pode-virar-fumaca/",
+      "source": "Neofeed",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-10T00:36:20.000Z",
+      "summary": "Brasília – Quando o que ficou conhecido como Plano Moretti 2 foi apresentado, no começo desta semana, Rodrigo Xavier, o fundador da gestora SPX disse sem meias palavras: “É uma grande venda de vento.” Pois o que já era considerado vento pelo mercado financeiro pode virar fumaça – inclusive de…",
+      "image": "https://neofeed.com.br/wp-content/uploads/2026/11/congresso-nacional-e-esplanada-dos-ministerios-300x169.jpg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Cristiano Zaia",
+      "id": "d7ffe711ca",
+      "feed": "Neofeed",
+      "funding": null,
+      "tags": [],
+      "score": 22,
+      "insight": ""
+    },
+    {
+      "title": "EXCLUSIVO: Os vínculos ocultos na Toky, que podem levar a uma OPA",
+      "url": "https://neofeed.com.br/negocios/exclusivo-os-vinculos-ocultos-na-toky-que-podem-levar-a-uma-opa/",
+      "source": "Neofeed",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-09T16:09:59.000Z",
+      "summary": "O Grupo Toky, dono da Mobly e da Tok&Stok, vive uma longa disputa entre a administração e minoritários. Em agosto, a companhia informou ao mercado que a Soller Participações e a Paladino Capital haviam se tornado suas maiores acionistas. Os comunicados divulgaram o tamanho das fatias – que somavam…",
+      "image": "https://neofeed.com.br/wp-content/uploads/2026/12/tokstok-fachada-da-loja-300x169.jpeg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Guilherme Guilherme",
+      "id": "2fb2d902ba",
+      "feed": "Neofeed",
+      "funding": null,
+      "tags": [],
+      "score": 22,
+      "insight": ""
+    },
+    {
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "url": "https://huggingface.co/papers/2612.12838",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "A benchmark evaluates whether large language model agents can improve working methods so that gains generalize to hidden inputs, revealing that current systems still fall short.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.12838.png",
+      "upvotes": 69,
+      "github": "https://github.com/aiming-lab/RSI-Exam",
+      "authors": [
+        "Xinyu Ye",
+        "Kaiwen Xiong",
+        "Haoqin Tu"
+      ],
+      "organization": "University of North Carolina at Chapel Hill",
+      "id": "0a9233d939",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 59.7,
+      "insight": "Em alta na comunidade, com 69 upvotes no Hugging Face."
+    },
+    {
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "url": "https://huggingface.co/papers/2612.13684",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "AmphionLive is an open-source full-duplex voice agent that pairs a fast spoken frontend with an asynchronous LLM backend to enable real-time conversation, tool calls, and user interruptions, supported by a new multilingual dialogue corpus and a model suite.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13684.png",
+      "upvotes": 14,
+      "github": "https://github.com/AmphionTeam/AmphionLive",
+      "authors": [
+        "Jiaqi Li",
+        "Yutong Bian",
+        "Yanglin Zhang"
+      ],
+      "organization": "AmphionLive",
+      "id": "ffb92e7f22",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 53.1,
+      "insight": "Vem com código aberto, fácil de experimentar."
+    },
+    {
+      "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+      "url": "https://huggingface.co/papers/2612.05657",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "Every coding agent runs a model inside a harness, yet we lack a principled understanding of what the harness adds and which of its components matter. We present the first systematic study of how production coding-agent harnesses and their individual components affect cost and success rate, and…",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.05657.png",
+      "upvotes": 65,
+      "github": "https://github.com/HarnessTax/harnesstax",
+      "authors": [
+        "Melissa Z. Pan",
+        "Shuo Yang",
+        "Negar Arabzadeh"
+      ],
+      "organization": "University of California, Berkeley",
+      "id": "5d1c21f2d8",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 52.7,
+      "insight": "Em alta na comunidade, com 65 upvotes no Hugging Face."
+    },
+    {
+      "title": "Armil: Verifiable Recursive Self-Improvement of AI Infrastructure",
+      "url": "https://huggingface.co/papers/2612.11567",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "A system that independently verifies and automatically promotes a language model's self-optimizations of its own execution stack prevents silent numerical faults and safely compounds speed improvements across generations.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.11567.png",
+      "upvotes": 70,
+      "github": "https://github.com/INTOSYN/aritheia",
+      "authors": [
+        "Xingyu Yi",
+        "Chen Zhao",
+        "Yunshen Zhou"
+      ],
+      "organization": "INTOSYN AI Labs",
+      "id": "cbbf4da31c",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 52.7,
+      "insight": "Em alta na comunidade, com 70 upvotes no Hugging Face."
+    },
+    {
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+      "url": "https://huggingface.co/papers/2612.13700",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "WearAct is a streaming, high-quality, interactive virtual try-on framework that combines multi-task training with event-guided streaming reinforcement learning to model user-garment interactions and is evaluated by a new benchmark.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.13700.png",
+      "upvotes": 24,
+      "github": "https://github.com/TaobaoTmall-AlgorithmProducts/WearAct",
+      "authors": [
+        "Mengting Chen",
+        "Zuan Gao",
+        "Taihang Hu"
+      ],
+      "organization": "alibaba",
+      "id": "92ab4a2432",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 51.5,
+      "insight": "Em alta na comunidade, com 24 upvotes no Hugging Face."
+    },
+    {
+      "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+      "url": "https://huggingface.co/papers/2612.09718",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "summary": "A data curation pipeline and a general world action model pretrained on large-scale egocentric human demonstrations enable generalist dexterous robot control with improved real-time execution and generalization.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.09718.png",
+      "upvotes": 27,
+      "github": "https://github.com/zhaorw02/DexWAM",
+      "authors": [
+        "Ruowen Zhao",
+        "Rongxu Cui",
+        "Jingrui Pang"
+      ],
+      "organization": "",
+      "id": "7022f6f19d",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 50.5,
+      "insight": "Em alta na comunidade, com 27 upvotes no Hugging Face."
+    },
+    {
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "source": "Latent Space",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-12-03T06:03:43.000Z",
+      "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/d0b6b3b8-5315-420a-8a9d-2e7ca5dc0e21/image.png?t=1796277360",
+      "points": 0,
+      "readingMinutes": 33,
+      "author": "swyx .ai",
+      "id": "7a83223e0e",
+      "feed": "Latent Space",
+      "tags": [
+        "IA",
+        "Big Tech",
+        "Rodada"
+      ],
+      "score": 47.4,
+      "insight": "Leitura de 33 min."
+    },
+    {
+      "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+      "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+      "source": "Import AI",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-12-07T14:02:45.000Z",
+      "summary": "Who decides about the moon?",
+      "image": "https://substackcdn.com/image/fetch/$s_!3yYS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
+      "points": 0,
+      "readingMinutes": 9,
+      "author": "Jack Clark",
+      "id": "5a3da60e49",
+      "feed": "Import AI",
+      "tags": [
+        "IA",
+        "Big Tech"
+      ],
+      "score": 35.1,
+      "insight": "Leitura de 9 min."
+    },
+    {
+      "title": "iOS and AI, The App Inversion, AI Abstraction",
+      "url": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+      "source": "Stratechery",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 1,
+      "author": "Ben Thompson",
+      "id": "5f549e748d",
+      "feed": "Stratechery",
+      "tags": [
+        "IA",
+        "Big Tech"
+      ],
+      "score": 31.8,
+      "insight": "Leitura de 1 min."
+    },
+    {
+      "title": "Building a bare-metal cloud provider with 48 people: Railway",
+      "url": "https://newsletter.pragmaticengineer.com/p/building-a-bare-metal-cloud-provider",
+      "source": "The Pragmatic Engineer",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-12-09T16:27:02.000Z",
+      "summary": "Railway founder Jake Cooper explains how a team of fewer than 50 built a bare-metal cloud, runs it remotely, and gives engineers room to work with AI.",
+      "image": "https://substackcdn.com/image/fetch/$s_!UGrj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F46ec67cf-a95b-4452-aab0-250084c1efcf_1600x140.png",
+      "points": 0,
+      "readingMinutes": 9,
+      "author": "Gergely Orosz",
+      "id": "0dde7744e9",
+      "feed": "The Pragmatic Engineer",
+      "tags": [
+        "IA"
+      ],
+      "score": 31.3,
+      "insight": "Leitura de 9 min."
+    },
+    {
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source": "Simon Willison",
+      "publisher": "",
+      "section": "read",
+      "publishedAt": "2026-12-07T21:46:56.000Z",
+      "summary": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new…",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "a465ea7fa9",
+      "feed": "Simon Willison",
+      "tags": [
+        "IA"
+      ],
+      "score": 23.8,
+      "insight": "Análise para ler com calma."
+    }
+  ],
+  "counts": {
+    "total": 36
+  }
+}
