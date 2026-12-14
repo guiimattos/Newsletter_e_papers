@@ -1,45 +1,37 @@
 {
   "title": "OpenClaw Tech Brief",
-  "generatedAt": "2026-12-13T02:34:31.073Z",
-  "date": "2026-12-12",
-  "dateLabel": "12/12/2026 23:34",
+  "generatedAt": "2026-12-14T02:21:14.941Z",
+  "date": "2026-12-13",
+  "dateLabel": "13/12/2026 23:21",
   "summary": "As principais notícias de tecnologia, startups e pesquisa das últimas 48 horas, escolhidas entre dezenas de fontes.",
   "highlights": [],
   "tags": [
     {
       "tag": "IA",
-      "count": 23
+      "count": 21
     },
     {
       "tag": "Rodada",
       "count": 9
     },
     {
+      "tag": "Segurança",
+      "count": 5
+    },
+    {
       "tag": "Big Tech",
       "count": 5
     },
     {
-      "tag": "Regulação",
-      "count": 2
-    },
-    {
       "tag": "Chips",
-      "count": 2
-    },
-    {
-      "tag": "Segurança",
-      "count": 2
-    },
-    {
-      "tag": "M&A",
-      "count": 1
+      "count": 4
     },
     {
       "tag": "Hardware",
       "count": 1
     },
     {
-      "tag": "Energia",
+      "tag": "Regulação",
       "count": 1
     }
   ],
@@ -50,434 +42,432 @@
     "reads": 5,
     "papers": 6,
     "repos": 6,
-    "rounds": 7,
-    "sources": 32
+    "rounds": 6,
+    "sources": 23
   },
   "lead": {
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+    "title": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\" and flags Foxconn-linked chip transshipment intermediaries",
+    "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
     "source": "TechCrunch",
-    "publisher": "",
+    "publisher": "TechCrunch",
     "section": "news",
-    "publishedAt": "2026-12-12T18:00:00.000Z",
-    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+    "publishedAt": "2026-12-13T20:26:04.000Z",
+    "summary": "When Nvidia CEO Jensen Huang answered questions from House and Senate lawmakers earlier this month about Megaspeed …",
     "image": "",
     "points": 0,
     "readingMinutes": 0,
-    "author": "Rebecca Bellan",
-    "id": "2f46df91b6",
-    "feed": "TechCrunch",
+    "author": "",
+    "id": "a53e858f3d",
+    "feed": "Techmeme",
     "tags": [
-      "IA"
+      "Chips"
     ],
-    "score": 46.3,
+    "score": 45.3,
     "insight": ""
   },
   "sections": {
     "news": [
       {
-        "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work",
-        "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share",
-        "source": "New York Times",
-        "publisher": "New York Times",
+        "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs",
+        "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+        "source": "Business Insider",
+        "publisher": "Business Insider",
         "section": "news",
-        "publishedAt": "2026-12-12T17:05:01.000Z",
-        "summary": "As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.",
+        "publishedAt": "2026-12-13T22:56:06.000Z",
+        "summary": "OpenAI released solutions to about a dozen long-standing math problems on Saturday, adding to a growing list of important math riddles the AI colossus says it has cracked.",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
         "author": "",
-        "id": "2a96cc6a28",
+        "id": "2e4e90f6b6",
         "feed": "Techmeme",
         "tags": [
           "IA"
         ],
-        "score": 42,
+        "score": 45,
         "insight": ""
       },
       {
-        "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
-        "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
-        "source": "Reuters",
-        "publisher": "Reuters",
+        "title": "Claude users’ biggest request is AI safety",
+        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+        "source": "TechCrunch",
+        "publisher": "",
         "section": "news",
-        "publishedAt": "2026-12-12T19:00:01.000Z",
-        "summary": "Bankrupt Character.AI may have collected data from more than 100 million users under the age of 18, but uncertainty about the ages …",
+        "publishedAt": "2026-12-13T19:33:17.000Z",
+        "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Anthony Ha",
+        "id": "602f3ea3b0",
+        "feed": "TechCrunch",
+        "tags": [
+          "IA"
+        ],
+        "score": 45,
+        "insight": ""
+      },
+      {
+        "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100%",
+        "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
+        "source": "Financial Times",
+        "publisher": "Financial Times",
+        "section": "news",
+        "publishedAt": "2026-12-13T09:35:05.000Z",
+        "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
         "author": "",
-        "id": "b25f0f57fc",
+        "id": "06ad36def9",
         "feed": "Techmeme",
-        "tags": [
-          "IA",
-          "Regulação"
-        ],
-        "score": 41.7,
-        "insight": ""
-      },
-      {
-        "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more",
-        "url": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzM5MywiZXhwIjoxNzk3NTk4MTkzLCJhcnRpY2xlSWQiOiJUUFVXNFRLSVVQU08wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.6wEfi0tVaWzEyNe8_8oH2U3NZB7S9efMvISKmth_D1s",
-        "source": "Bloomberg",
-        "publisher": "Bloomberg",
-        "section": "news",
-        "publishedAt": "2026-12-12T20:26:06.000Z",
-        "summary": "Facing old age alone, people are dressing, cuddling and caring for robots &mdash; offering a glimpse of how humans might increasingly live and love alongside machines.",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "",
-        "id": "abf3874fe6",
-        "feed": "Techmeme",
-        "tags": [],
-        "score": 40,
-        "insight": ""
-      },
-      {
-        "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-        "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-        "source": "MIT Technology Review",
-        "publisher": "",
-        "section": "news",
-        "publishedAt": "2026-12-11T13:10:00.000Z",
-        "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people…",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Thomas Macaulay",
-        "id": "31c74951dd",
-        "feed": "MIT Technology Review",
-        "tags": [
-          "IA",
-          "Chips"
-        ],
-        "score": 40,
-        "insight": ""
-      },
-      {
-        "title": "Researchers derailed AI cyberattacks with video games",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-        "source": "The Verge",
-        "publisher": "",
-        "section": "news",
-        "publishedAt": "2026-12-12T19:13:02.000Z",
-        "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Terrence O’Brien",
-        "id": "1221b6ac42",
-        "feed": "The Verge",
         "tags": [
           "IA",
           "Segurança"
+        ],
+        "score": 44.7,
+        "insight": ""
+      },
+      {
+        "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more",
+        "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
+        "source": "Bloomberg",
+        "publisher": "Bloomberg",
+        "section": "news",
+        "publishedAt": "2026-12-13T16:20:01.000Z",
+        "summary": "Also: The company is working on a multitasking rethink for iOS 28. … Apple is planning its biggest-ever new product cycle next year, timed to the iPhone's 20th anniversary.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "d9790f605b",
+        "feed": "Techmeme",
+        "tags": [
+          "IA",
+          "Big Tech",
+          "Hardware"
+        ],
+        "score": 43.7,
+        "insight": ""
+      },
+      {
+        "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+        "source": "Bloomberg",
+        "publisher": "Bloomberg",
+        "section": "news",
+        "publishedAt": "2026-12-13T18:56:00.000Z",
+        "summary": "Through market selloffs, scandals and voter backlash toward data centers, Donald Trump's faith in AI hasn't wavered.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "763701e12e",
+        "feed": "Techmeme",
+        "tags": [
+          "IA"
+        ],
+        "score": 40.7,
+        "insight": ""
+      },
+      {
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "source": "Hacker News",
+        "publisher": "",
+        "section": "news",
+        "publishedAt": "2026-12-12T21:18:38.000Z",
+        "summary": "435 pontos e discussão ativa no Hacker News.",
+        "image": "",
+        "points": 435,
+        "readingMinutes": 0,
+        "author": "xnx",
+        "id": "4211699434",
+        "feed": "Hacker News",
+        "tags": [
+          "IA",
+          "Segurança"
+        ],
+        "score": 38.7,
+        "insight": ""
+      },
+      {
+        "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+        "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+        "source": "TechCrunch",
+        "publisher": "",
+        "section": "news",
+        "publishedAt": "2026-12-12T18:00:00.000Z",
+        "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Rebecca Bellan",
+        "id": "2f46df91b6",
+        "feed": "TechCrunch",
+        "tags": [
+          "IA"
+        ],
+        "score": 38.3,
+        "insight": ""
+      },
+      {
+        "title": "An Azure Storage failure takes down 12+ Azure services globally; Microsoft says a recent change may be to blame, with \"no evidence of a cybersecurity event\"",
+        "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+        "source": "The Register",
+        "publisher": "The Register",
+        "section": "news",
+        "publishedAt": "2026-12-14T01:07:46.000Z",
+        "summary": "Microsoft's Azure storage service is in trouble and causing widespread failures for some users.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "b44a9bacc2",
+        "feed": "Techmeme",
+        "tags": [
+          "Segurança",
+          "Big Tech"
         ],
         "score": 37.7,
         "insight": ""
       },
       {
-        "title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more",
-        "url": "https://www.nature.com/articles/d41586-026-04061-4",
-        "source": "Nature",
-        "publisher": "Nature",
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "source": "Hacker News",
+        "publisher": "",
         "section": "news",
-        "publishedAt": "2026-12-12T12:50:01.000Z",
-        "summary": "- Nisha Gaind &mdash; Search author on: &mdash; PubMed Google Scholar &mdash; Davide Castelvecchi &mdash; Search author on: &mdash; PubMed Google Scholar",
+        "publishedAt": "2026-12-13T19:06:06.000Z",
+        "summary": "355 pontos e discussão ativa no Hacker News.",
+        "image": "",
+        "points": 355,
+        "readingMinutes": 0,
+        "author": "theanonymousone",
+        "id": "d80592ee5e",
+        "feed": "Hacker News",
+        "tags": [
+          "IA",
+          "Segurança"
+        ],
+        "score": 36.9,
+        "insight": ""
+      },
+      {
+        "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models",
+        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+        "source": "BleepingComputer",
+        "publisher": "BleepingComputer",
+        "section": "news",
+        "publishedAt": "2026-12-13T15:35:01.000Z",
+        "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games …",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
         "author": "",
-        "id": "bcb54bbbb1",
+        "id": "eb2a7f886e",
         "feed": "Techmeme",
         "tags": [
           "IA",
-          "Big Tech"
-        ],
-        "score": 35.7,
-        "insight": ""
-      },
-      {
-        "title": "The abc conjecture [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-        "source": "Hacker News",
-        "publisher": "",
-        "section": "news",
-        "publishedAt": "2026-12-12T18:11:14.000Z",
-        "summary": "488 pontos e discussão ativa no Hacker News.",
-        "image": "",
-        "points": 488,
-        "readingMinutes": 0,
-        "author": "asdfologist",
-        "id": "672f85fba0",
-        "feed": "Hacker News",
-        "tags": [
           "Segurança"
         ],
-        "score": 34.3,
-        "insight": ""
-      },
-      {
-        "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-        "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-        "source": "MIT Technology Review",
-        "publisher": "",
-        "section": "news",
-        "publishedAt": "2026-12-11T10:00:00.000Z",
-        "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI…",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Jessica Hamzelou",
-        "id": "2c1b12bc3e",
-        "feed": "MIT Technology Review",
-        "tags": [
-          "IA"
-        ],
-        "score": 33,
-        "insight": ""
-      },
-      {
-        "title": "OpenAI’s new water and power numbers are missing the big picture",
-        "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-        "source": "The Verge",
-        "publisher": "",
-        "section": "news",
-        "publishedAt": "2026-12-12T17:24:57.000Z",
-        "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or…",
-        "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Justine Calma",
-        "id": "be3cd8a122",
-        "feed": "The Verge",
-        "tags": [
-          "IA"
-        ],
-        "score": 33,
-        "insight": ""
-      },
-      {
-        "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-        "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-        "source": "TechCrunch",
-        "publisher": "",
-        "section": "news",
-        "publishedAt": "2026-12-11T07:41:20.000Z",
-        "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Ivan Mehta",
-        "id": "63f70c8cec",
-        "feed": "TechCrunch",
-        "tags": [
-          "IA",
-          "Big Tech"
-        ],
-        "score": 33,
+        "score": 36.7,
         "insight": ""
       }
     ],
     "startups": [
       {
-        "title": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst",
-        "url": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m",
-        "source": "Axios",
-        "publisher": "Axios",
+        "title": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B",
+        "url": "https://en.yna.co.kr/view/AEN20261213001800320",
+        "source": "Yonhap News Agency",
+        "publisher": "Yonhap News Agency",
         "section": "startup",
-        "publishedAt": "2026-12-12T17:56:08.000Z",
-        "summary": "Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logistics platform …",
+        "publishedAt": "2026-12-13T21:50:02.000Z",
+        "summary": "Samsung Electronics Co. is considering an equity investment of around 300 billion won (US$225.9 million) in Rebellions Inc. …",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
         "author": "",
-        "id": "d0277daa5c",
+        "id": "3891db7fb4",
+        "feed": "Techmeme",
+        "funding": null,
+        "tags": [
+          "IA",
+          "Chips",
+          "Rodada"
+        ],
+        "score": 57.7,
+        "insight": ""
+      },
+      {
+        "title": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A",
+        "url": "https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/",
+        "source": "TechNode",
+        "publisher": "TechNode",
+        "section": "startup",
+        "publishedAt": "2026-12-13T06:55:02.000Z",
+        "summary": "Kairos Materials has raised nearly $100 million in a Pre-A round led by the Beijing Artificial Intelligence Fund and Beijing New Materials Industry Fund.",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "15f0a1c51a",
         "feed": "Techmeme",
         "funding": {
           "currency": "USD",
-          "amount": 23000000,
+          "amount": 100000000,
           "round": "Series A"
         },
         "tags": [
           "IA",
           "Rodada"
         ],
-        "score": 51.7,
+        "score": 47.7,
         "insight": ""
       },
       {
-        "title": "Radiology AI Startup New Lantern Raises $55M Series B Led by Bessemer",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjMHNoSl96aXA3MnJCb0JkZ3VtN2M2R05rd3ZMbU1nNnl0NXVMeDVhTEF3OTd6Q3N5WWVjaTJjVlBzV1J3bEJjYnZwdmpNd0pOUDVF?oc=5",
+        "title": "Ground Autonomy Startup Overland AI Raises $360M Series B at $1.5B Valuation",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMXFKUFp5dUFldUZxSnNrVUdOR2NDT3RlRklOMHFOa056ckdYOUxRR0JxR0pMX3cza0NIbEFxRDJ6Y3Zpcm56X0dOcmI3bUp6REk4?oc=5",
         "source": "Wowtale",
         "publisher": "Wowtale",
         "section": "startup",
-        "publishedAt": "2026-12-13T02:15:50.000Z",
+        "publishedAt": "2026-12-13T02:29:06.000Z",
         "summary": "",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
         "author": "",
-        "id": "1b214cf0d6",
+        "id": "5060ee1670",
         "feed": "Google News: Funding",
         "funding": {
           "currency": "USD",
-          "amount": 55000000,
+          "amount": 360000000,
           "round": "Series B"
         },
         "tags": [
           "IA",
           "Rodada"
         ],
-        "score": 45.7,
+        "score": 43.9,
         "insight": ""
       },
       {
-        "title": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments",
-        "url": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping",
-        "source": "Axios",
-        "publisher": "Axios",
+        "title": "India’s AI startups attract $2.7b as funding jumps fivefold in 9M 2026",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JZEVaWTNkc2N6UFNBeEZrSGxvT3J3SjRhZHNtN2lNcEF1N2tjZmtpeEN4THZFaE5vR3pZakNwd2p3OWtaVmRKMnlzOHdvTXVzVTZJdG9SbHJGd3NKMnN3VW1oel9xY2ZqcUFXRTZ1ZHNwNHRiSEdNdzBNYw?oc=5",
+        "source": "DealStreetAsia",
+        "publisher": "DealStreetAsia",
         "section": "startup",
-        "publishedAt": "2026-12-12T14:55:47.000Z",
-        "summary": "Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brain activity.",
+        "publishedAt": "2026-12-14T00:02:46.000Z",
+        "summary": "",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
         "author": "",
-        "id": "a78f38fb6e",
-        "feed": "Techmeme",
+        "id": "b217d3cb5d",
+        "feed": "Google News: Funding",
         "funding": {
           "currency": "USD",
-          "amount": 265000000,
+          "amount": 2700000000,
           "round": ""
         },
         "tags": [
           "IA",
           "Rodada"
         ],
-        "score": 44.8,
+        "score": 39.8,
         "insight": ""
       },
       {
-        "title": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock",
-        "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
+        "title": "Rapido eyes IPO in FY28; Startup funding stays flat",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0NVU2N4Nmd2VXpzMVdpRTR2Vl9vQ25WMW5mdnloY2daN2JYNk1oaVBDVDFZZHRKYzdNaW9lR2RDZkJFcFhYQ0VGRWhGOGw4NDlCWEZnZ2N2RTdFQmlBSWNFWUNDb1hGekx4a1h2R1ZuaVRWUnc4eGZfX2xnMjd3V1hQRXZLTS1WNXhKOWxfVWhYZzJoNEk2S3hyUmJYM0xpclZqYU5KVjZtckZLVFNVWUpHVDA3QXBuQ1hseVRXZ3Bib0YwMmg3RHB2ZzlKSk1ZM01KVdIB2gFBVV95cUxPdy1zbnhKNW1RTi1SMkhTUmRzZWhXOWxFZDVUNllqVDJOWEdUS2ktSmNERGp5THM4anU0QTdPeklTYWFVd1Y3NHV5a1hxYWFtRXFfYXFKdkMtSEt3WERiYUdpUkRDMkRMWUZEX2lhUE1zMHNpMmFqa3N4Y0Q1enhGRmZoYThGM0M1b2w2SDBYWUFBb2FwdnY4SE9feEpJaHhZakpIUGt1R3h0R2dsdkZDUmxuNTJHc2lwSERkeXREcUlKdmc2ZnRoQXBDcnhUTHdhcHVCbFM3Qng0UQ?oc=5",
+        "source": "The Economic Times",
+        "publisher": "The Economic Times",
+        "section": "startup",
+        "publishedAt": "2026-12-14T02:07:00.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "f662a8e873",
+        "feed": "Google News: Funding",
+        "funding": null,
+        "tags": [
+          "Rodada"
+        ],
+        "score": 35,
+        "insight": ""
+      },
+      {
+        "title": "Jet engine startup Nabhdrishti raises $8.33M to scale production",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1FGQVcxSVBKR3ZWLWppSzVfck9MTWUtT1pqdk5iLV9RRHZsUXNmYmpUNE90Y0tTd1hvRW5Bb2RoS056aDFZcXdTUXp0d2xTVS16c2FUa2NHTHE5a2VNM3BpX19CM1R5R1BRTk1SNGVONTkxTS04d1hZd24zWlBUTFVueFJpYlRFS0k0ZXFDNXczazIxRlVsUzZjUk05QQ?oc=5",
+        "source": "Dealroom",
+        "publisher": "Dealroom",
+        "section": "startup",
+        "publishedAt": "2026-12-14T00:55:03.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "c53759ccee",
+        "feed": "Google News: Funding",
+        "funding": {
+          "currency": "USD",
+          "amount": 8330000,
+          "round": ""
+        },
+        "tags": [
+          "Rodada"
+        ],
+        "score": 32.6,
+        "insight": ""
+      },
+      {
+        "title": "LatentWorlds Raises $31M Seed to Build Data Infrastructure for Physical AI",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjd6ZVNIVGgwUXdFRWh0SUgtYk04bnlWMWhyZjQtREhRSlhJbjBvLUV0QVlSN25aRExEN291ekJKSjdRVmtoQS1PNjhaeWx1VGxR?oc=5",
+        "source": "Wowtale",
+        "publisher": "Wowtale",
+        "section": "startup",
+        "publishedAt": "2026-12-13T11:43:02.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "465c365d04",
+        "feed": "Google News: Funding",
+        "funding": {
+          "currency": "USD",
+          "amount": 31000000,
+          "round": "Seed"
+        },
+        "tags": [
+          "IA",
+          "Rodada"
+        ],
+        "score": 28.8,
+        "insight": ""
+      },
+      {
+        "title": "Israeli AI startup Wonderful grows ARR from $1 million to $125 million in just 15 months",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xV3B6YWdZNFBKbThUTUFNMHVPcy16MC0zcjliUmZCWXdqLW1KSldNREE0SkRIcHBNaFliM2llT202MXMzQ2RqZnQydS00a3ZwMkxnX1NaZGRxY0c3VDNBNlBpVkt6bzQ?oc=5",
         "source": "CTech",
         "publisher": "CTech",
         "section": "startup",
-        "publishedAt": "2026-12-12T07:15:01.000Z",
-        "summary": "Gen Labs had raised $34 million from investors including a16z crypto before being acquired. Its three founders will join Chainalysis's …",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "",
-        "id": "6b0e330630",
-        "feed": "Techmeme",
-        "funding": {
-          "currency": "USD",
-          "amount": 100000000,
-          "round": ""
-        },
-        "tags": [
-          "IA",
-          "Rodada",
-          "M&A"
-        ],
-        "score": 40.7,
-        "insight": ""
-      },
-      {
-        "title": "Google may have paused its work with data labeling startup Mercor",
-        "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-        "source": "TechCrunch",
-        "publisher": "",
-        "section": "startup",
-        "publishedAt": "2026-12-12T20:50:56.000Z",
-        "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Anthony Ha",
-        "id": "1092c7a737",
-        "feed": "TechCrunch",
-        "funding": null,
-        "tags": [
-          "Big Tech"
-        ],
-        "score": 35.3,
-        "insight": ""
-      },
-      {
-        "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
-        "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
-        "source": "Crunchbase News",
-        "publisher": "",
-        "section": "startup",
-        "publishedAt": "2026-12-11T18:58:13.000Z",
-        "summary": "Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin.",
-        "image": "https://news.crunchbase.com/wp-content/uploads/Top_10_.jpeg",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Joanna Glasner",
-        "id": "c91c7f5fb7",
-        "feed": "Crunchbase News",
-        "funding": {
-          "currency": "USD",
-          "amount": 10000000000,
-          "round": ""
-        },
-        "tags": [
-          "IA",
-          "Rodada"
-        ],
-        "score": 34.7,
-        "insight": ""
-      },
-      {
-        "title": "Mumbai brothers-founded AgentPhone raises $4.5 million to give AI agents their own phone numbers",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVzlqbnEwVTVHZ2JrbnBQVXRZYlhUMGEtSW9nWlgwYVZKd1FoT3lCbG9yb0M0dzhXUjBHNDd2UWl5VDhXamFPVGlLTXIyZXhXcXJ0bFdmc3hySDA5N0U0V1RRemtfUnhTdTczeXNCVWlHREVtZlMxYTI2eVBycnZ0Z1UyZWdHY2xhcjJrQlpySVZCclpscFZuVHF6aTBXNzVYMVhzcGVDWUo2QkJDZkhIc2lkY0NNWlNwYnVPa1VUMDJJQWlhaXlDaGhaLTV2Y25zYTUzV0NQU1HSAdgBQVVfeXFMT1c5am5xMFU1R2dia25wUFV0WWJYVDBhLUlvZ1pYMGFWSndRaE95Qmxvcm9DNHc4V1IwRzQ3dlFpeVQ4V2phT1RpS01yMmV4V3FydGxXZnN4ckgwOTdFNFdUUXprX1J4U3U3M3lzQlVpR0RFbWZTMWEyNnlQcnJ2dGdVMmVnR2NsYXIya0JacklWQnJabHBWblRxemkwVzc1WDFYc3BlQ1lKNkJCQ2ZISHNpZGNDTVpTcGJ1T2tVVDAySUFpYWl5Q2hoWi01dmNuc2E1M1dDUFNR?oc=5",
-        "source": "Indian Startup News",
-        "publisher": "Indian Startup News",
-        "section": "startup",
-        "publishedAt": "2026-12-12T12:06:46.000Z",
+        "publishedAt": "2026-12-13T19:44:00.000Z",
         "summary": "",
         "image": "",
         "points": 0,
         "readingMinutes": 0,
         "author": "",
-        "id": "c4b23e8549",
-        "feed": "Google News: Funding",
-        "funding": {
-          "currency": "USD",
-          "amount": 4500000,
-          "round": ""
-        },
-        "tags": [
-          "IA",
-          "Rodada"
-        ],
-        "score": 34,
-        "insight": ""
-      },
-      {
-        "title": "Wealthtech startup ZFunds raises Rs 50 crore to scale its AI tool, add insurance and launch PMS platform",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVXNGRkJubkFwbUNISkdoQ0c4aEhQTzNDSWIzX2cybndxdWFHMzl3enNCQndsVHo0bUZZUE5QSElDRTdnR3dZdHpmZFU2V3pKbnNvd3J1VUNxVUZwcWV1Nm5RRDhfSVNKMlJzdHRUdmE4czc3X2I5eFBLQ2g0SG1mUkRzdDdmSzNKaFJpUThLemlZQWM3Sy1JZTFXZ1FUY0hnN0JhSW9QWHV6TzRMWWJScXliY3ZnX3M0NXFJWkNkN3lWQlp0dDlZOFJsTlpvSmowVHR4b3VjZEZoSnI4UVpkY2htSzHSAeQBQVVfeXFMTlVzRkZCbm5BcG1DSEpHaENHOGhIUE8zQ0liM19nMm53cXVhRzM5d3pzQkJ3bFR6NG1GWVBOUEhJQ0U3Z0d3WXR6ZmRVNld6Sm5zb3dydVVDcVVGcHFldTZuUUQ4X0lTSjJSc3R0VHZhOHM3N19iOXhQS0NoNEhtZlJEc3Q3ZkszSmhSaVE4S3ppWUFjN0stSWUxV2dRVGNIZzdCYUlvUFh1ek80TFliUnF5YmN2Z19zNDVxSVpDZDd5VkJadHQ5WThSbE5ab0pqMFR0eG91Y2RGaEpyOFFaZGNobUsx?oc=5",
-        "source": "Indian Startup News",
-        "publisher": "Indian Startup News",
-        "section": "startup",
-        "publishedAt": "2026-12-12T06:29:20.000Z",
-        "summary": "",
-        "image": "",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "",
-        "id": "b48e7e34bb",
+        "id": "20e67da9b5",
         "feed": "Google News: Funding",
         "funding": null,
         "tags": [
-          "IA",
-          "Rodada"
+          "IA"
         ],
-        "score": 33.3,
+        "score": 28,
         "insight": ""
       }
     ],
@@ -500,51 +490,89 @@
         "tags": [
           "Rodada"
         ],
-        "score": 39.3,
+        "score": 33,
         "insight": ""
       },
       {
-        "title": "Rebels Ventures, de Rony Meisler, investe na Pixel AI para escalar os “funcionários de IA”",
-        "url": "https://neofeed.com.br/startups/rebels-ventures-de-rony-meisler-investe-na-pixel-ai-para-escalar-os-funcionarios-de-ia/",
-        "source": "Neofeed",
-        "publisher": "",
-        "section": "brasil",
-        "publishedAt": "2026-12-11T19:22:02.000Z",
-        "summary": "Depois do turbilhão provocado pelos modelos, assistentes e copilotos, os agentes vêm se consolidando como a próxima fronteira da inteligência artificial (IA). Atenta a esse movimento, a Rebels Ventures decidiu explorar a tese. Criada por Rony Meisler, Fernando Sigal, Jayme Nigri Moszkowicz e José…",
-        "image": "https://neofeed.com.br/wp-content/uploads/2026/12/funcionarios-de-IA-300x169.jpg",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Moacir Drska",
-        "id": "62341b82b2",
-        "feed": "Neofeed",
-        "funding": null,
-        "tags": [
-          "IA",
-          "Hardware"
-        ],
-        "score": 35.7,
-        "insight": ""
-      },
-      {
-        "title": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar",
-        "url": "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/",
+        "title": "5 apps para gerenciamento de rotina que você pode criar com o Muse",
+        "url": "https://canaltech.com.br/apps/criar-apps-para-gerenciar-rotina-com-o-muse/",
         "source": "Canaltech",
         "publisher": "",
         "section": "brasil",
-        "publishedAt": "2026-12-11T21:00:00.000Z",
-        "summary": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar Você já deve ter percebido como a inteligência artificial vem contribuindo para diversas áreas, e não é diferente na astronomia. Com o Claude, modelo de IA generativa da Anthropic, cientistas identificaram um…",
-        "image": "https://tl.ctcdn.com.br/mBkfYYuZbz4wwkwiBHxrlIl47rs=/1200x675/smart/filters:format(webp):quality(85)/29775db9-4492-4bdb-8689-9f442e3775af.jpg",
+        "publishedAt": "2026-12-13T13:30:00.000Z",
+        "summary": "5 apps para gerenciamento de rotina que você pode criar com o Muse O Muse, agente pessoal de inteligência artificial (IA) da Meta que chegou ao Brasil na quinta-feira (3), permite criar aplicativos personalizados sem conhecimentos de programação. Os Espaços, como são chamadas essas ferramentas,…",
+        "image": "https://tl.ctcdn.com.br/v5iSpDp6G5lodcS-PxEMAxbGn-0=/1200x675/smart/filters:format(webp):quality(85)/437ae541-f205-4309-b43c-207cb834ad18.png",
         "points": 0,
         "readingMinutes": 0,
-        "author": "Danielle Cassita",
-        "id": "f8d3f37b3e",
+        "author": "Marcelo Fischer",
+        "id": "7d5d0ed554",
         "feed": "Canaltech",
         "funding": null,
         "tags": [
           "IA",
-          "Energia"
+          "Big Tech"
         ],
-        "score": 34.3,
+        "score": 30,
+        "insight": ""
+      },
+      {
+        "title": "Setup inteligente? Chips com NPU já invadiram todos seus hardwares",
+        "url": "https://canaltech.com.br/hardware/setup-inteligente-chips-com-npu/",
+        "source": "Canaltech",
+        "publisher": "",
+        "section": "brasil",
+        "publishedAt": "2026-12-13T19:30:00.000Z",
+        "summary": "Setup inteligente? Chips com NPU já invadiram todos seus hardwares Durante muito tempo, falar em inteligência artificial no PC significava depender exclusivamente de placas de vídeo topo de linha ou de servidores na nuvem. Nos últimos anos, porém, uma terceira peça ganhou protagonismo silencioso…",
+        "image": "https://tl.ctcdn.com.br/Q3iodqDjSPV-fLCb-zHppl1KHns=/1200x675/smart/filters:format(webp):quality(85)/9074f545-6b7b-413c-9e20-3bec5f7fa646.jpg",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "Raphael Giannotti",
+        "id": "02b031b3eb",
+        "feed": "Canaltech",
+        "funding": null,
+        "tags": [
+          "IA",
+          "Chips"
+        ],
+        "score": 29,
+        "insight": ""
+      },
+      {
+        "title": "Os fundos que apostaram mais cedo nos unicórnios brasileiros",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXZwNk9CaXFjLXQ4WU85anFIUjFuNUpwNl9mbGRwT25QSjJ2alhtc0lBdDBVeFVQSXpJeTVncFBHaUQtMGFlXzFLeU15b3JHMHBuWHJ4Z1g0V2JISmozZlRvVFg2TzVKeV9FTnRQVUd3MXNJeTMzUWtnd00yNTdlenVvaXJiZi1zTXhSR0Fyb3NCZw?oc=5",
+        "source": "Exame",
+        "publisher": "Exame",
+        "section": "brasil",
+        "publishedAt": "2026-12-13T12:03:16.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "a43d59d767",
+        "feed": "Google News: Startups BR",
+        "funding": null,
+        "tags": [],
+        "score": 25.3,
+        "insight": ""
+      },
+      {
+        "title": "Dos R$ 400 mil aos R$ 12 milhões: a startup que faz da seca e da chuva um negócio no agro",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGxfcURpVlNzMkpSOHk2VW5pczRVM1JqS0tkV0xxeUZQbmYxWnlHSVJnTFVJN3h6WmVvTjE0R1pVaUFiNS1uNmlyRFlhdTFuQTVveTlVanVKTk1QWjJXTFpuSWgyWHB2ZW9LUng4cDJ2Vjc1aVpNQUFXaGJSaVZDa0U5UUlmY0ozZGNKRk5WMlFMclA0VjRfUWVwWXY4ZlFtRmFHSUxld0R6ZE1reFZF?oc=5",
+        "source": "Exame",
+        "publisher": "Exame",
+        "section": "brasil",
+        "publishedAt": "2026-12-13T10:02:55.000Z",
+        "summary": "",
+        "image": "",
+        "points": 0,
+        "readingMinutes": 0,
+        "author": "",
+        "id": "beb5548609",
+        "feed": "Google News: Startups BR",
+        "funding": null,
+        "tags": [],
+        "score": 24.7,
         "insight": ""
       },
       {
@@ -570,47 +598,7 @@
           "IA",
           "Rodada"
         ],
-        "score": 28.7,
-        "insight": ""
-      },
-      {
-        "title": "Como personalizar o ChatGPT para ter respostas melhores e sem enrolação",
-        "url": "https://canaltech.com.br/inteligencia-artificial/como-personalizar-chatgpt-ter-respostas-melhores/",
-        "source": "Canaltech",
-        "publisher": "",
-        "section": "brasil",
-        "publishedAt": "2026-12-12T20:00:08.000Z",
-        "summary": "Como personalizar o ChatGPT para ter respostas melhores e sem enrolação Não é necessário aceitar qualquer resposta fornecida pela inteligência artificial. O ChatGPT, por exemplo, conta com recursos de personalização para ajustar o comportamento da IA de acordo com as preferências de cada usuário. É…",
-        "image": "https://tl.ctcdn.com.br/MQLxUZjp6ylPSPJMwmKLobWZKQ4=/1200x675/smart/filters:format(webp):quality(85)/eff842d1-2d07-43d0-ad5f-2cc5ef98c683.jpeg",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Viviane França",
-        "id": "8e9c66bc2d",
-        "feed": "Canaltech",
-        "funding": null,
-        "tags": [
-          "IA"
-        ],
-        "score": 28,
-        "insight": ""
-      },
-      {
-        "title": "O conselho de Meligeni: “É preciso ter mais cuidado na fase boa do que na ruim” (e não é sobre tênis)",
-        "url": "https://neofeed.com.br/finde/o-conselho-de-meligeni-e-preciso-ter-muito-mais-cuidado-na-fase-boa-do-que-na-ruim-e-nao-e-sobre-tenis/",
-        "source": "Neofeed",
-        "publisher": "",
-        "section": "brasil",
-        "publishedAt": "2026-12-12T18:20:36.000Z",
-        "summary": "Os ex-tenista profissional Fernando Meligeni tem um teste para conhecer um dirigente esportivo. Com 100 palitinhos imaginários, ele pergunta como seria a divisão dos investimentos do gestor. A formação de novos atletas seria atendida, inclusive com torneios preparatórios? Os técnicos estão nessa…",
-        "image": "https://neofeed.com.br/wp-content/uploads/2026/12/fernando-meligeni-300x169.jpeg",
-        "points": 0,
-        "readingMinutes": 0,
-        "author": "Márcio Kroehn",
-        "id": "4ce8766ea7",
-        "feed": "Neofeed",
-        "funding": null,
-        "tags": [],
-        "score": 22.3,
+        "score": 20.7,
         "insight": ""
       }
     ],
@@ -634,7 +622,7 @@
           "Chips",
           "Big Tech"
         ],
-        "score": 41.8,
+        "score": 39.8,
         "insight": "Leitura de 1 min."
       },
       {
@@ -656,7 +644,7 @@
           "Big Tech",
           "Regulação"
         ],
-        "score": 41.3,
+        "score": 39.3,
         "insight": "Leitura de 1 min."
       },
       {
@@ -676,26 +664,26 @@
         "tags": [
           "IA"
         ],
-        "score": 32.2,
+        "score": 30.3,
         "insight": "Leitura de 42 min."
       },
       {
-        "title": "The first big social media ban isn't working",
-        "url": "https://www.platformer.news/australia-teen-social-media-ban-report/",
-        "source": "Platformer",
+        "title": "Ridicule is a Feature",
+        "url": "https://www.notboring.co/p/ridicule-is-a-feature",
+        "source": "Not Boring",
         "publisher": "",
         "section": "read",
-        "publishedAt": "2026-12-11T01:43:03.000Z",
-        "summary": "Australia's move to remove teens from platforms resulted in more of them using social media than before",
-        "image": "https://storage.ghost.io/c/a0/4c/a04c7225-d919-4d78-9b7c-a3fdd071349b/content/images/2026/12/shutterstock_2731447621.jpg",
+        "publishedAt": "2026-12-13T14:03:18.000Z",
+        "summary": "Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism",
+        "image": "https://substackcdn.com/image/fetch/$s_!33FG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33cfc85c-4c12-4ba5-9106-6ff7f9a0f588_1774x887.png",
         "points": 0,
-        "readingMinutes": 9,
-        "author": "Casey Newton",
-        "id": "3c07b3b6e4",
-        "feed": "Platformer",
+        "readingMinutes": 3,
+        "author": "Packy McCormick",
+        "id": "4c214223d9",
+        "feed": "Not Boring",
         "tags": [],
-        "score": 19,
-        "insight": "Leitura de 9 min."
+        "score": 21,
+        "insight": "Leitura de 3 min."
       },
       {
         "title": "Advice for new people in ML",
@@ -712,7 +700,7 @@
         "id": "b35b31c9f2",
         "feed": "Interconnects",
         "tags": [],
-        "score": 19,
+        "score": 17.1,
         "insight": "Leitura de 10 min."
       }
     ],
@@ -725,7 +713,7 @@
         "publishedAt": "2026-12-11T00:00:00.000Z",
         "summary": "A benchmark of 47 realistic tasks evaluates coding agents on building and optimizing search engines, revealing limitations in task adaptation, quality-latency trade-offs, validation feedback use, and generalization to unseen queries.",
         "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16984.png",
-        "upvotes": 31,
+        "upvotes": 33,
         "github": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
         "authors": [
           "Jianlyu Chen",
@@ -737,7 +725,7 @@
         "feed": "Hugging Face Papers",
         "tags": [],
         "score": 56,
-        "insight": "Em alta na comunidade, com 31 upvotes no Hugging Face."
+        "insight": "Em alta na comunidade, com 33 upvotes no Hugging Face."
       },
       {
         "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
@@ -747,7 +735,7 @@
         "publishedAt": "2026-12-11T00:00:00.000Z",
         "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action…",
         "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
-        "upvotes": 52,
+        "upvotes": 97,
         "github": "",
         "authors": [
           "Ruiyang Si",
@@ -759,7 +747,7 @@
         "feed": "Hugging Face Papers",
         "tags": [],
         "score": 56,
-        "insight": "Em alta na comunidade, com 52 upvotes no Hugging Face."
+        "insight": "Em alta na comunidade, com 97 upvotes no Hugging Face."
       },
       {
         "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
@@ -769,7 +757,7 @@
         "publishedAt": "2026-12-11T00:00:00.000Z",
         "summary": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control,…",
         "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14377.png",
-        "upvotes": 31,
+        "upvotes": 34,
         "github": "https://github.com/kaname-madoka18/MobileRUA",
         "authors": [
           "Zetian Song",
@@ -781,7 +769,7 @@
         "feed": "Hugging Face Papers",
         "tags": [],
         "score": 56,
-        "insight": "Em alta na comunidade, com 31 upvotes no Hugging Face."
+        "insight": "Em alta na comunidade, com 34 upvotes no Hugging Face."
       },
       {
         "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
@@ -791,7 +779,7 @@
         "publishedAt": "2026-12-11T00:00:00.000Z",
         "summary": "A low-data conversion method turns pretrained autoregressive language models into blockwise continuous-state generators through joint endpoint reconstruction and interior denoising, improving benchmark scores while reducing training needs.",
         "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16310.png",
-        "upvotes": 21,
+        "upvotes": 23,
         "github": "https://github.com/xyangzhou/SC-dLLM",
         "authors": [
           "Xinyang Zhou",
@@ -802,8 +790,30 @@
         "id": "c36d9e96d0",
         "feed": "Hugging Face Papers",
         "tags": [],
-        "score": 53.8,
-        "insight": "Em alta na comunidade, com 21 upvotes no Hugging Face."
+        "score": 54.5,
+        "insight": "Em alta na comunidade, com 23 upvotes no Hugging Face."
+      },
+      {
+        "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+        "url": "https://huggingface.co/papers/2612.16893",
+        "source": "Hugging Face Papers",
+        "section": "paper",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "summary": "A benchmark and training-free agent are developed to systematically evaluate and improve complex instruction-guided image editing, exposing limitations in existing models and achieving stronger instruction following and non-target consistency.",
+        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16893.png",
+        "upvotes": 12,
+        "github": "https://github.com/VisionXLab/C3-Edit",
+        "authors": [
+          "Peiyuan Zhang",
+          "Qiuwei Ren",
+          "Xueying Li"
+        ],
+        "organization": "SJTU VisionXLab",
+        "id": "c5db580588",
+        "feed": "Hugging Face Papers",
+        "tags": [],
+        "score": 48.2,
+        "insight": "Novo benchmark ou dataset, um sinal técnico que pode virar produto."
       },
       {
         "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
@@ -813,7 +823,7 @@
         "publishedAt": "2026-12-11T00:00:00.000Z",
         "summary": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success.",
         "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16918.png",
-        "upvotes": 36,
+        "upvotes": 38,
         "github": "https://github.com/Weiyu0726/MiDiVLA",
         "authors": [
           "Weiyu Zhao",
@@ -825,29 +835,7 @@
         "feed": "Hugging Face Papers",
         "tags": [],
         "score": 48,
-        "insight": "Em alta na comunidade, com 36 upvotes no Hugging Face."
-      },
-      {
-        "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
-        "url": "https://huggingface.co/papers/2612.16893",
-        "source": "Hugging Face Papers",
-        "section": "paper",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "summary": "A benchmark and training-free agent are developed to systematically evaluate and improve complex instruction-guided image editing, exposing limitations in existing models and achieving stronger instruction following and non-target consistency.",
-        "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16893.png",
-        "upvotes": 11,
-        "github": "https://github.com/VisionXLab/C3-Edit",
-        "authors": [
-          "Peiyuan Zhang",
-          "Qiuwei Ren",
-          "Xueying Li"
-        ],
-        "organization": "SJTU VisionXLab",
-        "id": "c5db580588",
-        "feed": "Hugging Face Papers",
-        "tags": [],
-        "score": 47.5,
-        "insight": "Novo benchmark ou dataset, um sinal técnico que pode virar produto."
+        "insight": "Em alta na comunidade, com 38 upvotes no Hugging Face."
       }
     ],
     "repos": [
@@ -858,14 +846,14 @@
         "section": "repo",
         "publishedAt": "2026-12-09T12:52:57.000Z",
         "summary": "Open an app. You're in iOS.",
-        "stars": 10205,
+        "stars": 11638,
         "language": "C++",
         "image": "https://avatars.githubusercontent.com/u/4233744?v=4",
         "id": "c90ae25b73",
         "feed": "GitHub",
         "tags": [],
-        "score": 13.3,
-        "insight": "10.205 estrelas em poucos dias, escrito em C++."
+        "score": 13.5,
+        "insight": "11.638 estrelas em poucos dias, escrito em C++."
       },
       {
         "title": "51bodila/all-uncensored-ai",
@@ -874,14 +862,14 @@
         "section": "repo",
         "publishedAt": "2026-12-10T16:25:28.000Z",
         "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-        "stars": 5821,
+        "stars": 6293,
         "language": "Python",
         "image": "https://avatars.githubusercontent.com/u/360441996?v=4",
         "id": "34d40a7d42",
         "feed": "GitHub",
         "tags": [],
-        "score": 12.5,
-        "insight": "5.821 estrelas em poucos dias, escrito em Python."
+        "score": 12.6,
+        "insight": "6.293 estrelas em poucos dias, escrito em Python."
       },
       {
         "title": "RitOnchain/awesome-claude-trading",
@@ -890,14 +878,14 @@
         "section": "repo",
         "publishedAt": "2026-12-08T10:52:45.000Z",
         "summary": "Curated list of awesome Claude trading resources.",
-        "stars": 4445,
+        "stars": 4520,
         "language": "Python",
         "image": "https://avatars.githubusercontent.com/u/184302462?v=4",
         "id": "b82687fcf3",
         "feed": "GitHub",
         "tags": [],
         "score": 12.1,
-        "insight": "4.445 estrelas em poucos dias, escrito em Python."
+        "insight": "4.520 estrelas em poucos dias, escrito em Python."
       },
       {
         "title": "51bodila/quant-trading-math",
@@ -906,30 +894,14 @@
         "section": "repo",
         "publishedAt": "2026-12-09T22:03:13.000Z",
         "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-        "stars": 3669,
+        "stars": 3783,
         "language": "Python",
         "image": "https://avatars.githubusercontent.com/u/360441996?v=4",
         "id": "6ac84088c5",
         "feed": "GitHub",
         "tags": [],
-        "score": 11.8,
-        "insight": "3.669 estrelas em poucos dias, escrito em Python."
-      },
-      {
-        "title": "Misakago/langcore-live2d-studio",
-        "url": "https://github.com/Misakago/langcore-live2d-studio",
-        "source": "GitHub",
-        "section": "repo",
-        "publishedAt": "2026-12-09T12:17:22.000Z",
-        "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-        "stars": 2915,
-        "language": "TypeScript",
-        "image": "https://avatars.githubusercontent.com/u/114428061?v=4",
-        "id": "40826bd3b1",
-        "feed": "GitHub",
-        "tags": [],
-        "score": 11.5,
-        "insight": "2.915 estrelas em poucos dias, escrito em TypeScript."
+        "score": 11.9,
+        "insight": "3.783 estrelas em poucos dias, escrito em Python."
       },
       {
         "title": "anshpay/simbox",
@@ -938,18 +910,178 @@
         "section": "repo",
         "publishedAt": "2026-12-08T11:49:20.000Z",
         "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-        "stars": 2880,
+        "stars": 3144,
         "language": "Python",
         "image": "https://avatars.githubusercontent.com/u/180309482?v=4",
         "id": "93c9f84321",
         "feed": "GitHub",
         "tags": [],
-        "score": 11.5,
-        "insight": "2.880 estrelas em poucos dias, escrito em Python."
+        "score": 11.6,
+        "insight": "3.144 estrelas em poucos dias, escrito em Python."
+      },
+      {
+        "title": "Misakago/langcore-live2d-studio",
+        "url": "https://github.com/Misakago/langcore-live2d-studio",
+        "source": "GitHub",
+        "section": "repo",
+        "publishedAt": "2026-12-09T12:17:22.000Z",
+        "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+        "stars": 3100,
+        "language": "TypeScript",
+        "image": "https://avatars.githubusercontent.com/u/114428061?v=4",
+        "id": "40826bd3b1",
+        "feed": "GitHub",
+        "tags": [],
+        "score": 11.6,
+        "insight": "3.100 estrelas em poucos dias, escrito em TypeScript."
       }
     ]
   },
   "items": [
+    {
+      "title": "C4ADS, a DC nonprofit that aided NYT's Megaspeed reporting, calls the story \"the tip of the iceberg\" and flags Foxconn-linked chip transshipment intermediaries",
+      "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+      "source": "TechCrunch",
+      "publisher": "TechCrunch",
+      "section": "news",
+      "publishedAt": "2026-12-13T20:26:04.000Z",
+      "summary": "When Nvidia CEO Jensen Huang answered questions from House and Senate lawmakers earlier this month about Megaspeed …",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "a53e858f3d",
+      "feed": "Techmeme",
+      "tags": [
+        "Chips"
+      ],
+      "score": 45.3,
+      "insight": ""
+    },
+    {
+      "title": "OpenAI releases twelve manuscripts claiming solutions to long-standing math problems, including the abc and Schanuel conjectures, some with Lean-verified proofs",
+      "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
+      "source": "Business Insider",
+      "publisher": "Business Insider",
+      "section": "news",
+      "publishedAt": "2026-12-13T22:56:06.000Z",
+      "summary": "OpenAI released solutions to about a dozen long-standing math problems on Saturday, adding to a growing list of important math riddles the AI colossus says it has cracked.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "2e4e90f6b6",
+      "feed": "Techmeme",
+      "tags": [
+        "IA"
+      ],
+      "score": 45,
+      "insight": ""
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "source": "TechCrunch",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-13T19:33:17.000Z",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Anthony Ha",
+      "id": "602f3ea3b0",
+      "feed": "TechCrunch",
+      "tags": [
+        "IA"
+      ],
+      "score": 45,
+      "insight": ""
+    },
+    {
+      "title": "A Nasdaq index of cybersecurity stocks is up 50% YTD as AI threat fears mount; PANW, CRWD, and FTNT rank among the S&P 500's top 10 gainers, each up over 100%",
+      "url": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7",
+      "source": "Financial Times",
+      "publisher": "Financial Times",
+      "section": "news",
+      "publishedAt": "2026-12-13T09:35:05.000Z",
+      "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "06ad36def9",
+      "feed": "Techmeme",
+      "tags": [
+        "IA",
+        "Segurança"
+      ],
+      "score": 44.7,
+      "insight": ""
+    },
+    {
+      "title": "A look at Apple's 2027 roadmap: a record number of new products, Siri AI expansion, major Watch and watchOS redesigns, multitasking rethink for iOS 28, more",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzE3NDA3MCwiZXhwIjoxNzk3Nzc4ODcwLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiJDNEVEQ0FFMUZBMDU0MEJFQTI0QTlGMjExQzFFOTA4MCJ9.I9rFaDkN6VyzfxFoJhqks1PNSbTncHz6egfGdYy3I1k",
+      "source": "Bloomberg",
+      "publisher": "Bloomberg",
+      "section": "news",
+      "publishedAt": "2026-12-13T16:20:01.000Z",
+      "summary": "Also: The company is working on a multitasking rethink for iOS 28. … Apple is planning its biggest-ever new product cycle next year, timed to the iPhone's 20th anniversary.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "d9790f605b",
+      "feed": "Techmeme",
+      "tags": [
+        "IA",
+        "Big Tech",
+        "Hardware"
+      ],
+      "score": 43.7,
+      "insight": ""
+    },
+    {
+      "title": "Xi Jinping and other Chinese leaders warn of AI bubble risks, from a US bust hitting China's exports to local government-backed data centers sitting idle",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "source": "Bloomberg",
+      "publisher": "Bloomberg",
+      "section": "news",
+      "publishedAt": "2026-12-13T18:56:00.000Z",
+      "summary": "Through market selloffs, scandals and voter backlash toward data centers, Donald Trump's faith in AI hasn't wavered.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "763701e12e",
+      "feed": "Techmeme",
+      "tags": [
+        "IA"
+      ],
+      "score": 40.7,
+      "insight": ""
+    },
+    {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News",
+      "publisher": "",
+      "section": "news",
+      "publishedAt": "2026-12-12T21:18:38.000Z",
+      "summary": "435 pontos e discussão ativa no Hacker News.",
+      "image": "",
+      "points": 435,
+      "readingMinutes": 0,
+      "author": "xnx",
+      "id": "4211699434",
+      "feed": "Hacker News",
+      "tags": [
+        "IA",
+        "Segurança"
+      ],
+      "score": 38.7,
+      "insight": ""
+    },
     {
       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
@@ -967,410 +1099,264 @@
       "tags": [
         "IA"
       ],
-      "score": 46.3,
+      "score": 38.3,
       "insight": ""
     },
     {
-      "title": "Some US farmers see AI tools and robots as a way out of a debt-fueled crisis; agriculture software company Bushel says only 14% of farmers use AI in their work",
-      "url": "https://www.nytimes.com/2026/12/08/technology/ai-farming.html?unlocked_article_code=1.XVE.yaI1.wJgh3bL3Ttuf&smid=url-share",
-      "source": "New York Times",
-      "publisher": "New York Times",
+      "title": "An Azure Storage failure takes down 12+ Azure services globally; Microsoft says a recent change may be to blame, with \"no evidence of a cybersecurity event\"",
+      "url": "https://www.theregister.com/off-prem/2026/12/13/microsoft-has-broken-its-own-cloud-again-this-time-azure-storage-and-a-dozen-downstream-services/5316267",
+      "source": "The Register",
+      "publisher": "The Register",
       "section": "news",
-      "publishedAt": "2026-12-12T17:05:01.000Z",
-      "summary": "As the agriculture world muddles through a debt-fueled crisis, some farmers now see agents, robots and other A.I. tools as potential ways to get them out of it.",
+      "publishedAt": "2026-12-14T01:07:46.000Z",
+      "summary": "Microsoft's Azure storage service is in trouble and causing widespread failures for some users.",
       "image": "",
       "points": 0,
       "readingMinutes": 0,
       "author": "",
-      "id": "2a96cc6a28",
+      "id": "b44a9bacc2",
       "feed": "Techmeme",
       "tags": [
-        "IA"
-      ],
-      "score": 42,
-      "insight": ""
-    },
-    {
-      "title": "Character.AI has collected data on 190M users since 2021, and 100M+ of them may be under 18, according to a bankruptcy court-appointed privacy watchdog",
-      "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
-      "source": "Reuters",
-      "publisher": "Reuters",
-      "section": "news",
-      "publishedAt": "2026-12-12T19:00:01.000Z",
-      "summary": "Bankrupt Character.AI may have collected data from more than 100 million users under the age of 18, but uncertainty about the ages …",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "b25f0f57fc",
-      "feed": "Techmeme",
-      "tags": [
-        "IA",
-        "Regulação"
-      ],
-      "score": 41.7,
-      "insight": ""
-    },
-    {
-      "title": "A look at the elderly companion robot market, projected to 3x in size to $16.7B by 2034, and popular sellers like Groove X's Lovot, Sharp's Poketomo, and more",
-      "url": "https://www.bloomberg.com/news/features/2026-12-11/japan-s-elderly-are-turning-to-robot-companions-for-love-and-comfort?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk5MzM5MywiZXhwIjoxNzk3NTk4MTkzLCJhcnRpY2xlSWQiOiJUUFVXNFRLSVVQU08wMCIsImJjb25uZWN0SWQiOiJEMzU0MUJFQjhBQUY0QkUwQkFBOUQzNkI3QjlCRjI4OCJ9.6wEfi0tVaWzEyNe8_8oH2U3NZB7S9efMvISKmth_D1s",
-      "source": "Bloomberg",
-      "publisher": "Bloomberg",
-      "section": "news",
-      "publishedAt": "2026-12-12T20:26:06.000Z",
-      "summary": "Facing old age alone, people are dressing, cuddling and caring for robots &mdash; offering a glimpse of how humans might increasingly live and love alongside machines.",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "abf3874fe6",
-      "feed": "Techmeme",
-      "tags": [],
-      "score": 40,
-      "insight": ""
-    },
-    {
-      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
-      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
-      "source": "MIT Technology Review",
-      "publisher": "",
-      "section": "news",
-      "publishedAt": "2026-12-11T13:10:00.000Z",
-      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to help people…",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Thomas Macaulay",
-      "id": "31c74951dd",
-      "feed": "MIT Technology Review",
-      "tags": [
-        "IA",
-        "Chips"
-      ],
-      "score": 40,
-      "insight": ""
-    },
-    {
-      "title": "Researchers derailed AI cyberattacks with video games",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "source": "The Verge",
-      "publisher": "",
-      "section": "news",
-      "publishedAt": "2026-12-12T19:13:02.000Z",
-      "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security assessment of a vulnerable AWS environment. But the researchers left roadblocks in…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Terrence O’Brien",
-      "id": "1221b6ac42",
-      "feed": "The Verge",
-      "tags": [
-        "IA",
-        "Segurança"
+        "Segurança",
+        "Big Tech"
       ],
       "score": 37.7,
       "insight": ""
     },
     {
-      "title": "Q&A with Anthropic Chief Scientist Jared Kaplan on the company's focus on biomedical research, choosing which scientific problems to work on, and more",
-      "url": "https://www.nature.com/articles/d41586-026-04061-4",
-      "source": "Nature",
-      "publisher": "Nature",
-      "section": "news",
-      "publishedAt": "2026-12-12T12:50:01.000Z",
-      "summary": "- Nisha Gaind &mdash; Search author on: &mdash; PubMed Google Scholar &mdash; Davide Castelvecchi &mdash; Search author on: &mdash; PubMed Google Scholar",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "bcb54bbbb1",
-      "feed": "Techmeme",
-      "tags": [
-        "IA",
-        "Big Tech"
-      ],
-      "score": 35.7,
-      "insight": ""
-    },
-    {
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
       "source": "Hacker News",
       "publisher": "",
       "section": "news",
-      "publishedAt": "2026-12-12T18:11:14.000Z",
-      "summary": "488 pontos e discussão ativa no Hacker News.",
+      "publishedAt": "2026-12-13T19:06:06.000Z",
+      "summary": "355 pontos e discussão ativa no Hacker News.",
       "image": "",
-      "points": 488,
+      "points": 355,
       "readingMinutes": 0,
-      "author": "asdfologist",
-      "id": "672f85fba0",
+      "author": "theanonymousone",
+      "id": "d80592ee5e",
       "feed": "Hacker News",
       "tags": [
+        "IA",
         "Segurança"
       ],
-      "score": 34.3,
+      "score": 36.9,
       "insight": ""
     },
     {
-      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "source": "MIT Technology Review",
-      "publisher": "",
+      "title": "Researchers: planting \"game lures\" like Tetris in an AWS environment slowed malicious AI agents, reducing achieved attack objectives by 21% across seven models",
+      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "publisher": "BleepingComputer",
       "section": "news",
-      "publishedAt": "2026-12-11T10:00:00.000Z",
-      "summary": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI…",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Jessica Hamzelou",
-      "id": "2c1b12bc3e",
-      "feed": "MIT Technology Review",
-      "tags": [
-        "IA"
-      ],
-      "score": 33,
-      "insight": ""
-    },
-    {
-      "title": "OpenAI’s new water and power numbers are missing the big picture",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "source": "The Verge",
-      "publisher": "",
-      "section": "news",
-      "publishedAt": "2026-12-12T17:24:57.000Z",
-      "summary": "OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI revealed that a single ChatGPT query uses a median 0.33 watt-hours of energy - or…",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Justine Calma",
-      "id": "be3cd8a122",
-      "feed": "The Verge",
-      "tags": [
-        "IA"
-      ],
-      "score": 33,
-      "insight": ""
-    },
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "source": "TechCrunch",
-      "publisher": "",
-      "section": "news",
-      "publishedAt": "2026-12-11T07:41:20.000Z",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Ivan Mehta",
-      "id": "63f70c8cec",
-      "feed": "TechCrunch",
-      "tags": [
-        "IA",
-        "Big Tech"
-      ],
-      "score": 33,
-      "insight": ""
-    },
-    {
-      "title": "Zoomlogi, which develops AI agents for managing biopharma logistics, raised a $23M Series A led by Flare Capital Partners and a $5M seed led by General Catalyst",
-      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/10/zoomlogi-series-a-28m",
-      "source": "Axios",
-      "publisher": "Axios",
-      "section": "startup",
-      "publishedAt": "2026-12-12T17:56:08.000Z",
-      "summary": "Zoomlogi raised $28 million in seed and Series A funding to scale its AI-powered biopharma logistics platform …",
+      "publishedAt": "2026-12-13T15:35:01.000Z",
+      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games …",
       "image": "",
       "points": 0,
       "readingMinutes": 0,
       "author": "",
-      "id": "d0277daa5c",
+      "id": "eb2a7f886e",
+      "feed": "Techmeme",
+      "tags": [
+        "IA",
+        "Segurança"
+      ],
+      "score": 36.7,
+      "insight": ""
+    },
+    {
+      "title": "Sources: Samsung is considering a ~$226M investment in South Korean AI chip startup Rebellions via its US subsidiary, expected to lift its valuation to ~$3.8B",
+      "url": "https://en.yna.co.kr/view/AEN20261213001800320",
+      "source": "Yonhap News Agency",
+      "publisher": "Yonhap News Agency",
+      "section": "startup",
+      "publishedAt": "2026-12-13T21:50:02.000Z",
+      "summary": "Samsung Electronics Co. is considering an equity investment of around 300 billion won (US$225.9 million) in Rebellions Inc. …",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "3891db7fb4",
+      "feed": "Techmeme",
+      "funding": null,
+      "tags": [
+        "IA",
+        "Chips",
+        "Rodada"
+      ],
+      "score": 57.7,
+      "insight": ""
+    },
+    {
+      "title": "China-based Kairos Materials, which develops AI tools that combine with lab experiments and engineering for materials discovery, raised a ~$100M pre-Series A",
+      "url": "https://technode.com/2026/12/08/ai-materials-startup-kairos-materials-raises-nearly-100-million-in-pre-a-funding/",
+      "source": "TechNode",
+      "publisher": "TechNode",
+      "section": "startup",
+      "publishedAt": "2026-12-13T06:55:02.000Z",
+      "summary": "Kairos Materials has raised nearly $100 million in a Pre-A round led by the Beijing Artificial Intelligence Fund and Beijing New Materials Industry Fund.",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "15f0a1c51a",
       "feed": "Techmeme",
       "funding": {
         "currency": "USD",
-        "amount": 23000000,
+        "amount": 100000000,
         "round": "Series A"
       },
       "tags": [
         "IA",
         "Rodada"
       ],
-      "score": 51.7,
+      "score": 47.7,
       "insight": ""
     },
     {
-      "title": "Radiology AI Startup New Lantern Raises $55M Series B Led by Bessemer",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjMHNoSl96aXA3MnJCb0JkZ3VtN2M2R05rd3ZMbU1nNnl0NXVMeDVhTEF3OTd6Q3N5WWVjaTJjVlBzV1J3bEJjYnZwdmpNd0pOUDVF?oc=5",
+      "title": "Ground Autonomy Startup Overland AI Raises $360M Series B at $1.5B Valuation",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5hMXFKUFp5dUFldUZxSnNrVUdOR2NDT3RlRklOMHFOa056ckdYOUxRR0JxR0pMX3cza0NIbEFxRDJ6Y3Zpcm56X0dOcmI3bUp6REk4?oc=5",
       "source": "Wowtale",
       "publisher": "Wowtale",
       "section": "startup",
-      "publishedAt": "2026-12-13T02:15:50.000Z",
+      "publishedAt": "2026-12-13T02:29:06.000Z",
       "summary": "",
       "image": "",
       "points": 0,
       "readingMinutes": 0,
       "author": "",
-      "id": "1b214cf0d6",
+      "id": "5060ee1670",
       "feed": "Google News: Funding",
       "funding": {
         "currency": "USD",
-        "amount": 55000000,
+        "amount": 360000000,
         "round": "Series B"
       },
       "tags": [
         "IA",
         "Rodada"
       ],
-      "score": 45.7,
+      "score": 43.9,
       "insight": ""
     },
     {
-      "title": "Brain mapping startup Kaon, which aims to develop AI models that decode human brain activity, raised $265M led by Andreessen Horowitz and UC Investments",
-      "url": "https://www.axios.com/pro/health-tech-deals/2026/12/09/kaon-debut-265m-brain-mapping",
-      "source": "Axios",
-      "publisher": "Axios",
+      "title": "India’s AI startups attract $2.7b as funding jumps fivefold in 9M 2026",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1JZEVaWTNkc2N6UFNBeEZrSGxvT3J3SjRhZHNtN2lNcEF1N2tjZmtpeEN4THZFaE5vR3pZakNwd2p3OWtaVmRKMnlzOHdvTXVzVTZJdG9SbHJGd3NKMnN3VW1oel9xY2ZqcUFXRTZ1ZHNwNHRiSEdNdzBNYw?oc=5",
+      "source": "DealStreetAsia",
+      "publisher": "DealStreetAsia",
       "section": "startup",
-      "publishedAt": "2026-12-12T14:55:47.000Z",
-      "summary": "Brain tech startup Kaon launched Wednesday with $265 million to develop AI models that decode human brain activity.",
+      "publishedAt": "2026-12-14T00:02:46.000Z",
+      "summary": "",
       "image": "",
       "points": 0,
       "readingMinutes": 0,
       "author": "",
-      "id": "a78f38fb6e",
-      "feed": "Techmeme",
+      "id": "b217d3cb5d",
+      "feed": "Google News: Funding",
       "funding": {
         "currency": "USD",
-        "amount": 265000000,
+        "amount": 2700000000,
         "round": ""
       },
       "tags": [
         "IA",
         "Rodada"
       ],
-      "score": 44.8,
+      "score": 39.8,
       "insight": ""
     },
     {
-      "title": "Chainalysis acquires Israel-based, a16z-backed Gen Labs, a blockchain infrastructure startup focused on AI agent payments, sources say for ~$100M in stock",
-      "url": "https://www.calcalistech.com/ctechnews/article/rjul11eegxx",
+      "title": "Rapido eyes IPO in FY28; Startup funding stays flat",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNR0NVU2N4Nmd2VXpzMVdpRTR2Vl9vQ25WMW5mdnloY2daN2JYNk1oaVBDVDFZZHRKYzdNaW9lR2RDZkJFcFhYQ0VGRWhGOGw4NDlCWEZnZ2N2RTdFQmlBSWNFWUNDb1hGekx4a1h2R1ZuaVRWUnc4eGZfX2xnMjd3V1hQRXZLTS1WNXhKOWxfVWhYZzJoNEk2S3hyUmJYM0xpclZqYU5KVjZtckZLVFNVWUpHVDA3QXBuQ1hseVRXZ3Bib0YwMmg3RHB2ZzlKSk1ZM01KVdIB2gFBVV95cUxPdy1zbnhKNW1RTi1SMkhTUmRzZWhXOWxFZDVUNllqVDJOWEdUS2ktSmNERGp5THM4anU0QTdPeklTYWFVd1Y3NHV5a1hxYWFtRXFfYXFKdkMtSEt3WERiYUdpUkRDMkRMWUZEX2lhUE1zMHNpMmFqa3N4Y0Q1enhGRmZoYThGM0M1b2w2SDBYWUFBb2FwdnY4SE9feEpJaHhZakpIUGt1R3h0R2dsdkZDUmxuNTJHc2lwSERkeXREcUlKdmc2ZnRoQXBDcnhUTHdhcHVCbFM3Qng0UQ?oc=5",
+      "source": "The Economic Times",
+      "publisher": "The Economic Times",
+      "section": "startup",
+      "publishedAt": "2026-12-14T02:07:00.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "f662a8e873",
+      "feed": "Google News: Funding",
+      "funding": null,
+      "tags": [
+        "Rodada"
+      ],
+      "score": 35,
+      "insight": ""
+    },
+    {
+      "title": "Jet engine startup Nabhdrishti raises $8.33M to scale production",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1FGQVcxSVBKR3ZWLWppSzVfck9MTWUtT1pqdk5iLV9RRHZsUXNmYmpUNE90Y0tTd1hvRW5Bb2RoS056aDFZcXdTUXp0d2xTVS16c2FUa2NHTHE5a2VNM3BpX19CM1R5R1BRTk1SNGVONTkxTS04d1hZd24zWlBUTFVueFJpYlRFS0k0ZXFDNXczazIxRlVsUzZjUk05QQ?oc=5",
+      "source": "Dealroom",
+      "publisher": "Dealroom",
+      "section": "startup",
+      "publishedAt": "2026-12-14T00:55:03.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "c53759ccee",
+      "feed": "Google News: Funding",
+      "funding": {
+        "currency": "USD",
+        "amount": 8330000,
+        "round": ""
+      },
+      "tags": [
+        "Rodada"
+      ],
+      "score": 32.6,
+      "insight": ""
+    },
+    {
+      "title": "LatentWorlds Raises $31M Seed to Build Data Infrastructure for Physical AI",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBldjd6ZVNIVGgwUXdFRWh0SUgtYk04bnlWMWhyZjQtREhRSlhJbjBvLUV0QVlSN25aRExEN291ekJKSjdRVmtoQS1PNjhaeWx1VGxR?oc=5",
+      "source": "Wowtale",
+      "publisher": "Wowtale",
+      "section": "startup",
+      "publishedAt": "2026-12-13T11:43:02.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "465c365d04",
+      "feed": "Google News: Funding",
+      "funding": {
+        "currency": "USD",
+        "amount": 31000000,
+        "round": "Seed"
+      },
+      "tags": [
+        "IA",
+        "Rodada"
+      ],
+      "score": 28.8,
+      "insight": ""
+    },
+    {
+      "title": "Israeli AI startup Wonderful grows ARR from $1 million to $125 million in just 15 months",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xV3B6YWdZNFBKbThUTUFNMHVPcy16MC0zcjliUmZCWXdqLW1KSldNREE0SkRIcHBNaFliM2llT202MXMzQ2RqZnQydS00a3ZwMkxnX1NaZGRxY0c3VDNBNlBpVkt6bzQ?oc=5",
       "source": "CTech",
       "publisher": "CTech",
       "section": "startup",
-      "publishedAt": "2026-12-12T07:15:01.000Z",
-      "summary": "Gen Labs had raised $34 million from investors including a16z crypto before being acquired. Its three founders will join Chainalysis's …",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "6b0e330630",
-      "feed": "Techmeme",
-      "funding": {
-        "currency": "USD",
-        "amount": 100000000,
-        "round": ""
-      },
-      "tags": [
-        "IA",
-        "Rodada",
-        "M&A"
-      ],
-      "score": 40.7,
-      "insight": ""
-    },
-    {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "source": "TechCrunch",
-      "publisher": "",
-      "section": "startup",
-      "publishedAt": "2026-12-12T20:50:56.000Z",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Anthony Ha",
-      "id": "1092c7a737",
-      "feed": "TechCrunch",
-      "funding": null,
-      "tags": [
-        "Big Tech"
-      ],
-      "score": 35.3,
-      "insight": ""
-    },
-    {
-      "title": "The Week’s 10 Biggest Funding Rounds: AI, Space And Defense Tech Lead The Lineup",
-      "url": "https://news.crunchbase.com/venture/biggest-funding-rounds-ai-space-defense-blue-origin-amca/",
-      "source": "Crunchbase News",
-      "publisher": "",
-      "section": "startup",
-      "publishedAt": "2026-12-11T18:58:13.000Z",
-      "summary": "Startup investors were in high-spending holiday spirits this week, backing an above-average number of rounds in the multiple hundreds of millions, as well as a $10 billion financing for Jeff Bezos’ space venture Blue Origin.",
-      "image": "https://news.crunchbase.com/wp-content/uploads/Top_10_.jpeg",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Joanna Glasner",
-      "id": "c91c7f5fb7",
-      "feed": "Crunchbase News",
-      "funding": {
-        "currency": "USD",
-        "amount": 10000000000,
-        "round": ""
-      },
-      "tags": [
-        "IA",
-        "Rodada"
-      ],
-      "score": 34.7,
-      "insight": ""
-    },
-    {
-      "title": "Mumbai brothers-founded AgentPhone raises $4.5 million to give AI agents their own phone numbers",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVzlqbnEwVTVHZ2JrbnBQVXRZYlhUMGEtSW9nWlgwYVZKd1FoT3lCbG9yb0M0dzhXUjBHNDd2UWl5VDhXamFPVGlLTXIyZXhXcXJ0bFdmc3hySDA5N0U0V1RRemtfUnhTdTczeXNCVWlHREVtZlMxYTI2eVBycnZ0Z1UyZWdHY2xhcjJrQlpySVZCclpscFZuVHF6aTBXNzVYMVhzcGVDWUo2QkJDZkhIc2lkY0NNWlNwYnVPa1VUMDJJQWlhaXlDaGhaLTV2Y25zYTUzV0NQU1HSAdgBQVVfeXFMT1c5am5xMFU1R2dia25wUFV0WWJYVDBhLUlvZ1pYMGFWSndRaE95Qmxvcm9DNHc4V1IwRzQ3dlFpeVQ4V2phT1RpS01yMmV4V3FydGxXZnN4ckgwOTdFNFdUUXprX1J4U3U3M3lzQlVpR0RFbWZTMWEyNnlQcnJ2dGdVMmVnR2NsYXIya0JacklWQnJabHBWblRxemkwVzc1WDFYc3BlQ1lKNkJCQ2ZISHNpZGNDTVpTcGJ1T2tVVDAySUFpYWl5Q2hoWi01dmNuc2E1M1dDUFNR?oc=5",
-      "source": "Indian Startup News",
-      "publisher": "Indian Startup News",
-      "section": "startup",
-      "publishedAt": "2026-12-12T12:06:46.000Z",
+      "publishedAt": "2026-12-13T19:44:00.000Z",
       "summary": "",
       "image": "",
       "points": 0,
       "readingMinutes": 0,
       "author": "",
-      "id": "c4b23e8549",
-      "feed": "Google News: Funding",
-      "funding": {
-        "currency": "USD",
-        "amount": 4500000,
-        "round": ""
-      },
-      "tags": [
-        "IA",
-        "Rodada"
-      ],
-      "score": 34,
-      "insight": ""
-    },
-    {
-      "title": "Wealthtech startup ZFunds raises Rs 50 crore to scale its AI tool, add insurance and launch PMS platform",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVXNGRkJubkFwbUNISkdoQ0c4aEhQTzNDSWIzX2cybndxdWFHMzl3enNCQndsVHo0bUZZUE5QSElDRTdnR3dZdHpmZFU2V3pKbnNvd3J1VUNxVUZwcWV1Nm5RRDhfSVNKMlJzdHRUdmE4czc3X2I5eFBLQ2g0SG1mUkRzdDdmSzNKaFJpUThLemlZQWM3Sy1JZTFXZ1FUY0hnN0JhSW9QWHV6TzRMWWJScXliY3ZnX3M0NXFJWkNkN3lWQlp0dDlZOFJsTlpvSmowVHR4b3VjZEZoSnI4UVpkY2htSzHSAeQBQVVfeXFMTlVzRkZCbm5BcG1DSEpHaENHOGhIUE8zQ0liM19nMm53cXVhRzM5d3pzQkJ3bFR6NG1GWVBOUEhJQ0U3Z0d3WXR6ZmRVNld6Sm5zb3dydVVDcVVGcHFldTZuUUQ4X0lTSjJSc3R0VHZhOHM3N19iOXhQS0NoNEhtZlJEc3Q3ZkszSmhSaVE4S3ppWUFjN0stSWUxV2dRVGNIZzdCYUlvUFh1ek80TFliUnF5YmN2Z19zNDVxSVpDZDd5VkJadHQ5WThSbE5ab0pqMFR0eG91Y2RGaEpyOFFaZGNobUsx?oc=5",
-      "source": "Indian Startup News",
-      "publisher": "Indian Startup News",
-      "section": "startup",
-      "publishedAt": "2026-12-12T06:29:20.000Z",
-      "summary": "",
-      "image": "",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "",
-      "id": "b48e7e34bb",
+      "id": "20e67da9b5",
       "feed": "Google News: Funding",
       "funding": null,
       "tags": [
-        "IA",
-        "Rodada"
+        "IA"
       ],
-      "score": 33.3,
+      "score": 28,
       "insight": ""
     },
     {
@@ -1391,51 +1377,89 @@
       "tags": [
         "Rodada"
       ],
-      "score": 39.3,
+      "score": 33,
       "insight": ""
     },
     {
-      "title": "Rebels Ventures, de Rony Meisler, investe na Pixel AI para escalar os “funcionários de IA”",
-      "url": "https://neofeed.com.br/startups/rebels-ventures-de-rony-meisler-investe-na-pixel-ai-para-escalar-os-funcionarios-de-ia/",
-      "source": "Neofeed",
-      "publisher": "",
-      "section": "brasil",
-      "publishedAt": "2026-12-11T19:22:02.000Z",
-      "summary": "Depois do turbilhão provocado pelos modelos, assistentes e copilotos, os agentes vêm se consolidando como a próxima fronteira da inteligência artificial (IA). Atenta a esse movimento, a Rebels Ventures decidiu explorar a tese. Criada por Rony Meisler, Fernando Sigal, Jayme Nigri Moszkowicz e José…",
-      "image": "https://neofeed.com.br/wp-content/uploads/2026/12/funcionarios-de-IA-300x169.jpg",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Moacir Drska",
-      "id": "62341b82b2",
-      "feed": "Neofeed",
-      "funding": null,
-      "tags": [
-        "IA",
-        "Hardware"
-      ],
-      "score": 35.7,
-      "insight": ""
-    },
-    {
-      "title": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar",
-      "url": "https://canaltech.com.br/ciencia-e-espaco/claude-ajuda-cientistas-a-encontrar-novo-candidato-a-planeta-anao-no-sistema-solar/",
+      "title": "5 apps para gerenciamento de rotina que você pode criar com o Muse",
+      "url": "https://canaltech.com.br/apps/criar-apps-para-gerenciar-rotina-com-o-muse/",
       "source": "Canaltech",
       "publisher": "",
       "section": "brasil",
-      "publishedAt": "2026-12-11T21:00:00.000Z",
-      "summary": "Claude ajuda cientistas a encontrar novo candidato a planeta anão no Sistema Solar Você já deve ter percebido como a inteligência artificial vem contribuindo para diversas áreas, e não é diferente na astronomia. Com o Claude, modelo de IA generativa da Anthropic, cientistas identificaram um…",
-      "image": "https://tl.ctcdn.com.br/mBkfYYuZbz4wwkwiBHxrlIl47rs=/1200x675/smart/filters:format(webp):quality(85)/29775db9-4492-4bdb-8689-9f442e3775af.jpg",
+      "publishedAt": "2026-12-13T13:30:00.000Z",
+      "summary": "5 apps para gerenciamento de rotina que você pode criar com o Muse O Muse, agente pessoal de inteligência artificial (IA) da Meta que chegou ao Brasil na quinta-feira (3), permite criar aplicativos personalizados sem conhecimentos de programação. Os Espaços, como são chamadas essas ferramentas,…",
+      "image": "https://tl.ctcdn.com.br/v5iSpDp6G5lodcS-PxEMAxbGn-0=/1200x675/smart/filters:format(webp):quality(85)/437ae541-f205-4309-b43c-207cb834ad18.png",
       "points": 0,
       "readingMinutes": 0,
-      "author": "Danielle Cassita",
-      "id": "f8d3f37b3e",
+      "author": "Marcelo Fischer",
+      "id": "7d5d0ed554",
       "feed": "Canaltech",
       "funding": null,
       "tags": [
         "IA",
-        "Energia"
+        "Big Tech"
       ],
-      "score": 34.3,
+      "score": 30,
+      "insight": ""
+    },
+    {
+      "title": "Setup inteligente? Chips com NPU já invadiram todos seus hardwares",
+      "url": "https://canaltech.com.br/hardware/setup-inteligente-chips-com-npu/",
+      "source": "Canaltech",
+      "publisher": "",
+      "section": "brasil",
+      "publishedAt": "2026-12-13T19:30:00.000Z",
+      "summary": "Setup inteligente? Chips com NPU já invadiram todos seus hardwares Durante muito tempo, falar em inteligência artificial no PC significava depender exclusivamente de placas de vídeo topo de linha ou de servidores na nuvem. Nos últimos anos, porém, uma terceira peça ganhou protagonismo silencioso…",
+      "image": "https://tl.ctcdn.com.br/Q3iodqDjSPV-fLCb-zHppl1KHns=/1200x675/smart/filters:format(webp):quality(85)/9074f545-6b7b-413c-9e20-3bec5f7fa646.jpg",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "Raphael Giannotti",
+      "id": "02b031b3eb",
+      "feed": "Canaltech",
+      "funding": null,
+      "tags": [
+        "IA",
+        "Chips"
+      ],
+      "score": 29,
+      "insight": ""
+    },
+    {
+      "title": "Os fundos que apostaram mais cedo nos unicórnios brasileiros",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOXZwNk9CaXFjLXQ4WU85anFIUjFuNUpwNl9mbGRwT25QSjJ2alhtc0lBdDBVeFVQSXpJeTVncFBHaUQtMGFlXzFLeU15b3JHMHBuWHJ4Z1g0V2JISmozZlRvVFg2TzVKeV9FTnRQVUd3MXNJeTMzUWtnd00yNTdlenVvaXJiZi1zTXhSR0Fyb3NCZw?oc=5",
+      "source": "Exame",
+      "publisher": "Exame",
+      "section": "brasil",
+      "publishedAt": "2026-12-13T12:03:16.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "a43d59d767",
+      "feed": "Google News: Startups BR",
+      "funding": null,
+      "tags": [],
+      "score": 25.3,
+      "insight": ""
+    },
+    {
+      "title": "Dos R$ 400 mil aos R$ 12 milhões: a startup que faz da seca e da chuva um negócio no agro",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOGxfcURpVlNzMkpSOHk2VW5pczRVM1JqS0tkV0xxeUZQbmYxWnlHSVJnTFVJN3h6WmVvTjE0R1pVaUFiNS1uNmlyRFlhdTFuQTVveTlVanVKTk1QWjJXTFpuSWgyWHB2ZW9LUng4cDJ2Vjc1aVpNQUFXaGJSaVZDa0U5UUlmY0ozZGNKRk5WMlFMclA0VjRfUWVwWXY4ZlFtRmFHSUxld0R6ZE1reFZF?oc=5",
+      "source": "Exame",
+      "publisher": "Exame",
+      "section": "brasil",
+      "publishedAt": "2026-12-13T10:02:55.000Z",
+      "summary": "",
+      "image": "",
+      "points": 0,
+      "readingMinutes": 0,
+      "author": "",
+      "id": "beb5548609",
+      "feed": "Google News: Startups BR",
+      "funding": null,
+      "tags": [],
+      "score": 24.7,
       "insight": ""
     },
     {
@@ -1461,47 +1485,7 @@
         "IA",
         "Rodada"
       ],
-      "score": 28.7,
-      "insight": ""
-    },
-    {
-      "title": "Como personalizar o ChatGPT para ter respostas melhores e sem enrolação",
-      "url": "https://canaltech.com.br/inteligencia-artificial/como-personalizar-chatgpt-ter-respostas-melhores/",
-      "source": "Canaltech",
-      "publisher": "",
-      "section": "brasil",
-      "publishedAt": "2026-12-12T20:00:08.000Z",
-      "summary": "Como personalizar o ChatGPT para ter respostas melhores e sem enrolação Não é necessário aceitar qualquer resposta fornecida pela inteligência artificial. O ChatGPT, por exemplo, conta com recursos de personalização para ajustar o comportamento da IA de acordo com as preferências de cada usuário. É…",
-      "image": "https://tl.ctcdn.com.br/MQLxUZjp6ylPSPJMwmKLobWZKQ4=/1200x675/smart/filters:format(webp):quality(85)/eff842d1-2d07-43d0-ad5f-2cc5ef98c683.jpeg",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Viviane França",
-      "id": "8e9c66bc2d",
-      "feed": "Canaltech",
-      "funding": null,
-      "tags": [
-        "IA"
-      ],
-      "score": 28,
-      "insight": ""
-    },
-    {
-      "title": "O conselho de Meligeni: “É preciso ter mais cuidado na fase boa do que na ruim” (e não é sobre tênis)",
-      "url": "https://neofeed.com.br/finde/o-conselho-de-meligeni-e-preciso-ter-muito-mais-cuidado-na-fase-boa-do-que-na-ruim-e-nao-e-sobre-tenis/",
-      "source": "Neofeed",
-      "publisher": "",
-      "section": "brasil",
-      "publishedAt": "2026-12-12T18:20:36.000Z",
-      "summary": "Os ex-tenista profissional Fernando Meligeni tem um teste para conhecer um dirigente esportivo. Com 100 palitinhos imaginários, ele pergunta como seria a divisão dos investimentos do gestor. A formação de novos atletas seria atendida, inclusive com torneios preparatórios? Os técnicos estão nessa…",
-      "image": "https://neofeed.com.br/wp-content/uploads/2026/12/fernando-meligeni-300x169.jpeg",
-      "points": 0,
-      "readingMinutes": 0,
-      "author": "Márcio Kroehn",
-      "id": "4ce8766ea7",
-      "feed": "Neofeed",
-      "funding": null,
-      "tags": [],
-      "score": 22.3,
+      "score": 20.7,
       "insight": ""
     },
     {
@@ -1512,7 +1496,7 @@
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "A benchmark of 47 realistic tasks evaluates coding agents on building and optimizing search engines, revealing limitations in task adaptation, quality-latency trade-offs, validation feedback use, and generalization to unseen queries.",
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16984.png",
-      "upvotes": 31,
+      "upvotes": 33,
       "github": "https://github.com/VectorSpaceLab/Search-Engine-Bench",
       "authors": [
         "Jianlyu Chen",
@@ -1524,7 +1508,7 @@
       "feed": "Hugging Face Papers",
       "tags": [],
       "score": 56,
-      "insight": "Em alta na comunidade, com 31 upvotes no Hugging Face."
+      "insight": "Em alta na comunidade, com 33 upvotes no Hugging Face."
     },
     {
       "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
@@ -1534,7 +1518,7 @@
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action…",
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.17172.png",
-      "upvotes": 52,
+      "upvotes": 97,
       "github": "",
       "authors": [
         "Ruiyang Si",
@@ -1546,7 +1530,7 @@
       "feed": "Hugging Face Papers",
       "tags": [],
       "score": 56,
-      "insight": "Em alta na comunidade, com 52 upvotes no Hugging Face."
+      "insight": "Em alta na comunidade, com 97 upvotes no Hugging Face."
     },
     {
       "title": "MobileRUA: An Agent Framework for Household Mobile Manipulation",
@@ -1556,7 +1540,7 @@
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "Household mobile manipulation alternates between cross-room search and bimanual manipulation. Driving this loop with one multimodal large language model (M-LLM) faces three obstacles: constrained workspaces obscure reachability in egocentric views, slow inference precludes high-frequency control,…",
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.14377.png",
-      "upvotes": 31,
+      "upvotes": 34,
       "github": "https://github.com/kaname-madoka18/MobileRUA",
       "authors": [
         "Zetian Song",
@@ -1568,7 +1552,7 @@
       "feed": "Hugging Face Papers",
       "tags": [],
       "score": 56,
-      "insight": "Em alta na comunidade, com 31 upvotes no Hugging Face."
+      "insight": "Em alta na comunidade, com 34 upvotes no Hugging Face."
     },
     {
       "title": "Into the Continuum: Efficient Semi-Continuous Diffusion LLMs",
@@ -1578,7 +1562,7 @@
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "A low-data conversion method turns pretrained autoregressive language models into blockwise continuous-state generators through joint endpoint reconstruction and interior denoising, improving benchmark scores while reducing training needs.",
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16310.png",
-      "upvotes": 21,
+      "upvotes": 23,
       "github": "https://github.com/xyangzhou/SC-dLLM",
       "authors": [
         "Xinyang Zhou",
@@ -1589,8 +1573,30 @@
       "id": "c36d9e96d0",
       "feed": "Hugging Face Papers",
       "tags": [],
-      "score": 53.8,
-      "insight": "Em alta na comunidade, com 21 upvotes no Hugging Face."
+      "score": 54.5,
+      "insight": "Em alta na comunidade, com 23 upvotes no Hugging Face."
+    },
+    {
+      "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
+      "url": "https://huggingface.co/papers/2612.16893",
+      "source": "Hugging Face Papers",
+      "section": "paper",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "summary": "A benchmark and training-free agent are developed to systematically evaluate and improve complex instruction-guided image editing, exposing limitations in existing models and achieving stronger instruction following and non-target consistency.",
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16893.png",
+      "upvotes": 12,
+      "github": "https://github.com/VisionXLab/C3-Edit",
+      "authors": [
+        "Peiyuan Zhang",
+        "Qiuwei Ren",
+        "Xueying Li"
+      ],
+      "organization": "SJTU VisionXLab",
+      "id": "c5db580588",
+      "feed": "Hugging Face Papers",
+      "tags": [],
+      "score": 48.2,
+      "insight": "Novo benchmark ou dataset, um sinal técnico que pode virar produto."
     },
     {
       "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
@@ -1600,7 +1606,7 @@
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "summary": "A framework learns latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling, uses them as pseudo-labels to pretrain vision-language-action models, and adapts with limited robot data to improve manipulation success.",
       "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16918.png",
-      "upvotes": 36,
+      "upvotes": 38,
       "github": "https://github.com/Weiyu0726/MiDiVLA",
       "authors": [
         "Weiyu Zhao",
@@ -1612,29 +1618,7 @@
       "feed": "Hugging Face Papers",
       "tags": [],
       "score": 48,
-      "insight": "Em alta na comunidade, com 36 upvotes no Hugging Face."
-    },
-    {
-      "title": "C^{3}-Edit: Rethinking Complex Instruction-Guided Image Editing across Scenes, Constraints, and Compositions",
-      "url": "https://huggingface.co/papers/2612.16893",
-      "source": "Hugging Face Papers",
-      "section": "paper",
-      "publishedAt": "2026-12-11T00:00:00.000Z",
-      "summary": "A benchmark and training-free agent are developed to systematically evaluate and improve complex instruction-guided image editing, exposing limitations in existing models and achieving stronger instruction following and non-target consistency.",
-      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.16893.png",
-      "upvotes": 11,
-      "github": "https://github.com/VisionXLab/C3-Edit",
-      "authors": [
-        "Peiyuan Zhang",
-        "Qiuwei Ren",
-        "Xueying Li"
-      ],
-      "organization": "SJTU VisionXLab",
-      "id": "c5db580588",
-      "feed": "Hugging Face Papers",
-      "tags": [],
-      "score": 47.5,
-      "insight": "Novo benchmark ou dataset, um sinal técnico que pode virar produto."
+      "insight": "Em alta na comunidade, com 38 upvotes no Hugging Face."
     },
     {
       "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
@@ -1655,7 +1639,7 @@
         "Chips",
         "Big Tech"
       ],
-      "score": 41.8,
+      "score": 39.8,
       "insight": "Leitura de 1 min."
     },
     {
@@ -1677,7 +1661,7 @@
         "Big Tech",
         "Regulação"
       ],
-      "score": 41.3,
+      "score": 39.3,
       "insight": "Leitura de 1 min."
     },
     {
@@ -1697,26 +1681,26 @@
       "tags": [
         "IA"
       ],
-      "score": 32.2,
+      "score": 30.3,
       "insight": "Leitura de 42 min."
     },
     {
-      "title": "The first big social media ban isn't working",
-      "url": "https://www.platformer.news/australia-teen-social-media-ban-report/",
-      "source": "Platformer",
+      "title": "Ridicule is a Feature",
+      "url": "https://www.notboring.co/p/ridicule-is-a-feature",
+      "source": "Not Boring",
       "publisher": "",
       "section": "read",
-      "publishedAt": "2026-12-11T01:43:03.000Z",
-      "summary": "Australia's move to remove teens from platforms resulted in more of them using social media than before",
-      "image": "https://storage.ghost.io/c/a0/4c/a04c7225-d919-4d78-9b7c-a3fdd071349b/content/images/2026/12/shutterstock_2731447621.jpg",
+      "publishedAt": "2026-12-13T14:03:18.000Z",
+      "summary": "Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism",
+      "image": "https://substackcdn.com/image/fetch/$s_!33FG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F33cfc85c-4c12-4ba5-9106-6ff7f9a0f588_1774x887.png",
       "points": 0,
-      "readingMinutes": 9,
-      "author": "Casey Newton",
-      "id": "3c07b3b6e4",
-      "feed": "Platformer",
+      "readingMinutes": 3,
+      "author": "Packy McCormick",
+      "id": "4c214223d9",
+      "feed": "Not Boring",
       "tags": [],
-      "score": 19,
-      "insight": "Leitura de 9 min."
+      "score": 21,
+      "insight": "Leitura de 3 min."
     },
     {
       "title": "Advice for new people in ML",
@@ -1733,7 +1717,7 @@
       "id": "b35b31c9f2",
       "feed": "Interconnects",
       "tags": [],
-      "score": 19,
+      "score": 17.1,
       "insight": "Leitura de 10 min."
     },
     {
@@ -1743,14 +1727,14 @@
       "section": "repo",
       "publishedAt": "2026-12-09T12:52:57.000Z",
       "summary": "Open an app. You're in iOS.",
-      "stars": 10205,
+      "stars": 11638,
       "language": "C++",
       "image": "https://avatars.githubusercontent.com/u/4233744?v=4",
       "id": "c90ae25b73",
       "feed": "GitHub",
       "tags": [],
-      "score": 13.3,
-      "insight": "10.205 estrelas em poucos dias, escrito em C++."
+      "score": 13.5,
+      "insight": "11.638 estrelas em poucos dias, escrito em C++."
     },
     {
       "title": "51bodila/all-uncensored-ai",
@@ -1759,14 +1743,14 @@
       "section": "repo",
       "publishedAt": "2026-12-10T16:25:28.000Z",
       "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-      "stars": 5821,
+      "stars": 6293,
       "language": "Python",
       "image": "https://avatars.githubusercontent.com/u/360441996?v=4",
       "id": "34d40a7d42",
       "feed": "GitHub",
       "tags": [],
-      "score": 12.5,
-      "insight": "5.821 estrelas em poucos dias, escrito em Python."
+      "score": 12.6,
+      "insight": "6.293 estrelas em poucos dias, escrito em Python."
     },
     {
       "title": "RitOnchain/awesome-claude-trading",
@@ -1775,14 +1759,14 @@
       "section": "repo",
       "publishedAt": "2026-12-08T10:52:45.000Z",
       "summary": "Curated list of awesome Claude trading resources.",
-      "stars": 4445,
+      "stars": 4520,
       "language": "Python",
       "image": "https://avatars.githubusercontent.com/u/184302462?v=4",
       "id": "b82687fcf3",
       "feed": "GitHub",
       "tags": [],
       "score": 12.1,
-      "insight": "4.445 estrelas em poucos dias, escrito em Python."
+      "insight": "4.520 estrelas em poucos dias, escrito em Python."
     },
     {
       "title": "51bodila/quant-trading-math",
@@ -1791,30 +1775,14 @@
       "section": "repo",
       "publishedAt": "2026-12-09T22:03:13.000Z",
       "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "stars": 3669,
+      "stars": 3783,
       "language": "Python",
       "image": "https://avatars.githubusercontent.com/u/360441996?v=4",
       "id": "6ac84088c5",
       "feed": "GitHub",
       "tags": [],
-      "score": 11.8,
-      "insight": "3.669 estrelas em poucos dias, escrito em Python."
-    },
-    {
-      "title": "Misakago/langcore-live2d-studio",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "source": "GitHub",
-      "section": "repo",
-      "publishedAt": "2026-12-09T12:17:22.000Z",
-      "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "stars": 2915,
-      "language": "TypeScript",
-      "image": "https://avatars.githubusercontent.com/u/114428061?v=4",
-      "id": "40826bd3b1",
-      "feed": "GitHub",
-      "tags": [],
-      "score": 11.5,
-      "insight": "2.915 estrelas em poucos dias, escrito em TypeScript."
+      "score": 11.9,
+      "insight": "3.783 estrelas em poucos dias, escrito em Python."
     },
     {
       "title": "anshpay/simbox",
@@ -1823,14 +1791,30 @@
       "section": "repo",
       "publishedAt": "2026-12-08T11:49:20.000Z",
       "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
-      "stars": 2880,
+      "stars": 3144,
       "language": "Python",
       "image": "https://avatars.githubusercontent.com/u/180309482?v=4",
       "id": "93c9f84321",
       "feed": "GitHub",
       "tags": [],
-      "score": 11.5,
-      "insight": "2.880 estrelas em poucos dias, escrito em Python."
+      "score": 11.6,
+      "insight": "3.144 estrelas em poucos dias, escrito em Python."
+    },
+    {
+      "title": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "source": "GitHub",
+      "section": "repo",
+      "publishedAt": "2026-12-09T12:17:22.000Z",
+      "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "stars": 3100,
+      "language": "TypeScript",
+      "image": "https://avatars.githubusercontent.com/u/114428061?v=4",
+      "id": "40826bd3b1",
+      "feed": "GitHub",
+      "tags": [],
+      "score": 11.6,
+      "insight": "3.100 estrelas em poucos dias, escrito em TypeScript."
     }
   ],
   "counts": {
